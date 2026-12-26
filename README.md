@@ -1,6 +1,6 @@
 # InkFromage
 
-![The front page in landscape: the cheese of the day beside the ways into the atlas](cmd/screenshot/testdata/inkfromage-front-landscape.png)
+![The front page in landscape: the cheese of the day beside the ways into the app](cmd/screenshot/testdata/inkfromage-front-landscape.png)
 
 *The app's own screens, drawn by `cmd/screenshot`. Held the other way round, the
 tablet shows the [portrait page](cmd/screenshot/testdata/inkfromage-front-portrait.png).
@@ -18,7 +18,7 @@ The others are [a page of the cheeses](cmd/screenshot/testdata/inkfromage-cheese
 [a tasting by hand](cmd/screenshot/testdata/inkfromage-tasting-landscape.png). Grey boxes in them
 stand where the app shows photographs.*
 
-Explore the world of cheese: an atlas for the reMarkable Paper Pro.
+Explore the world of cheese on the reMarkable Paper Pro.
 Its words, figures and photographs are built in, so it needs no network.
 
 > **Commercial licences available.** InkFromage is free and open source under
@@ -66,7 +66,7 @@ likes cheese and wants to know where it comes from.
 
 Every page says what stands behind it: Sources, Measured or Schematic; for your
 tastings it is Yours. What no source gives is written "not known". The numbers on the map count the cheeses in
-this atlas; they do not say how much a country makes. About these figures, in the corner menu,
+this app; they do not say how much a country makes. About these figures, in the corner menu,
 gives the sources and what they leave out.
 
 It asks for no account and uses no AI. Nothing leaves the tablet but the
