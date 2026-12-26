@@ -1,0 +1,5174 @@
+[
+ {
+  "ID": "milk",
+  "Title": "What milk is made of",
+  "Short": "Milk",
+  "Stage": 0,
+  "Words": [
+   {
+    "Sentences": [
+     "Milk is an emulsion or colloid of butterfat globules within a water-based fluid that contains dissolved carbohydrates and protein aggregates with minerals.",
+     "Initially milk fat is secreted in the form of a fat globule surrounded by a membrane.",
+     "Each fat globule is composed almost entirely of triacylglycerols and is surrounded by a membrane consisting of complex lipids such as phospholipids, along with proteins.",
+     "Normal bovine milk contains 30–35 grams of protein per liter, of which about 80% is arranged in casein micelles.",
+     "The largest structures in the aqueous portion of the milk are casein micelles: aggregates of thousands of protein molecules, with superficial resemblance to a surfactant micelle, held together with the help of nanometer-scale particles of calcium phosphate.",
+     "Each casein micelle is roughly spherical and about a tenth of a micrometer across.",
+     "Most of the casein proteins are bound into the micelles.",
+     "There are several competing theories regarding the precise structure of the micelles, but they share one important feature: the outermost layer consists of strands of one type of protein, κ-casein, reaching out from the body of the micelle into the surrounding fluid.",
+     "These kappa-casein molecules all have a negative electrical charge and therefore repel each other, keeping the micelles separated under normal conditions and in a stable colloidal suspension in the water-based surrounding fluid.",
+     "Both the fat globules and the smaller casein micelles, which are just large enough to deflect light, contribute to the opaque white color of milk."
+    ],
+    "From": {
+     "Name": "Wikipedia: Milk",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392845840",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392845840
+    }
+   },
+   {
+    "Sentences": [
+     "However, in sharp contrast to surfactant micelles, the interior of a casein micelle is highly hydrated.",
+     "The caseins in the micelles are held together by calcium ions and hydrophobic interactions.",
+     "Any of several molecular models could account for the special conformation of casein in the micelles.",
+     "All three models consider micelles as colloidal particles formed by casein aggregates wrapped up in soluble κ-casein molecules."
+    ],
+    "From": {
+     "Name": "Wikipedia: Casein",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1372040108",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1372040108
+    }
+   },
+   {
+    "Sentences": [
+     "In cow's milk, 90 percent of the proteins are caseins."
+    ],
+    "From": {
+     "Name": "Wikipedia: Curd",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1391934690",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1391934690
+    }
+   }
+  ],
+  "Article": "Milk",
+  "Charts": [],
+  "Cheeses": [],
+  "Microbes": []
+ },
+ {
+  "ID": "acid",
+  "Title": "Setting milk with acid",
+  "Short": "Set with acid",
+  "Stage": 0,
+  "Words": [
+   {
+    "Sentences": [
+     "The isoelectric point of casein is 4.6.",
+     "Since milk's pH is 6.6, casein has a negative charge in milk."
+    ],
+    "From": {
+     "Name": "Wikipedia: Casein",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1372040108",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1372040108
+    }
+   },
+   {
+    "Sentences": [
+     "Usually this is done by acidifying (souring) the milk and adding rennet.",
+     "The acidification can be accomplished directly by the addition of an acid, such as vinegar, in a few cases (paneer, queso fresco).",
+     "More commonly starter bacteria are employed instead which convert milk sugars into lactic acid.",
+     "Some fresh cheeses are curdled only by acidity, but most cheeses have added rennet, which sets the cheese into a strong and rubbery gel compared to the fragile curds produced by acidic coagulation alone.",
+     "Acid-set cheeses, including halloumi, paneer, some whey cheeses and many varieties of fresh goat cheese, have a protein structure that remains intact at high temperatures.",
+     "When cooked, these cheeses just get firmer as water evaporates."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390750228",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390750228
+    }
+   },
+   {
+    "Sentences": [
+     "The coagulation can be caused by adding rennet, a culture, or any edible acidic substance such as lemon juice or vinegar, and then allowing it to coagulate.",
+     "The increased acidity causes the milk proteins (casein) to tangle into solid masses, or curds.",
+     "Milk that has been left to sour (raw milk alone or pasteurized milk with added lactic acid bacteria) will also automatically produce curds, and sour milk cheeses are produced this way."
+    ],
+    "From": {
+     "Name": "Wikipedia: Curd",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1391934690",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1391934690
+    }
+   },
+   {
+    "Sentences": [
+     "Cheese is made by bringing milk (possibly pasteurised) in the cheese vat to a temperature required to promote the growth of the bacteria that feed on lactose and thus ferment the lactose into lactic acid.",
+     "These bacteria in the milk may be wild, as is the case with unpasteurised milk, added from a culture, frozen or freeze dried concentrate of starter bacteria.",
+     "Bacteria which produce only lactic acid during fermentation are homofermentative; those that also produce lactic acid and other compounds such as carbon dioxide, alcohol, aldehydes and ketones are heterofermentative."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheesemaking",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392125144",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392125144
+    }
+   }
+  ],
+  "Article": "Casein",
+  "Charts": [
+   {
+    "ID": "camembert-ph",
+    "Cheese": "Camembert made from microfiltered cow milk (experimental)",
+    "Across": "stage of making",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "pH, cheeses without added test bacteria",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "Milk before maturation",
+        "At": 0,
+        "Value": 6.44,
+        "Printed": "6.44 ± 0.03"
+       },
+       {
+        "Label": "Curd during draining",
+        "At": 0,
+        "Value": 6.02,
+        "Printed": "6.02 ± 0.04"
+       },
+       {
+        "Label": "Cheese at the end of moulding",
+        "At": 0,
+        "Value": 4.64,
+        "Printed": "4.64 ± 0.06"
+       },
+       {
+        "Label": "Cheese after salting",
+        "At": 0,
+        "Value": 4.63,
+        "Printed": "4.63 ± 0.06"
+       },
+       {
+        "Label": "Cheese after drying",
+        "At": 0,
+        "Value": 4.65,
+        "Printed": "4.65 ± 0.05"
+       },
+       {
+        "Label": "Cheese at the middle of ripening (D+10)",
+        "At": 0,
+        "Value": 4.73,
+        "Printed": "4.73 ± 0.04"
+       },
+       {
+        "Label": "Cheese at the end of ripening (D+20)",
+        "At": 0,
+        "Value": 5.1,
+        "Printed": "5.10 ± 0.02"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Times given in the paper, section 2: draining 3 h 20 min; end of moulding 3 h 45 min (so printed); after salting and after drying 1 day; ripening 10 and 20 days. Milk matured 2 h at 32 °C.",
+    "Samples": "means of 4 control batches; 10 pH measures per time of sampling over all cheeses, as the note prints it",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "M. P. Montet and others, Growth and Survival of Acid-Resistant and Non-Acid-Resistant Shiga-Toxin-Producing Escherichia coli Strains during the Manufacture and Ripening of Camembert Cheese, International Journal of Microbiology, 2009",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2774579/",
+     "Licence": "CC BY 3.0"
+    }
+   }
+  ],
+  "Cheeses": [],
+  "Microbes": []
+ },
+ {
+  "ID": "rennet",
+  "Title": "Setting milk with rennet",
+  "Short": "Set with rennet",
+  "Stage": 0,
+  "Words": [
+   {
+    "Sentences": [
+     "Rennet (/ˈrɛnɪt/) is a complex set of enzymes produced in the stomachs of ruminant mammals.",
+     "Its key component is chymosin, a protease enzyme that curdles the casein proteins in milk.",
+     "One of the main actions of rennet is its protease chymosin cleaving the kappa casein chain.",
+     "Cleavage removes the slightly negatively charged glycomacropeptide (GMP) from the surface of the casein micelle.",
+     "Because negative charges repel other negative charges, the GMP prevents casein micelles from adhering to each other.",
+     "With the GMP removed, the casein micelles can begin to cluster and lose their polar charge, causing them to rise out of the polar water molecules and join non-polar milk fat as a portion of the cheese curd.",
+     "This action is enhanced in the presence of strong ions like those formed from calcium and phosphate.",
+     "The solid truncated casein protein network traps other components of milk, such as fats and minerals, to create cheese.",
+     "Calf rennet is extracted from the inner mucosa of the fourth stomach chamber (the abomasum) of young, nursing calves as part of livestock butchering.",
+     "About 1 gram of this solution can normally coagulate 2 to 4 litres of milk.",
+     "Typically, 1 kg of cheese contains about 0.3 mg of rennet enzymes.",
+     "Other examples include several species of Galium, dried caper leaves, nettles, thistles, mallow, Withania coagulans (also known as Paneer Booti, Ashwagandh and the Indian Cheesemaker), and ground ivy.",
+     "Some traditional cheese production in the Mediterranean uses enzymes from thistle or Cynara (artichokes and cardoons)."
+    ],
+    "From": {
+     "Name": "Wikipedia: Rennet",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1387249094",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1387249094
+    }
+   },
+   {
+    "Sentences": [
+     "The native substrate of chymosin is K-casein which is specifically cleaved at the peptide bond between amino acid residues 105 and 106, phenylalanine and methionine.",
+     "When the specific linkage between the hydrophobic (para-casein) and hydrophilic (acidic glycopeptide) groups of casein is broken, the hydrophobic groups unite and form a 3D network that traps the aqueous phase of the milk.",
+     "The most widely used fermentation-produced chymosin is produced either using the fungus Aspergillus niger or using Kluyveromyces lactis."
+    ],
+    "From": {
+     "Name": "Wikipedia: Chymosin",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1391507376",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1391507376
+    }
+   },
+   {
+    "Sentences": [
+     "It allows curdling at a lower acidity—important because flavor-making bacteria are inhibited in high-acidity environments.",
+     "Curd made from rennet can release more whey than acid set curd, allowing for drier, harder, less acidic cheeses."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390750228",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390750228
+    }
+   },
+   {
+    "Sentences": [
+     "The splitting of the bond between residues 105 and 106 in the κ-casein molecule is often called the primary phase of the rennet action, while the phase of coagulation and syneresis is referred to as the secondary phase."
+    ],
+    "From": {
+     "Name": "Wikipedia: Syneresis (chemistry)",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1295380464",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1295380464
+    }
+   },
+   {
+    "Sentences": [
+     "The mechanism of rennet coagulation has been described as a two-phase process: (1) the primary enzymatic phase—hydrolysis of κ-casein accompanied by the release of caseinomacropeptide (CMP), and (2) the secondary coagulation phase—formation of gel and aggregation of destabilised micelles modified by rennet."
+    ],
+    "From": {
+     "Name": "Front-Face Fluorimeter for the Determination of Cutting Time of Cheese Curd",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7999451/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Rennet",
+  "Charts": [],
+  "Cheeses": [],
+  "Microbes": [
+   "kluyveromyces-lactis"
+  ]
+ },
+ {
+  "ID": "curd-whey",
+  "Title": "Curd and whey",
+  "Short": "Curd and whey",
+  "Stage": 0,
+  "Words": [
+   {
+    "Sentences": [
+     "The solid curds, consisting of proteins and milkfat, are then separated from the liquid whey and pressed into finished cheese.",
+     "At this point, the cheese has set into a very moist gel.",
+     "For most of the rest, the curd is cut into small cubes.",
+     "This allows water to drain from the individual pieces of curd.",
+     "This forces more whey from the cut curd, and changes the taste of the finished cheese, affecting both the bacterial culture and the milk chemistry."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390750228",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390750228
+    }
+   },
+   {
+    "Sentences": [
+     "Producing cheese curds is one of the first steps in cheesemaking; the curds are pressed and drained to varying amounts for different styles of cheese and different secondary agents (molds for blue cheeses, etc.) are introduced before the desired aging finishes the cheese.",
+     "The remaining liquid, which contains only whey proteins, is the whey."
+    ],
+    "From": {
+     "Name": "Wikipedia: Curd",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1391934690",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1391934690
+    }
+   },
+   {
+    "Sentences": [
+     "A product reminiscent of yogurt would have been produced, which through gentle agitation and the separation of curds from whey would have resulted in the production of cheese; the cheese being essentially a concentration of the major milk protein, casein, and milk fat.",
+     "The whey proteins, other major milk proteins, and lactose are all removed in the cheese whey.",
+     "As the curd is formed, milk fat is trapped in a casein matrix.",
+     "Once the cheese curd is judged to be ready, the cheese whey must be released.",
+     "To prevent such decomposition it is necessary to remove most of the water (whey) from the cheese milk, and hence cheese curd, to make a partial dehydration of the curd."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheesemaking",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392125144",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392125144
+    }
+   },
+   {
+    "Sentences": [
+     "The smaller the curds are cut, the thicker and harder the resulting cheese will become."
+    ],
+    "From": {
+     "Name": "Wikipedia: Blue cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392193079",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392193079
+    }
+   },
+   {
+    "Sentences": [
+     "In the processing of dairy milk, for example during cheese making, syneresis is the formation of the curd due to the sudden removal of the hydrophilic macropeptides, which causes an imbalance in intermolecular forces.",
+     "Bonds between hydrophobic sites start to develop and are enforced by calcium bonds, which form as the water molecules in the micelles start to leave the structure."
+    ],
+    "From": {
+     "Name": "Wikipedia: Syneresis (chemistry)",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1295380464",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1295380464
+    }
+   }
+  ],
+  "Article": "Cheese",
+  "Charts": [
+   {
+    "ID": "curd-hot-water",
+    "Cheese": "Mozzarella curd (Cagliata), 1 cm cubes, pH 5.6",
+    "Across": "time in hot water",
+    "AcrossUnit": "min",
+    "Lines": [
+     {
+      "Name": "yield at 60 °C",
+      "Unit": "g cooked curd per g uncooked curd",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 1.08,
+        "Printed": "1.08 ± 0.01 Aa"
+       },
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 1.05,
+        "Printed": "1.05 ± 0.01 Ba"
+       },
+       {
+        "Label": "",
+        "At": 4,
+        "Value": 1.03,
+        "Printed": "1.03 ± 0.01 Ca"
+       },
+       {
+        "Label": "",
+        "At": 8,
+        "Value": 1.01,
+        "Printed": "1.01 ± 0.00 Dab"
+       },
+       {
+        "Label": "",
+        "At": 12,
+        "Value": 0.98,
+        "Printed": "0.98 ± 0.00 Ea"
+       },
+       {
+        "Label": "",
+        "At": 16,
+        "Value": 0.98,
+        "Printed": "0.98 ± 0.00 Ea"
+       }
+      ]
+     },
+     {
+      "Name": "yield at 70 °C",
+      "Unit": "g cooked curd per g uncooked curd",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 1.08,
+        "Printed": "1.08 ± 0.01 Aa"
+       },
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 1.07,
+        "Printed": "1.07 ± 0.01 Aa"
+       },
+       {
+        "Label": "",
+        "At": 4,
+        "Value": 1.02,
+        "Printed": "1.02 ± 0.01 Ba"
+       },
+       {
+        "Label": "",
+        "At": 8,
+        "Value": 0.99,
+        "Printed": "0.99 ± 0.00 Ca"
+       },
+       {
+        "Label": "",
+        "At": 12,
+        "Value": 0.94,
+        "Printed": "0.94 ± 0.02 Da"
+       },
+       {
+        "Label": "",
+        "At": 16,
+        "Value": 0.93,
+        "Printed": "0.93 ± 0.01 Db"
+       }
+      ]
+     },
+     {
+      "Name": "yield at 80 °C",
+      "Unit": "g cooked curd per g uncooked curd",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 1.1,
+        "Printed": "1.10 ± 0.01 Aa"
+       },
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 1.06,
+        "Printed": "1.06 ± 0.00 Ba"
+       },
+       {
+        "Label": "",
+        "At": 4,
+        "Value": 1.04,
+        "Printed": "1.04 ± 0.01 Ba"
+       },
+       {
+        "Label": "",
+        "At": 8,
+        "Value": 1.0,
+        "Printed": "1.00 ± 0.01 Cab"
+       },
+       {
+        "Label": "",
+        "At": 12,
+        "Value": 0.98,
+        "Printed": "0.98 ± 0.02 Ca"
+       },
+       {
+        "Label": "",
+        "At": 16,
+        "Value": 0.93,
+        "Printed": "0.93 ± 0.01 Db"
+       }
+      ]
+     },
+     {
+      "Name": "yield at 90 °C",
+      "Unit": "g cooked curd per g uncooked curd",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 1.09,
+        "Printed": "1.09 ± 0.01 Aa"
+       },
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 1.08,
+        "Printed": "1.08 ± 0.01 Aa"
+       },
+       {
+        "Label": "",
+        "At": 4,
+        "Value": 1.03,
+        "Printed": "1.03 ± 0.02 Ba"
+       },
+       {
+        "Label": "",
+        "At": 8,
+        "Value": 1.02,
+        "Printed": "1.02 ± 0.01 Bb"
+       },
+       {
+        "Label": "",
+        "At": 12,
+        "Value": 0.96,
+        "Printed": "0.96 ± 0.01 Ba"
+       },
+       {
+        "Label": "",
+        "At": 16,
+        "Value": 0.96,
+        "Printed": "0.96 ± 0.01 Ba"
+       }
+      ]
+     }
+    ],
+    "Conditions": "30 g of curd in 30 g of 2.5% salt water, shaken at 125 rpm.",
+    "Samples": "each experiment in duplicate",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Ran Feng and others, Effect of Water Temperature and Time during Heating on Mass Loss and Rheology of Cheese Curds, Foods, 2021",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8623044/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Cheeses": [],
+  "Microbes": []
+ },
+ {
+  "ID": "whey-cheese",
+  "Title": "Cheese from whey",
+  "Short": "Cheese from whey",
+  "Stage": 0,
+  "Words": [
+   {
+    "Sentences": [
+     "Ricotta (Italian: [riˈkɔtta]) is an Italian whey cheese made from sheep, cow, goat, or Italian water buffalo milk whey left over from the production of other cheeses.",
+     "However, modern ricotta is often made from milk instead of whey."
+    ],
+    "From": {
+     "Name": "Wikipedia: Ricotta",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392678839",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392678839
+    }
+   },
+   {
+    "Sentences": [
+     "Whey cheese is a dairy product made of whey, the by-product of cheesemaking.",
+     "In cheese production, after the curds are separated, the whey still contains about 50% of the milk solids, including most of the lactose and lactalbumin.",
+     "Whey cheese is made from those solids, which would otherwise be discarded."
+    ],
+    "From": {
+     "Name": "Wikipedia: Whey cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1380274311",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1380274311
+    }
+   },
+   {
+    "Sentences": [
+     "While working at the Valseter mountain farm near Gålå in 1863, Anne Hov (sometimes spelled Anne Haav) came up with the idea of adding cream to the whey when boiling, and to boil it down in an iron pot until the fluid content was reduced to less than 80 percent, creating a firmer, fattier, more cheese-like product."
+    ],
+    "From": {
+     "Name": "Wikipedia: Brunost",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392970428",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392970428
+    }
+   }
+  ],
+  "Article": "Ricotta",
+  "Charts": [],
+  "Cheeses": [
+   "ricotta",
+   "brunost"
+  ],
+  "Microbes": []
+ },
+ {
+  "ID": "cooking",
+  "Title": "Cooking the curd",
+  "Short": "Cooking",
+  "Stage": 1,
+  "Words": [
+   {
+    "Sentences": [
+     "Cheeses that are heated to the higher temperatures are usually made with thermophilic starter bacteria that survive this step—either Lactobacilli or Streptococci."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390750228",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390750228
+    }
+   },
+   {
+    "Sentences": [
+     "The curd is then broken up mechanically into small pieces (around the size of rice grains).",
+     "The curd is left to settle for 45–60 minutes."
+    ],
+    "From": {
+     "Name": "Wikipedia: Parmesan",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392836425",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392836425
+    }
+   },
+   {
+    "Sentences": [
+     "Syneresis occurs and cheese whey is expressed from the particles."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheesemaking",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392125144",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392125144
+    }
+   },
+   {
+    "Sentences": [
+     "The curd is cut into rice-grain-sized granules while the temperature is progressively raised up to 53–54 °C in 10–12 min under gentle stirring.",
+     "When stirring is stopped, the curd granules sediment and aggregate at the bottom of the vat due to the compression that hot whey exerts for about an hour."
+    ],
+    "From": {
+     "Name": "Impact of Extending Hard-Cheese Ripening: A Multiparameter Characterization of Parmigiano Reggiano Cheese Ripened up to 50 Months",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7143483/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Cheese",
+  "Charts": [
+   {
+    "ID": "curd-hot-water",
+    "Cheese": "Mozzarella curd (Cagliata), 1 cm cubes, pH 5.6",
+    "Across": "time in hot water",
+    "AcrossUnit": "min",
+    "Lines": [
+     {
+      "Name": "yield at 60 °C",
+      "Unit": "g cooked curd per g uncooked curd",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 1.08,
+        "Printed": "1.08 ± 0.01 Aa"
+       },
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 1.05,
+        "Printed": "1.05 ± 0.01 Ba"
+       },
+       {
+        "Label": "",
+        "At": 4,
+        "Value": 1.03,
+        "Printed": "1.03 ± 0.01 Ca"
+       },
+       {
+        "Label": "",
+        "At": 8,
+        "Value": 1.01,
+        "Printed": "1.01 ± 0.00 Dab"
+       },
+       {
+        "Label": "",
+        "At": 12,
+        "Value": 0.98,
+        "Printed": "0.98 ± 0.00 Ea"
+       },
+       {
+        "Label": "",
+        "At": 16,
+        "Value": 0.98,
+        "Printed": "0.98 ± 0.00 Ea"
+       }
+      ]
+     },
+     {
+      "Name": "yield at 70 °C",
+      "Unit": "g cooked curd per g uncooked curd",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 1.08,
+        "Printed": "1.08 ± 0.01 Aa"
+       },
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 1.07,
+        "Printed": "1.07 ± 0.01 Aa"
+       },
+       {
+        "Label": "",
+        "At": 4,
+        "Value": 1.02,
+        "Printed": "1.02 ± 0.01 Ba"
+       },
+       {
+        "Label": "",
+        "At": 8,
+        "Value": 0.99,
+        "Printed": "0.99 ± 0.00 Ca"
+       },
+       {
+        "Label": "",
+        "At": 12,
+        "Value": 0.94,
+        "Printed": "0.94 ± 0.02 Da"
+       },
+       {
+        "Label": "",
+        "At": 16,
+        "Value": 0.93,
+        "Printed": "0.93 ± 0.01 Db"
+       }
+      ]
+     },
+     {
+      "Name": "yield at 80 °C",
+      "Unit": "g cooked curd per g uncooked curd",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 1.1,
+        "Printed": "1.10 ± 0.01 Aa"
+       },
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 1.06,
+        "Printed": "1.06 ± 0.00 Ba"
+       },
+       {
+        "Label": "",
+        "At": 4,
+        "Value": 1.04,
+        "Printed": "1.04 ± 0.01 Ba"
+       },
+       {
+        "Label": "",
+        "At": 8,
+        "Value": 1.0,
+        "Printed": "1.00 ± 0.01 Cab"
+       },
+       {
+        "Label": "",
+        "At": 12,
+        "Value": 0.98,
+        "Printed": "0.98 ± 0.02 Ca"
+       },
+       {
+        "Label": "",
+        "At": 16,
+        "Value": 0.93,
+        "Printed": "0.93 ± 0.01 Db"
+       }
+      ]
+     },
+     {
+      "Name": "yield at 90 °C",
+      "Unit": "g cooked curd per g uncooked curd",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 1.09,
+        "Printed": "1.09 ± 0.01 Aa"
+       },
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 1.08,
+        "Printed": "1.08 ± 0.01 Aa"
+       },
+       {
+        "Label": "",
+        "At": 4,
+        "Value": 1.03,
+        "Printed": "1.03 ± 0.02 Ba"
+       },
+       {
+        "Label": "",
+        "At": 8,
+        "Value": 1.02,
+        "Printed": "1.02 ± 0.01 Bb"
+       },
+       {
+        "Label": "",
+        "At": 12,
+        "Value": 0.96,
+        "Printed": "0.96 ± 0.01 Ba"
+       },
+       {
+        "Label": "",
+        "At": 16,
+        "Value": 0.96,
+        "Printed": "0.96 ± 0.01 Ba"
+       }
+      ]
+     }
+    ],
+    "Conditions": "30 g of curd in 30 g of 2.5% salt water, shaken at 125 rpm.",
+    "Samples": "each experiment in duplicate",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Ran Feng and others, Effect of Water Temperature and Time during Heating on Mass Loss and Rheology of Cheese Curds, Foods, 2021",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8623044/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Cheeses": [],
+  "Microbes": []
+ },
+ {
+  "ID": "cheddaring",
+  "Title": "Cheddaring and milling",
+  "Short": "Cheddaring",
+  "Stage": 1,
+  "Words": [
+   {
+    "Sentences": [
+     "The curd is cut using long, blunt knives and 'blocked' (stacked, cut and turned) by the cheesemaker to promote the release of cheese whey in a process known as 'cheddaring'.",
+     "During this process the acidity of the curd increases to a desired level.",
+     "The curd is then milled into ribbon shaped pieces and salt is mixed into it to arrest acid development.",
+     "The salted green cheese curd is put into cheese moulds lined with cheesecloths and pressed overnight to allow the curd particles to bind together."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheesemaking",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392125144",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392125144
+    }
+   },
+   {
+    "Sentences": [
+     "\"Cheddaring\" refers to an additional step in the production of cheddar cheese where, after heating, the curd is kneaded with salt, cut into cubes to drain the whey, and then stacked and turned."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheddar",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1389889835",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1389889835
+    }
+   },
+   {
+    "Sentences": [
+     "Cheddaring (Cheddar, other English cheeses): the cut curd is repeatedly piled up, pushing more moisture away.",
+     "The curd is mixed (or milled) for a long time, taking the sharp edges off the cut curd pieces and influencing the final product's texture."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390750228",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390750228
+    }
+   }
+  ],
+  "Article": "Cheesemaking",
+  "Charts": [],
+  "Cheeses": [
+   "cheddar"
+  ],
+  "Microbes": []
+ },
+ {
+  "ID": "stretching",
+  "Title": "Stretching: pasta filata",
+  "Short": "Stretching",
+  "Stage": 1,
+  "Words": [
+   {
+    "Sentences": [
+     "Stretching (Mozzarella, Provolone): the curd is stretched and kneaded in hot water, developing a stringy, fibrous body."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390750228",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390750228
+    }
+   },
+   {
+    "Sentences": [
+     "Stretched curd, for which the Italian term pasta filata is often used, is a group of cheeses where the hot curd is stretched, today normally mechanically, producing various effects.",
+     "Fresh curds are stretched and kneaded in hot water to form a ball of mozzarella, which in southern Italy is usually eaten within a few hours of being made.",
+     "Stored in brine, it can easily be shipped, and it is known worldwide for its use on pizza.",
+     "But not all stretch-curd cheeses are fresh; the Italian provolone, Ragusano, caciocavallo, and many others are hard or semi-hard and aged."
+    ],
+    "From": {
+     "Name": "Wikipedia: Types of cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1389571976",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1389571976
+    }
+   },
+   {
+    "Sentences": [
+     "The curd mass is left until the pH is at around 5.2–5.5, which is the point when the cheese can be stretched and kneaded to produce a delicate consistency—this process is generally known as pasta filata."
+    ],
+    "From": {
+     "Name": "Wikipedia: Mozzarella",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1393173809",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1393173809
+    }
+   },
+   {
+    "Sentences": [
+     "Freshly made cows’ milk curds are pulled and stretched into thin sheets, wrapped around long bamboo sticks and hung up until yellow and leather dry."
+    ],
+    "From": {
+     "Name": "Wikipedia: Rushan cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1331567134",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1331567134
+    }
+   },
+   {
+    "Sentences": [
+     "The production process is complicated and involves stretching the cheese into long ribbons and rolling it up like a ball of yarn using the pasta filata process."
+    ],
+    "From": {
+     "Name": "Wikipedia: Oaxaca cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1388914919",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1388914919
+    }
+   },
+   {
+    "Sentences": [
+     "Hot water (70-80 °C) is added to the curd in pots, which is worked with the aid of large forks that move the curd along the wall of the pots, and the curd is kneaded, melted and stretched.",
+     "Mechanical mixers with one or several screws are used to stretch the curd in hot water at temperatures controlled by steam injection, and the hot water usually ranges from 82 to 85 °C."
+    ],
+    "From": {
+     "Name": "Mozzarella Cheese Stretching: A Minireview",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8157083/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Cheese",
+  "Charts": [
+   {
+    "ID": "mozzarella-storage",
+    "Cheese": "Part-skim mozzarella (USA)",
+    "Across": "storage at 3.3 °C",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "hardness, first bite",
+      "Unit": "g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 5,
+        "Value": 3660.0,
+        "Printed": "3660 ± 1420 a"
+       },
+       {
+        "Label": "",
+        "At": 25,
+        "Value": 2440.0,
+        "Printed": "2440 ± 770 b"
+       },
+       {
+        "Label": "",
+        "At": 50,
+        "Value": 2580.0,
+        "Printed": "2580 ± 830 b"
+       },
+       {
+        "Label": "",
+        "At": 75,
+        "Value": 2140.0,
+        "Printed": "2140 ± 670 b"
+       }
+      ]
+     },
+     {
+      "Name": "springiness",
+      "Unit": "as printed",
+      "Points": [
+       {
+        "Label": "",
+        "At": 5,
+        "Value": 6.03,
+        "Printed": "6.03 ± 0.89 a"
+       },
+       {
+        "Label": "",
+        "At": 25,
+        "Value": 5.04,
+        "Printed": "5.04 ± 0.85 b"
+       },
+       {
+        "Label": "",
+        "At": 50,
+        "Value": 4.66,
+        "Printed": "4.66 ± 0.63 bc"
+       },
+       {
+        "Label": "",
+        "At": 75,
+        "Value": 4.19,
+        "Printed": "4.19 ± 0.72 c"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Machine test of cubes.",
+    "Samples": "means over two treatments and replicate batches",
+    "Spread": "as printed, not named in the table",
+    "From": {
+     "Name": "Katherine Rehberger and others, Sensory, Physical, and Functional Properties of Part‐Skim, Pasta Filata Mozzarella Made With or Without Lacticaseibacillus casei Adjunct Culture, Journal of Food Science, 2026",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155180/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Cheeses": [
+   "mozzarella",
+   "caciocavallo",
+   "provolone",
+   "ragusano"
+  ],
+  "Microbes": []
+ },
+ {
+  "ID": "pressing",
+  "Title": "Pressing",
+  "Short": "Pressing",
+  "Stage": 1,
+  "Words": [
+   {
+    "Sentences": [
+     "Most cheeses are given their final shape by pressing the curds into a mold or form: the more pressure is applied, the harder the cheese.",
+     "The pressure drives out moisture—the molds are designed to allow water to escape—and unifies the curds into a single solid body."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390750228",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390750228
+    }
+   },
+   {
+    "Sentences": [
+     "The cheesemakers placed the cheese curds inside of the mold, secured the mold with a lid, then added pressure to separate the whey, which would drain out from the holes in the mold.",
+     "The more whey that was drained, the less moisture retained in the cheese.",
+     "Less moisture meant that the cheese would be firmer.",
+     "The salted green cheese curd is put into cheese moulds lined with cheesecloths and pressed overnight to allow the curd particles to bind together."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheesemaking",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392125144",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392125144
+    }
+   },
+   {
+    "Sentences": [
+     "The curd is then extracted from the vat, cut into two portions that are set into circular molds and kept there to slowly cool down, acidify and lose more whey for about two days."
+    ],
+    "From": {
+     "Name": "Impact of Extending Hard-Cheese Ripening: A Multiparameter Characterization of Parmigiano Reggiano Cheese Ripened up to 50 Months",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7143483/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Cheese",
+  "Charts": [],
+  "Cheeses": [],
+  "Microbes": []
+ },
+ {
+  "ID": "salting",
+  "Title": "Salting and brining",
+  "Short": "Salting",
+  "Stage": 1,
+  "Words": [
+   {
+    "Sentences": [
+     "Salt has roles in cheese besides adding a salty flavor.",
+     "It preserves cheese from spoiling, draws moisture from the curd, and firms cheese's texture in an interaction with its proteins.",
+     "Some cheeses are salted from the outside with dry salt or brine washes.",
+     "Most cheeses have the salt mixed directly into the curds."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390750228",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390750228
+    }
+   },
+   {
+    "Sentences": [
+     "The curd is then milled into ribbon shaped pieces and salt is mixed into it to arrest acid development.",
+     "The cheese curds are then removed from the hoops to be brined by immersion in a saturated salt solution.",
+     "The salt absorption stops bacteria growing, as with Cheddar."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheesemaking",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392125144",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392125144
+    }
+   },
+   {
+    "Sentences": [
+     "Unlike feta and other white cheeses, salt is added directly to the milk, before rennet is added."
+    ],
+    "From": {
+     "Name": "Wikipedia: Domiati",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1347300620",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1347300620
+    }
+   },
+   {
+    "Sentences": [
+     "Brined or pickled cheese is matured in a solution of brine in an airtight or semi-permeable container.",
+     "Varieties of brined cheese include bryndza, feta, halloumi, sirene, and telemea."
+    ],
+    "From": {
+     "Name": "Wikipedia: Types of cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1389571976",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1389571976
+    }
+   },
+   {
+    "Sentences": [
+     "During brining and ripening, salt diffusion and outward migration of water take place until equilibrium is reached throughout the cheese.",
+     "Additionally, cheeses with higher fat content generally show reduced rates of salt absorption, because the fat globules may obstruct the ducts where the brine enters the cheese."
+    ],
+    "From": {
+     "Name": "Salt Distribution in Raw Sheep Milk Cheese during Ripening and the Effect on Proteolysis and Lipolysis",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6462923/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "In general, NaCl moves from brine into the cheese, and, in parallel, water diffuses out of the cheese matrix to achieve the osmotic pressure equilibration."
+    ],
+    "From": {
+     "Name": "Influence of Salting Method on the Chemical and Texture Characteristics of Ovine Halloumi Cheese",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6678100/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "Immediately after brining or surface salting, pronounced concentration gradients may develop between the surface and center of the cheese."
+    ],
+    "From": {
+     "Name": "Rethinking Salt in Cheese: Advances, Challenges, and Strategies for Sodium Reduction",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13664477/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Cheese",
+  "Charts": [
+   {
+    "ID": "sheep-salt",
+    "Cheese": "Teruel cheese, raw sheep milk, about 4 kg, dairy D1 (Spain)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "pH, internal",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 5.46,
+        "Printed": "5.46 ± 0.15"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 5.47,
+        "Printed": "5.47 ± 0.09"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 5.48,
+        "Printed": "5.48 ± 0.09"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 5.47,
+        "Printed": "5.47 ± 0.12"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 5.45,
+        "Printed": "5.45 ± 0.05"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 5.46,
+        "Printed": "5.46 ± 0.11"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 5.38,
+        "Printed": "5.38 ± 0.13"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 5.54,
+        "Printed": "5.54 ± 0.11"
+       }
+      ]
+     },
+     {
+      "Name": "pH, external",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 5.45,
+        "Printed": "5.45 ± 0.16"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 5.46,
+        "Printed": "5.46 ± 0.04"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 5.53,
+        "Printed": "5.53 ± 0.08"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 5.52,
+        "Printed": "5.52 ± 0.05"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 5.37,
+        "Printed": "5.37 ± 0.05"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 5.41,
+        "Printed": "5.41 ± 0.09"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 5.32,
+        "Printed": "5.32 ± 0.16"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 5.43,
+        "Printed": "5.43 ± 0.07"
+       }
+      ]
+     },
+     {
+      "Name": "water activity, internal",
+      "Unit": "aw",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 0.98,
+        "Printed": "0.98 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 0.98,
+        "Printed": "0.98 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 0.97,
+        "Printed": "0.97 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 0.97,
+        "Printed": "0.97 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 0.96,
+        "Printed": "0.96 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 0.96,
+        "Printed": "0.96 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 0.94,
+        "Printed": "0.94 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 0.92,
+        "Printed": "0.92 ± 0.00"
+       }
+      ]
+     },
+     {
+      "Name": "water activity, external",
+      "Unit": "aw",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 0.98,
+        "Printed": "0.98 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 0.97,
+        "Printed": "0.97 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 0.96,
+        "Printed": "0.96 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 0.95,
+        "Printed": "0.95 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 0.95,
+        "Printed": "0.95 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 0.95,
+        "Printed": "0.95 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 0.93,
+        "Printed": "0.93 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 0.91,
+        "Printed": "0.91 ± 0.00"
+       }
+      ]
+     },
+     {
+      "Name": "dry matter, internal",
+      "Unit": "% of cheese",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 54.3,
+        "Printed": "54.3 ± 1.0"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 55.9,
+        "Printed": "55.9 ± 5.1"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 55.1,
+        "Printed": "55.1 ± 1.8"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 57.0,
+        "Printed": "57.0 ± 0.7"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 59.3,
+        "Printed": "59.3 ± 0.6"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 60.0,
+        "Printed": "60.0 ± 1.1"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 63.6,
+        "Printed": "63.6 ± 1.3"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 66.6,
+        "Printed": "66.6 ± 1.1"
+       }
+      ]
+     },
+     {
+      "Name": "dry matter, external",
+      "Unit": "% of cheese",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 54.1,
+        "Printed": "54.1 ± 1.6"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 54.6,
+        "Printed": "54.6 ± 2.3"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 55.8,
+        "Printed": "55.8 ± 0.4"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 58.9,
+        "Printed": "58.9 ± 1.2"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 61.3,
+        "Printed": "61.3 ± 1.7"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 62.8,
+        "Printed": "62.8 ± 2.0"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 69.1,
+        "Printed": "69.1 ± 2.9"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 71.8,
+        "Printed": "71.8 ± 0.4"
+       }
+      ]
+     },
+     {
+      "Name": "NaCl, internal",
+      "Unit": "% of dry matter",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 1.27,
+        "Printed": "1.27 ± 0.08"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 1.7,
+        "Printed": "1.70 ± 0.13"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 1.92,
+        "Printed": "1.92 ± 0.43"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 2.34,
+        "Printed": "2.34 ± 0.32"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 2.36,
+        "Printed": "2.36 ± 0.05"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 2.61,
+        "Printed": "2.61 ± 0.32"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 3.15,
+        "Printed": "3.15 ± 0.13"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 3.07,
+        "Printed": "3.07 ± 0.26"
+       }
+      ]
+     },
+     {
+      "Name": "NaCl, external",
+      "Unit": "% of dry matter",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 1.51,
+        "Printed": "1.51 ± 0.29"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 3.55,
+        "Printed": "3.55 ± 0.17"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 3.59,
+        "Printed": "3.59 ± 0.33"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 3.63,
+        "Printed": "3.63 ± 0.12"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 3.29,
+        "Printed": "3.29 ± 0.07"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 3.09,
+        "Printed": "3.09 ± 0.29"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 2.98,
+        "Printed": "2.98 ± 0.26"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 2.92,
+        "Printed": "2.92 ± 0.28"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Brined 24 h at 16 Baumé or 12 h at 22 Baumé according to the dairy; the internal zone is a 6 cm cylinder from the centre, the external zone is taken after removing 1 cm of rind.",
+    "Samples": "3 replicate trials for each dairy, one cheese of each batch at each age",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Olaia Estrada and others, Salt Distribution in Raw Sheep Milk Cheese during Ripening and the Effect on Proteolysis and Lipolysis, Foods, 2019",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6462923/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "halloumi-brine",
+    "Cheese": "Halloumi from sheep milk, blocks of 10 x 10 x 3 cm",
+    "Across": "time in brine",
+    "AcrossUnit": "h",
+    "Lines": [
+     {
+      "Name": "salt at 20 °C in brine 7%",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 3,
+        "Value": 2.15,
+        "Printed": "2.15 ± 0.02"
+       },
+       {
+        "Label": "",
+        "At": 6,
+        "Value": 2.16,
+        "Printed": "2.16 ± 0.10"
+       },
+       {
+        "Label": "",
+        "At": 24,
+        "Value": 2.79,
+        "Printed": "2.79 ± 0.02"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 3.09,
+        "Printed": "3.09 ± 0.07"
+       }
+      ]
+     },
+     {
+      "Name": "salt at 20 °C in brine 10%",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 3,
+        "Value": 2.72,
+        "Printed": "2.72 ± 0.09"
+       },
+       {
+        "Label": "",
+        "At": 6,
+        "Value": 3.63,
+        "Printed": "3.63 ± 0.18"
+       },
+       {
+        "Label": "",
+        "At": 24,
+        "Value": 4.05,
+        "Printed": "4.05 ± 0.25"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 4.21,
+        "Printed": "4.21 ± 0.14"
+       }
+      ]
+     },
+     {
+      "Name": "salt at 20 °C in brine 13%",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 3,
+        "Value": 3.86,
+        "Printed": "3.86 ± 0.02"
+       },
+       {
+        "Label": "",
+        "At": 6,
+        "Value": 3.95,
+        "Printed": "3.95 ± 0.08"
+       },
+       {
+        "Label": "",
+        "At": 24,
+        "Value": 4.69,
+        "Printed": "4.69 ± 0.06"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 4.82,
+        "Printed": "4.82 ± 0.11"
+       }
+      ]
+     },
+     {
+      "Name": "salt at 4 °C in brine 7%",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 3,
+        "Value": 2.17,
+        "Printed": "2.17 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 6,
+        "Value": 2.39,
+        "Printed": "2.39 ± 0.11"
+       },
+       {
+        "Label": "",
+        "At": 24,
+        "Value": 2.77,
+        "Printed": "2.77 ± 0.03"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 2.98,
+        "Printed": "2.98 ± 0.04"
+       }
+      ]
+     },
+     {
+      "Name": "salt at 4 °C in brine 10%",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 3,
+        "Value": 2.92,
+        "Printed": "2.92 ± 0.15"
+       },
+       {
+        "Label": "",
+        "At": 6,
+        "Value": 3.72,
+        "Printed": "3.72 ± 0.09"
+       },
+       {
+        "Label": "",
+        "At": 24,
+        "Value": 3.98,
+        "Printed": "3.98 ± 0.07"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 4.08,
+        "Printed": "4.08 ± 0.07"
+       }
+      ]
+     },
+     {
+      "Name": "salt at 4 °C in brine 13%",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 3,
+        "Value": 3.68,
+        "Printed": "3.68 ± 0.20"
+       },
+       {
+        "Label": "",
+        "At": 6,
+        "Value": 4.19,
+        "Printed": "4.19 ± 0.07"
+       },
+       {
+        "Label": "",
+        "At": 24,
+        "Value": 4.89,
+        "Printed": "4.89 ± 0.07"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 4.97,
+        "Printed": "4.97 ± 0.10"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Brine to cheese 2.5 to 1 by volume to weight. Cheese without salt holds 0.10 ± 0.02 %.",
+    "Samples": "means of three trials",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Stelios Kaminarides and others, Influence of Salting Method on the Chemical and Texture Characteristics of Ovine Halloumi Cheese, Foods, 2019",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6678100/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Cheeses": [
+   "cheddar"
+  ],
+  "Microbes": []
+ },
+ {
+  "ID": "ripening",
+  "Title": "Ripening",
+  "Short": "Ripening",
+  "Stage": 2,
+  "Words": [
+   {
+    "Sentences": [
+     "A newborn cheese is usually salty yet bland in flavor and, for harder varieties, rubbery in texture.",
+     "This aging period (called ripening, or, from the French, affinage) lasts from a few days to several years.",
+     "As a cheese ages, microbes and enzymes transform texture and intensify flavor.",
+     "This transformation is largely a result of the breakdown of casein proteins and milkfat into a complex mix of amino acids, amines, and fatty acids.",
+     "Some cheeses have additional bacteria or molds intentionally introduced before or during aging.",
+     "In traditional cheesemaking, these microbes might be already present in the aging room; they are allowed to settle and grow on the stored cheeses.",
+     "More often today, prepared cultures are used, giving more consistent results and putting fewer constraints on the environment where the cheese ages."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390750228",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390750228
+    }
+   },
+   {
+    "Sentences": [
+     "Duration is dependent on the type of cheese and the desired quality, and typically ranges from \"three weeks to two or more years\".",
+     "These agents contribute to the three primary reactions that define cheese ripening: glycolysis, proteolysis, and lipolysis.",
+     "By taking the cheese through a series of maturation stages where temperature and relative humidity are carefully controlled, the cheese maker allows the surface mould to grow and the mould ripening of the cheese by fungi to occur.",
+     "Mould-ripened cheeses ripen faster than hard cheeses, in weeks as opposed to the typical months or even years.",
+     "This is because the fungi used are more biochemically active than the starter bacteria.",
+     "Where the ripening occurs is largely dependent on the type of cheese: some cheeses are surface ripened by moulds, such as Camembert and Brie; and some are ripened internally, such as Stilton."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese ripening",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1389548632",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1389548632
+    }
+   }
+  ],
+  "Article": "Cheese",
+  "Charts": [
+   {
+    "ID": "parmigiano-moisture",
+    "Cheese": "Parmigiano Reggiano",
+    "Across": "age",
+    "AcrossUnit": "months",
+    "Lines": [
+     {
+      "Name": "moisture",
+      "Unit": "g/100 g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 12,
+        "Value": 31.72,
+        "Printed": "31.72 c ± 0.07"
+       },
+       {
+        "Label": "",
+        "At": 18,
+        "Value": 30.61,
+        "Printed": "30.61 bc ± 2.42"
+       },
+       {
+        "Label": "",
+        "At": 24,
+        "Value": 29.39,
+        "Printed": "29.39 bc ± 1.83"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 28.86,
+        "Printed": "28.86 abc ± 0.48"
+       },
+       {
+        "Label": "",
+        "At": 40,
+        "Value": 28.03,
+        "Printed": "28.03 ab ± 0.31"
+       },
+       {
+        "Label": "",
+        "At": 50,
+        "Value": 25.34,
+        "Printed": "25.34 a ± 0.52"
+       }
+      ]
+     },
+     {
+      "Name": "protein",
+      "Unit": "g/100 g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 12,
+        "Value": 31.17,
+        "Printed": "31.17 a ± 0.07"
+       },
+       {
+        "Label": "",
+        "At": 18,
+        "Value": 33.72,
+        "Printed": "33.72 d ± 0.15"
+       },
+       {
+        "Label": "",
+        "At": 24,
+        "Value": 31.37,
+        "Printed": "31.37 ab ± 0.32"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 31.75,
+        "Printed": "31.75 bc ± 0.16"
+       },
+       {
+        "Label": "",
+        "At": 40,
+        "Value": 33.79,
+        "Printed": "33.79 d ± 0.11"
+       },
+       {
+        "Label": "",
+        "At": 50,
+        "Value": 31.93,
+        "Printed": "31.93 c ± 0.66"
+       }
+      ]
+     },
+     {
+      "Name": "fat",
+      "Unit": "g/100 g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 12,
+        "Value": 30.78,
+        "Printed": "30.78 ab ± 0.02"
+       },
+       {
+        "Label": "",
+        "At": 18,
+        "Value": 29.23,
+        "Printed": "29.23 a ± 2.33"
+       },
+       {
+        "Label": "",
+        "At": 24,
+        "Value": 32.61,
+        "Printed": "32.61 bc ± 2.14"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 32.48,
+        "Printed": "32.48 bc ± 0.38"
+       },
+       {
+        "Label": "",
+        "At": 40,
+        "Value": 30.43,
+        "Printed": "30.43 ab ± 0.30"
+       },
+       {
+        "Label": "",
+        "At": 50,
+        "Value": 35.74,
+        "Printed": "35.74 c ± 0.10"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Different wheels at each age, not one wheel followed through time. Age known to 1 month.",
+    "Samples": "12 cheeses from six factories, two for each age, analysed in duplicate",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Paolo D’Incecco and others, Impact of Extending Hard-Cheese Ripening: A Multiparameter Characterization of Parmigiano Reggiano Cheese Ripened up to 50 Months, Foods, 2020",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7143483/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "parmigiano-hardness",
+    "Cheese": "Parmigiano Reggiano",
+    "Across": "age",
+    "AcrossUnit": "months",
+    "Lines": [
+     {
+      "Name": "hardness",
+      "Unit": "N",
+      "Points": [
+       {
+        "Label": "",
+        "At": 12,
+        "Value": 11.96,
+        "Printed": "11.96 ± 1.57 a"
+       },
+       {
+        "Label": "",
+        "At": 18,
+        "Value": 15.98,
+        "Printed": "15.98 ± 0.29 abc"
+       },
+       {
+        "Label": "",
+        "At": 24,
+        "Value": 18.93,
+        "Printed": "18.93 ± 0.49 abcd"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 21.48,
+        "Printed": "21.48 ± 0.49 bcd"
+       },
+       {
+        "Label": "",
+        "At": 40,
+        "Value": 22.65,
+        "Printed": "22.65 ± 4.31 cbcd"
+       },
+       {
+        "Label": "",
+        "At": 50,
+        "Value": 25.2,
+        "Printed": "25.20 ± 3.53 d"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Different wheels at each age, not one wheel followed through time. Age known to 1 month.",
+    "Samples": "12 cheeses from six factories, two for each age",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Paolo D’Incecco and others, Impact of Extending Hard-Cheese Ripening: A Multiparameter Characterization of Parmigiano Reggiano Cheese Ripened up to 50 Months, Foods, 2020",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7143483/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "greve-eyes",
+    "Cheese": "Grevé (Sweden)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "Number of Eyes",
+      "Unit": "eyes per cheese",
+      "Points": [
+       {
+        "Label": "",
+        "At": 44,
+        "Value": 116.2,
+        "Printed": "116.20 ± 106.40a"
+       },
+       {
+        "Label": "",
+        "At": 170,
+        "Value": 153.7,
+        "Printed": "153.70 ± 108.40a"
+       }
+      ]
+     },
+     {
+      "Name": "Average eye volume (cm3)",
+      "Unit": "cm³",
+      "Points": [
+       {
+        "Label": "",
+        "At": 44,
+        "Value": 0.19,
+        "Printed": "0.19 ± 0.02b"
+       },
+       {
+        "Label": "",
+        "At": 170,
+        "Value": 0.87,
+        "Printed": "0.87 ± 0.37a"
+       }
+      ]
+     },
+     {
+      "Name": "Total eye volume (cm3)",
+      "Unit": "cm³",
+      "Points": [
+       {
+        "Label": "",
+        "At": 44,
+        "Value": 23.09,
+        "Printed": "23.09 ± 21.11b"
+       },
+       {
+        "Label": "",
+        "At": 170,
+        "Value": 113.43,
+        "Printed": "113.43 ± 47.09a"
+       }
+      ]
+     },
+     {
+      "Name": "Eye%",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 44,
+        "Value": 0.21,
+        "Printed": "0.21 ± 0.19b"
+       },
+       {
+        "Label": "",
+        "At": 170,
+        "Value": 1.07,
+        "Printed": "1.07 ± 0.41a"
+       }
+      ]
+     },
+     {
+      "Name": "Roundness of the eye",
+      "Unit": "",
+      "Points": [
+       {
+        "Label": "",
+        "At": 44,
+        "Value": 0.95,
+        "Printed": "0.95 ± 0.03b"
+       },
+       {
+        "Label": "",
+        "At": 170,
+        "Value": 0.89,
+        "Printed": "0.89 ± 0.03a"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Whole wheels in a medical CT scanner at 44 and 170 days; pasteurised cow milk, mesophilic starter and propionic bacteria.",
+    "Samples": "30 cheeses, 10 from each of three production batches",
+    "Spread": "standard deviation (assumed: the table does not say)",
+    "From": {
+     "Name": "Hasitha Priyashantha and others, Computed tomography (CT) scanning to visualize eye formation and internal structure in Grevé cheese, Heliyon, 2024",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11260913/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "cheddar-hardness",
+    "Cheese": "Cheddar-style cheese with commercial rennet (China)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "hardness",
+      "Unit": "N",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 15.69,
+        "Printed": "15.69aB ± 0.05"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 8.97,
+        "Printed": "8.97bB ± 0.04"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 8.47,
+        "Printed": "8.47cA ± 0.05"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 8.15,
+        "Printed": "8.15dA ± 0.06"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Ripened at 4 °C.",
+    "Samples": "triplicate analysis on duplicate trials",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Xiao Zhao and others, Change of proteolysis and sensory profile during ripening of Cheddar‐style cheese as influenced by a microbial rennet from rice wine, Food Science & Nutrition, 2019",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6475752/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Cheeses": [
+   "camembert",
+   "brie",
+   "stilton"
+  ],
+  "Microbes": []
+ },
+ {
+  "ID": "bloomy",
+  "Title": "White rinds",
+  "Short": "White rinds",
+  "Stage": 2,
+  "Words": [
+   {
+    "Sentences": [
+     "Bloomy-rind soft cheeses such as Brie or Camembert originated in France and are characterized by the growth of mold such as Penicillium camemberti on their surface."
+    ],
+    "From": {
+     "Name": "The Microbial Diversity on the Surface of Smear-Ripened Cheeses and Its Impact on Cheese Quality and Safety",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10814198/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "If white-mould spores have not been added to the cheese milk, the cheese maker applies them to the cheese either by spraying the cheese with a suspension of mould spores in water, or by immersing the cheese in a bath containing spores of, e.g., Penicillium candida.",
+     "Mould-ripened cheeses ripen faster than hard cheeses, in weeks as opposed to the typical months or even years."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese ripening",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1389548632",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1389548632
+    }
+   },
+   {
+    "Sentences": [
+     "The drained curd is taken out of the moulds, salted, inoculated with cheese culture (Penicillium camemberti or Brevibacterium linens), and aged in a controlled environment for at least four or five weeks."
+    ],
+    "From": {
+     "Name": "Wikipedia: Brie",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1375708115",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1375708115
+    }
+   },
+   {
+    "Sentences": [
+     "In smear-ripened and bloomy-rind cheeses, molds and certain yeasts metabolize lactic acid, increasing the surface pH to above 6.0."
+    ],
+    "From": {
+     "Name": "Microbiota and Cheese Quality",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13511756/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Camembert",
+  "Charts": [
+   {
+    "ID": "camembert-ph",
+    "Cheese": "Camembert made from microfiltered cow milk (experimental)",
+    "Across": "stage of making",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "pH, cheeses without added test bacteria",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "Milk before maturation",
+        "At": 0,
+        "Value": 6.44,
+        "Printed": "6.44 ± 0.03"
+       },
+       {
+        "Label": "Curd during draining",
+        "At": 0,
+        "Value": 6.02,
+        "Printed": "6.02 ± 0.04"
+       },
+       {
+        "Label": "Cheese at the end of moulding",
+        "At": 0,
+        "Value": 4.64,
+        "Printed": "4.64 ± 0.06"
+       },
+       {
+        "Label": "Cheese after salting",
+        "At": 0,
+        "Value": 4.63,
+        "Printed": "4.63 ± 0.06"
+       },
+       {
+        "Label": "Cheese after drying",
+        "At": 0,
+        "Value": 4.65,
+        "Printed": "4.65 ± 0.05"
+       },
+       {
+        "Label": "Cheese at the middle of ripening (D+10)",
+        "At": 0,
+        "Value": 4.73,
+        "Printed": "4.73 ± 0.04"
+       },
+       {
+        "Label": "Cheese at the end of ripening (D+20)",
+        "At": 0,
+        "Value": 5.1,
+        "Printed": "5.10 ± 0.02"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Times given in the paper, section 2: draining 3 h 20 min; end of moulding 3 h 45 min (so printed); after salting and after drying 1 day; ripening 10 and 20 days. Milk matured 2 h at 32 °C.",
+    "Samples": "means of 4 control batches; 10 pH measures per time of sampling over all cheeses, as the note prints it",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "M. P. Montet and others, Growth and Survival of Acid-Resistant and Non-Acid-Resistant Shiga-Toxin-Producing Escherichia coli Strains during the Manufacture and Ripening of Camembert Cheese, International Journal of Microbiology, 2009",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2774579/",
+     "Licence": "CC BY 3.0"
+    }
+   }
+  ],
+  "Cheeses": [
+   "brie",
+   "camembert"
+  ],
+  "Microbes": [
+   "penicillium-camemberti",
+   "geotrichum-candidum",
+   "brevibacterium-linens"
+  ]
+ },
+ {
+  "ID": "washed",
+  "Title": "Washed rinds",
+  "Short": "Washed rinds",
+  "Stage": 2,
+  "Words": [
+   {
+    "Sentences": [
+     "Washed-rind or smear-ripened cheeses are cheeses which are periodically treated with brine or mold-bearing agents.",
+     "This encourages the growth of certain bacteria on their surfaces which give them distinctive flavors.",
+     "Washed-rind cheeses are periodically cured in a solution of saltwater brine or mold-bearing agents that may include beer, wine, brandy and spices, making their surfaces amenable to a class of bacteria (Brevibacterium linens, the reddish-orange smear bacteria) that impart pungent odors and distinctive flavors and produce a firm, flavorful rind around the cheese.",
+     "Washed-rind cheeses can be soft (Limburger), semi-hard, or hard (Appenzeller).",
+     "The process requires regular washings, particularly in the early stages of production, making it quite labor-intensive compared to other methods of cheese production."
+    ],
+    "From": {
+     "Name": "Wikipedia: Washed-rind cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1324841101",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1324841101
+    }
+   },
+   {
+    "Sentences": [
+     "The growth of Brevibacterium linens, for example, creates an orange coat to cheeses."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese ripening",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1389548632",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1389548632
+    }
+   },
+   {
+    "Sentences": [
+     "S-rind cheeses are also smear-ripened with solutions of bacteria or fungi (most commonly Brevibacterium linens, Debaryomyces hansenii or Geotrichum candidum), which usually gives them a stronger flavor as the cheese matures.",
+     "In some cases, older cheeses are smeared on young cheeses to transfer the microorganisms."
+    ],
+    "From": {
+     "Name": "Wikipedia: Types of cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1389571976",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1389571976
+    }
+   },
+   {
+    "Sentences": [
+     "At the temporal scale, patterns of microbial successions can be observed in smear-ripened cheeses: during the beginning of ripening, yeasts colonize the cheese surface thanks to lactate utilization, resulting in an increase in pH, thus creating favorable conditions for the development of a complex bacterial community."
+    ],
+    "From": {
+     "Name": "Deciphering Rind Color Heterogeneity of Smear-Ripened Munster Cheese and Its Association with Microbiota",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11276107/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "In general, Brevibacterium linens were found to be essential for color development on red smear cheese, as it is known for its bright red-orange carotenoid type pigments, although a direct contribution to cheese coloration seems only be likely for a number higher than 10⁹ cfu cm⁻²."
+    ],
+    "From": {
+     "Name": "The Microbial Diversity on the Surface of Smear-Ripened Cheeses and Its Impact on Cheese Quality and Safety",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10814198/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Washed-rind cheese",
+  "Charts": [
+   {
+    "ID": "toma-rind",
+    "Cheese": "Toma Piemontese",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "microorganisms at 30 °C",
+      "Unit": "log10 CFU/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 0,
+        "Value": 7.76,
+        "Printed": "7.76 ± 0.01 (cA)"
+       },
+       {
+        "Label": "",
+        "At": 10,
+        "Value": 6.95,
+        "Printed": "6.95 ± 0.01 (fA)"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 7.5,
+        "Printed": "7.50 ± 0.02 (eA)"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 8.0,
+        "Printed": "8.00 ± 0.01 (bA)"
+       },
+       {
+        "Label": "",
+        "At": 40,
+        "Value": 8.0,
+        "Printed": "8.00 ± 0.04 (bA)"
+       },
+       {
+        "Label": "",
+        "At": 50,
+        "Value": 7.6,
+        "Printed": "7.60 ± 0.02 (dA)"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 8.3,
+        "Printed": "8.30 ± 0.02 (aA)"
+       }
+      ]
+     },
+     {
+      "Name": "yeasts",
+      "Unit": "log10 CFU/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 0,
+        "Value": 2.04,
+        "Printed": "2.04 ± 0.01 (eA)"
+       },
+       {
+        "Label": "",
+        "At": 10,
+        "Value": 6.0,
+        "Printed": "6.00 ± 0.02 (dA)"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 6.2,
+        "Printed": "6.20 ± 0.04 (cdA)"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 6.3,
+        "Printed": "6.30 ± 0.01 (cA)"
+       },
+       {
+        "Label": "",
+        "At": 40,
+        "Value": 7.6,
+        "Printed": "7.60 ± 0.02 (aA)"
+       },
+       {
+        "Label": "",
+        "At": 50,
+        "Value": 7.0,
+        "Printed": "7.00 ± 0.01 (bA)"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 7.48,
+        "Printed": "7.48 ± 0.01 (aA)"
+       }
+      ]
+     },
+     {
+      "Name": "moulds",
+      "Unit": "log10 CFU/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 0,
+        "Value": 1.3,
+        "Printed": "1.30 ± 0.01 (gA)"
+       },
+       {
+        "Label": "",
+        "At": 10,
+        "Value": 3.7,
+        "Printed": "3.70 ± 0.04 (fA)"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 4.4,
+        "Printed": "4.40 ± 0.01 (eA)"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 6.3,
+        "Printed": "6.30 ± 0.02 (dA)"
+       },
+       {
+        "Label": "",
+        "At": 40,
+        "Value": 7.3,
+        "Printed": "7.30 ± 0.04 (aA)"
+       },
+       {
+        "Label": "",
+        "At": 50,
+        "Value": 6.48,
+        "Printed": "6.48 ± 0.03 (cA)"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 7.08,
+        "Printed": "7.08 ± 0.02 (bA)"
+       }
+      ]
+     }
+    ],
+    "Conditions": "8 °C and 85% relative humidity, normal air. The ozone treated cheeses of the paper are left out.",
+    "Samples": "3 replicates",
+    "Spread": "standard error",
+    "From": {
+     "Name": "Vanessa Eramo and others, Industrial pilot‐scale study on the ripening and quality parameters of Toma Piemontese PDO raw milk cheese in ozone‐controlled atmosphere, Journal of the Science of Food and Agriculture, 2025",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12439086/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "toma-rind-colour",
+    "Cheese": "Toma Piemontese",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "rind lightness L*",
+      "Unit": "CIELAB L* (0 to 100)",
+      "Points": [
+       {
+        "Label": "",
+        "At": 0,
+        "Value": 85.41,
+        "Printed": "85.41 ± 0.50 (aA)"
+       },
+       {
+        "Label": "",
+        "At": 10,
+        "Value": 73.05,
+        "Printed": "73.05 ± 1.17 (bA)"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 71.15,
+        "Printed": "71.15 ± 1.76 (bcA)"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 65.67,
+        "Printed": "65.67 ± 1.50 (cA)"
+       },
+       {
+        "Label": "",
+        "At": 40,
+        "Value": 68.19,
+        "Printed": "68.19 ± 0.91 (bcA)"
+       },
+       {
+        "Label": "",
+        "At": 50,
+        "Value": 67.69,
+        "Printed": "67.69 ± 1.76 (bcA)"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 68.06,
+        "Printed": "68.06 ± 1.06 (bcA)"
+       }
+      ]
+     }
+    ],
+    "Conditions": "8 °C and 85% relative humidity, normal air. The ozone treated cheeses of the paper are left out.",
+    "Samples": "16 replicates",
+    "Spread": "standard error",
+    "From": {
+     "Name": "Vanessa Eramo and others, Industrial pilot‐scale study on the ripening and quality parameters of Toma Piemontese PDO raw milk cheese in ozone‐controlled atmosphere, Journal of the Science of Food and Agriculture, 2025",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12439086/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "smear-community",
+    "Cheese": "Smear-ripened cheese made in the laboratory with a known community",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "pH",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "",
+        "At": 0,
+        "Value": 6.69,
+        "Printed": "6.69"
+       },
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 4.66,
+        "Printed": "4.66"
+       },
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 4.45,
+        "Printed": "4.45"
+       },
+       {
+        "Label": "",
+        "At": 22,
+        "Value": 6.99,
+        "Printed": "6.99"
+       }
+      ]
+     },
+     {
+      "Name": "G. arilaitensis",
+      "Unit": "CFU/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 690000.0,
+        "Printed": "6.9 × 10^5"
+       },
+       {
+        "Label": "",
+        "At": 22,
+        "Value": 55000000.0,
+        "Printed": "5.5 × 10^7"
+       }
+      ]
+     },
+     {
+      "Name": "B. aurantiacum",
+      "Unit": "CFU/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 340000.0,
+        "Printed": "3.4 × 10^5"
+       },
+       {
+        "Label": "",
+        "At": 22,
+        "Value": 45000000.0,
+        "Printed": "4.5 × 10^7"
+       }
+      ]
+     },
+     {
+      "Name": "C. casei",
+      "Unit": "CFU/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 1000000.0,
+        "Printed": "1.0 × 10^6"
+       },
+       {
+        "Label": "",
+        "At": 22,
+        "Value": 1500000000.0,
+        "Printed": "1.5 × 10^9"
+       }
+      ]
+     },
+     {
+      "Name": "H. alvei",
+      "Unit": "CFU/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 1000000.0,
+        "Printed": "1.0 × 10^6"
+       },
+       {
+        "Label": "",
+        "At": 22,
+        "Value": 110000000.0,
+        "Printed": "1.1 × 10^8"
+       }
+      ]
+     },
+     {
+      "Name": "S. equorum",
+      "Unit": "CFU/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 1400000.0,
+        "Printed": "1.4 × 10^6"
+       },
+       {
+        "Label": "",
+        "At": 22,
+        "Value": 130000000.0,
+        "Printed": "1.3 × 10^8"
+       }
+      ]
+     },
+     {
+      "Name": "K. lactis",
+      "Unit": "CFU/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 0,
+        "Value": 52000.0,
+        "Printed": "5.2 × 10^4"
+       },
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 3000000.0,
+        "Printed": "3.0 × 10^6"
+       },
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 8300000.0,
+        "Printed": "8.3 × 10^6"
+       }
+      ]
+     },
+     {
+      "Name": "D. hansenii",
+      "Unit": "CFU/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 0,
+        "Value": 280000.0,
+        "Printed": "2.8 × 10^5"
+       },
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 3060000.0,
+        "Printed": "3.06 × 10^6"
+       },
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 13000000.0,
+        "Printed": "1.3 × 10^7"
+       },
+       {
+        "Label": "",
+        "At": 22,
+        "Value": 1000000.0,
+        "Printed": "1.0 × 10^6"
+       }
+      ]
+     },
+     {
+      "Name": "G. candidum",
+      "Unit": "CFU/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 0,
+        "Value": 300.0,
+        "Printed": "3.0 × 10^2"
+       },
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 110000.0,
+        "Printed": "1.1 × 10^5"
+       },
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 88000.0,
+        "Printed": "8.8 × 10^4"
+       },
+       {
+        "Label": "",
+        "At": 22,
+        "Value": 110000000.0,
+        "Printed": "1.1 × 10^8"
+       }
+      ]
+     },
+     {
+      "Name": "L. lactis S3+/S3-",
+      "Unit": "CFU/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 0,
+        "Value": 11000000.0,
+        "Printed": "1.1 × 10^7"
+       },
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 7500000000.0,
+        "Printed": "7.5 × 10^9"
+       },
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 5500000000.0,
+        "Printed": "5.5 × 10^9"
+       },
+       {
+        "Label": "",
+        "At": 22,
+        "Value": 420000000.0,
+        "Printed": "4.2 × 10^8"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Cheeses of about 25 g, ripened at 17 °C and 97% relative humidity after bacteria were smeared on at day 2. Reference production columns only.",
+    "Samples": "one reference production; counts are the average of two technical replicates",
+    "Spread": "",
+    "From": {
+     "Name": "Wenfan Cao and others, Investigation of Freezing and Freeze-Drying for Preserving and Re-Using a Whole Microbial Cheese Community, Foods, 2024",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11202935/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Cheeses": [
+   "limburger",
+   "munster",
+   "appenzeller"
+  ],
+  "Microbes": [
+   "geotrichum-candidum",
+   "brevibacterium-linens",
+   "debaryomyces-hansenii"
+  ]
+ },
+ {
+  "ID": "blue",
+  "Title": "Blue veins",
+  "Short": "Blue veins",
+  "Stage": 2,
+  "Words": [
+   {
+    "Sentences": [
+     "Blue cheese is any cheese made with the addition of cultures of edible molds, which create blue-green spots or veins through the cheese.",
+     "Some blue cheeses are injected with spores before the curds form, and others have spores mixed in with the curds after they form.",
+     "Then, the curd granules are knitted in molds to form cheese loaves with a relatively open texture.",
+     "Next, whey drainage continues for 10–48 hours in which no pressure is applied, but the molds are inverted frequently to promote this process.",
+     "At the beginning of this ripening process, the cheese loaves are punctured to create small openings to allow air to penetrate and support the growth of the aerobic Penicillium roqueforti cultures, thereby encouraging the formation of blue veins.",
+     "Throughout the ripening process, the total ketone content is constantly monitored as the distinctive flavor and aroma of blue cheese arises from methyl ketones (including 2-pentanone, 2-heptanone, and 2-nonanone) which are a metabolic product of Penicillium roqueforti."
+    ],
+    "From": {
+     "Name": "Wikipedia: Blue cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392193079",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392193079
+    }
+   },
+   {
+    "Sentences": [
+     "So-called blue cheese is created by inoculating a cheese with Penicillium roqueforti or Penicillium glaucum.",
+     "These cheeses have distinct blue veins, which gives them their name and, often, assertive flavors."
+    ],
+    "From": {
+     "Name": "Wikipedia: Types of cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1389571976",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1389571976
+    }
+   },
+   {
+    "Sentences": [
+     "Blue Stilton's distinctive blue veins are created by piercing the crust of the cheese with stainless steel needles, allowing air into the core."
+    ],
+    "From": {
+     "Name": "Wikipedia: Stilton",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392533297",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392533297
+    }
+   },
+   {
+    "Sentences": [
+     "To allow the blue mold to develop, the cheese needs oxygen; therefore, Bleu d’Auvergne is pierced with needles upon entering the aging cellar to promote internal aeration."
+    ],
+    "From": {
+     "Name": "Wikipedia: Bleu d'Auvergne",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1365686580",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1365686580
+    }
+   },
+   {
+    "Sentences": [
+     "Blue cheese receives this name due to the blue-veined appearance that results from the proliferation of the melanized fungal conidia (asexual spores) within aerated cavities in the cheese."
+    ],
+    "From": {
+     "Name": "Secondary Metabolites Produced by the Blue-Cheese Ripening Mold Penicillium roqueforti; Biosynthesis and Regulation Mechanisms",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10144355/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "In the case of P. roqueforti, growth of the fungus leads to the production of volatile and non-volatile flavour components and changes in cheese texture due to the metabolic action of the species, as well as the characteristic blue-green veined appearance of cheeses arising from fungal sporulation."
+    ],
+    "From": {
+     "Name": "New colours for old in the blue-cheese fungus Penicillium roqueforti",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10774375/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Blue cheese",
+  "Charts": [],
+  "Cheeses": [
+   "roquefort",
+   "stilton",
+   "gorgonzola"
+  ],
+  "Microbes": [
+   "penicillium-roqueforti",
+   "penicillium-glaucum"
+  ]
+ },
+ {
+  "ID": "eyes",
+  "Title": "Eyes and gas",
+  "Short": "Eyes",
+  "Stage": 2,
+  "Words": [
+   {
+    "Sentences": [
+     "Eyes are the round holes that are a characteristic feature of some Swiss-type cheeses (e.g. Emmentaler cheese) and some Dutch-type cheeses.",
+     "The eyes are formed by bubbles of carbon dioxide gas during the cheesemaking process.",
+     "The gas is produced by various species of bacteria in the cheese.",
+     "In Swiss-type cheeses, the eyes form as a result of the activity of propionic acid bacteria (Propionibacteria), notably Propionibacterium freudenreichii subsp. shermanii.",
+     "The CO₂ so produced accumulates at weak points in the curd, where it forms the bubbles that become the cheese's eyes.",
+     "In Swiss cheese production, the number and size of eyes declined in the 2000s.",
+     "This was due to increased hygiene standards, which reduced the number of dust particles in the milk around which gas bubbles form.",
+     "In Dutch-type cheeses, the CO₂ that forms the eyes results from the metabolisation of citrate by citrate-positive (\"Cit+\") strains of lactococci."
+    ],
+    "From": {
+     "Name": "Wikipedia: Eyes (cheese)",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1365800370",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1365800370
+    }
+   },
+   {
+    "Sentences": [
+     "Swiss starter cultures include Propionibacterium freudenreichii, which produces propionic acid and carbon dioxide gas bubbles during aging, giving Emmental cheese its holes or eyes."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390750228",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390750228
+    }
+   },
+   {
+    "Sentences": [
+     "In the 21st century it was discovered that the presence of the holes is due to microscopic hay dust that has been introduced into the milk during milking as well as bacterial activity.",
+     "Modern production techniques and milking machines are less susceptible to hay dust, and indeed 21st-century Swiss cheeses have fewer and smaller holes."
+    ],
+    "From": {
+     "Name": "Wikipedia: Emmental cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392668805",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392668805
+    }
+   },
+   {
+    "Sentences": [
+     "A hypothesis proposed by Swiss researchers in 2015 notes that particulate matter may also play a role in the holes' development and that modern sanitation, which eliminated debris such as hay dust in the milk, played a role in reduced hole size in Swiss cheeses, or even \"blind cheese\"."
+    ],
+    "From": {
+     "Name": "Wikipedia: Swiss cheese (North America)",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1382582189",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1382582189
+    }
+   },
+   {
+    "Sentences": [
+     "During ripening, this species drives the fermentation of lactate into propionate, acetate and CO₂, via the Wood-Werkman cycle, resulting in the formation of the characteristic “eyes” and flavor of these cheeses."
+    ],
+    "From": {
+     "Name": "The Complete Genome of Propionibacterium freudenreichii CIRM-BIA1T, a Hardy Actinobacterium with Food and Probiotic Applications",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2909200/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "Achieving the requisite saturation of the cheese matrix with CO₂ gas for eye formation demands a careful balance between high CO₂ production and controlled diffusion."
+    ],
+    "From": {
+     "Name": "Computed tomography (CT) scanning to visualize eye formation and internal structure in Grevé cheese",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11260913/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Eyes (cheese)",
+  "Charts": [
+   {
+    "ID": "greve-eyes",
+    "Cheese": "Grevé (Sweden)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "Number of Eyes",
+      "Unit": "eyes per cheese",
+      "Points": [
+       {
+        "Label": "",
+        "At": 44,
+        "Value": 116.2,
+        "Printed": "116.20 ± 106.40a"
+       },
+       {
+        "Label": "",
+        "At": 170,
+        "Value": 153.7,
+        "Printed": "153.70 ± 108.40a"
+       }
+      ]
+     },
+     {
+      "Name": "Average eye volume (cm3)",
+      "Unit": "cm³",
+      "Points": [
+       {
+        "Label": "",
+        "At": 44,
+        "Value": 0.19,
+        "Printed": "0.19 ± 0.02b"
+       },
+       {
+        "Label": "",
+        "At": 170,
+        "Value": 0.87,
+        "Printed": "0.87 ± 0.37a"
+       }
+      ]
+     },
+     {
+      "Name": "Total eye volume (cm3)",
+      "Unit": "cm³",
+      "Points": [
+       {
+        "Label": "",
+        "At": 44,
+        "Value": 23.09,
+        "Printed": "23.09 ± 21.11b"
+       },
+       {
+        "Label": "",
+        "At": 170,
+        "Value": 113.43,
+        "Printed": "113.43 ± 47.09a"
+       }
+      ]
+     },
+     {
+      "Name": "Eye%",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 44,
+        "Value": 0.21,
+        "Printed": "0.21 ± 0.19b"
+       },
+       {
+        "Label": "",
+        "At": 170,
+        "Value": 1.07,
+        "Printed": "1.07 ± 0.41a"
+       }
+      ]
+     },
+     {
+      "Name": "Roundness of the eye",
+      "Unit": "",
+      "Points": [
+       {
+        "Label": "",
+        "At": 44,
+        "Value": 0.95,
+        "Printed": "0.95 ± 0.03b"
+       },
+       {
+        "Label": "",
+        "At": 170,
+        "Value": 0.89,
+        "Printed": "0.89 ± 0.03a"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Whole wheels in a medical CT scanner at 44 and 170 days; pasteurised cow milk, mesophilic starter and propionic bacteria.",
+    "Samples": "30 cheeses, 10 from each of three production batches",
+    "Spread": "standard deviation (assumed: the table does not say)",
+    "From": {
+     "Name": "Hasitha Priyashantha and others, Computed tomography (CT) scanning to visualize eye formation and internal structure in Grevé cheese, Heliyon, 2024",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11260913/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "swiss-propionic",
+    "Cheese": "Swiss-type cheese (experimental), usual salt, starter L. helveticus CIRM-BIA103",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "Streptococcus thermophilus",
+      "Unit": "log10 CFU",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 8.15,
+        "Printed": "8.15b"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 7.68,
+        "Printed": "7.68c"
+       },
+       {
+        "Label": "",
+        "At": 34,
+        "Value": 5.95,
+        "Printed": "5.95e"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 4.97,
+        "Printed": "4.97e"
+       }
+      ]
+     },
+     {
+      "Name": "Lactobacillus helveticus",
+      "Unit": "log10 CFU",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 8.4,
+        "Printed": "8.40b"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 7.41,
+        "Printed": "7.41ab"
+       },
+       {
+        "Label": "",
+        "At": 34,
+        "Value": 5.83,
+        "Printed": "5.83a"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 5.42,
+        "Printed": "5.42a"
+       }
+      ]
+     },
+     {
+      "Name": "Propionibacterium freudenreichii",
+      "Unit": "log10 CFU",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 4.6,
+        "Printed": "4.60ab"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 4.91,
+        "Printed": "4.91ab"
+       },
+       {
+        "Label": "",
+        "At": 34,
+        "Value": 6.8,
+        "Printed": "6.80a"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 8.82,
+        "Printed": "8.82a"
+       }
+      ]
+     },
+     {
+      "Name": "pH",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 5.07,
+        "Printed": "5.07a"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 5.38,
+        "Printed": "5.38ab"
+       },
+       {
+        "Label": "",
+        "At": 34,
+        "Value": 5.43,
+        "Printed": "5.43a"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 5.49,
+        "Printed": "5.49a"
+       }
+      ]
+     },
+     {
+      "Name": "beta-casein left",
+      "Unit": "% of total N",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 29.37,
+        "Printed": "29.37a"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 24.04,
+        "Printed": "24.04ab"
+       },
+       {
+        "Label": "",
+        "At": 34,
+        "Value": 21.07,
+        "Printed": "21.07bc"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 12.4,
+        "Printed": "12.40a"
+       }
+      ]
+     },
+     {
+      "Name": "alpha-s1-casein left",
+      "Unit": "% of total N",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 47.8,
+        "Printed": "47.80a"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 36.97,
+        "Printed": "36.97ab"
+       },
+       {
+        "Label": "",
+        "At": 34,
+        "Value": 31.82,
+        "Printed": "31.82ab"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 20.94,
+        "Printed": "20.94bc"
+       }
+      ]
+     }
+    ],
+    "Conditions": "0.45 g salt/100 g cheese; the paper prints the counts per mL.",
+    "Samples": "means of three replicate cheeses",
+    "Spread": "",
+    "From": {
+     "Name": "Valérie Gagnaire and others, Little Impact of NaCl Reduction in Swiss-Type Cheese, Frontiers in Nutrition, 2022",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9243640/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Cheeses": [
+   "emmental",
+   "maasdam",
+   "swiss-cheese-north-america"
+  ],
+  "Microbes": [
+   "propionibacterium-freudenreichii"
+  ]
+ },
+ {
+  "ID": "water-activity",
+  "Title": "Water activity",
+  "Short": "Water it can use",
+  "Stage": 3,
+  "Words": [
+   {
+    "Sentences": [
+     "In food science, water activity (aw) of a food is the ratio of its vapor pressure to the vapor pressure of water at the same temperature, both taken at equilibrium.",
+     "Pure water has a water activity of one.",
+     "Put another way, aw is the equilibrium relative humidity (ERH) expressed as a fraction instead of as a percentage.",
+     "Lower aw substances tend to support fewer microorganisms since these get desiccated by the water migration.",
+     "Water activity is not simply a function of water concentration in food.",
+     "If a product is kept below a certain water activity, then mold growth is inhibited.",
+     "W. J. Scott first established that bacterial growth correlated with water activity, not water content, in 1953."
+    ],
+    "From": {
+     "Name": "Wikipedia: Water activity",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1338334272",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1338334272
+    }
+   }
+  ],
+  "Article": "Water activity",
+  "Charts": [
+   {
+    "ID": "sheep-salt",
+    "Cheese": "Teruel cheese, raw sheep milk, about 4 kg, dairy D1 (Spain)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "pH, internal",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 5.46,
+        "Printed": "5.46 ± 0.15"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 5.47,
+        "Printed": "5.47 ± 0.09"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 5.48,
+        "Printed": "5.48 ± 0.09"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 5.47,
+        "Printed": "5.47 ± 0.12"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 5.45,
+        "Printed": "5.45 ± 0.05"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 5.46,
+        "Printed": "5.46 ± 0.11"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 5.38,
+        "Printed": "5.38 ± 0.13"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 5.54,
+        "Printed": "5.54 ± 0.11"
+       }
+      ]
+     },
+     {
+      "Name": "pH, external",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 5.45,
+        "Printed": "5.45 ± 0.16"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 5.46,
+        "Printed": "5.46 ± 0.04"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 5.53,
+        "Printed": "5.53 ± 0.08"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 5.52,
+        "Printed": "5.52 ± 0.05"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 5.37,
+        "Printed": "5.37 ± 0.05"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 5.41,
+        "Printed": "5.41 ± 0.09"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 5.32,
+        "Printed": "5.32 ± 0.16"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 5.43,
+        "Printed": "5.43 ± 0.07"
+       }
+      ]
+     },
+     {
+      "Name": "water activity, internal",
+      "Unit": "aw",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 0.98,
+        "Printed": "0.98 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 0.98,
+        "Printed": "0.98 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 0.97,
+        "Printed": "0.97 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 0.97,
+        "Printed": "0.97 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 0.96,
+        "Printed": "0.96 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 0.96,
+        "Printed": "0.96 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 0.94,
+        "Printed": "0.94 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 0.92,
+        "Printed": "0.92 ± 0.00"
+       }
+      ]
+     },
+     {
+      "Name": "water activity, external",
+      "Unit": "aw",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 0.98,
+        "Printed": "0.98 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 0.97,
+        "Printed": "0.97 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 0.96,
+        "Printed": "0.96 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 0.95,
+        "Printed": "0.95 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 0.95,
+        "Printed": "0.95 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 0.95,
+        "Printed": "0.95 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 0.93,
+        "Printed": "0.93 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 0.91,
+        "Printed": "0.91 ± 0.00"
+       }
+      ]
+     },
+     {
+      "Name": "dry matter, internal",
+      "Unit": "% of cheese",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 54.3,
+        "Printed": "54.3 ± 1.0"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 55.9,
+        "Printed": "55.9 ± 5.1"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 55.1,
+        "Printed": "55.1 ± 1.8"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 57.0,
+        "Printed": "57.0 ± 0.7"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 59.3,
+        "Printed": "59.3 ± 0.6"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 60.0,
+        "Printed": "60.0 ± 1.1"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 63.6,
+        "Printed": "63.6 ± 1.3"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 66.6,
+        "Printed": "66.6 ± 1.1"
+       }
+      ]
+     },
+     {
+      "Name": "dry matter, external",
+      "Unit": "% of cheese",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 54.1,
+        "Printed": "54.1 ± 1.6"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 54.6,
+        "Printed": "54.6 ± 2.3"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 55.8,
+        "Printed": "55.8 ± 0.4"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 58.9,
+        "Printed": "58.9 ± 1.2"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 61.3,
+        "Printed": "61.3 ± 1.7"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 62.8,
+        "Printed": "62.8 ± 2.0"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 69.1,
+        "Printed": "69.1 ± 2.9"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 71.8,
+        "Printed": "71.8 ± 0.4"
+       }
+      ]
+     },
+     {
+      "Name": "NaCl, internal",
+      "Unit": "% of dry matter",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 1.27,
+        "Printed": "1.27 ± 0.08"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 1.7,
+        "Printed": "1.70 ± 0.13"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 1.92,
+        "Printed": "1.92 ± 0.43"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 2.34,
+        "Printed": "2.34 ± 0.32"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 2.36,
+        "Printed": "2.36 ± 0.05"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 2.61,
+        "Printed": "2.61 ± 0.32"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 3.15,
+        "Printed": "3.15 ± 0.13"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 3.07,
+        "Printed": "3.07 ± 0.26"
+       }
+      ]
+     },
+     {
+      "Name": "NaCl, external",
+      "Unit": "% of dry matter",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 1.51,
+        "Printed": "1.51 ± 0.29"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 3.55,
+        "Printed": "3.55 ± 0.17"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 3.59,
+        "Printed": "3.59 ± 0.33"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 3.63,
+        "Printed": "3.63 ± 0.12"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 3.29,
+        "Printed": "3.29 ± 0.07"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 3.09,
+        "Printed": "3.09 ± 0.29"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 2.98,
+        "Printed": "2.98 ± 0.26"
+       },
+       {
+        "Label": "",
+        "At": 240,
+        "Value": 2.92,
+        "Printed": "2.92 ± 0.28"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Brined 24 h at 16 Baumé or 12 h at 22 Baumé according to the dairy; the internal zone is a 6 cm cylinder from the centre, the external zone is taken after removing 1 cm of rind.",
+    "Samples": "3 replicate trials for each dairy, one cheese of each batch at each age",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Olaia Estrada and others, Salt Distribution in Raw Sheep Milk Cheese during Ripening and the Effect on Proteolysis and Lipolysis, Foods, 2019",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6462923/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Cheeses": [],
+  "Microbes": []
+ },
+ {
+  "ID": "proteolysis",
+  "Title": "How protein breaks down",
+  "Short": "Protein breaks down",
+  "Stage": 3,
+  "Words": [
+   {
+    "Sentences": [
+     "During proteolysis, chymosin and pepsin in rennet and milk plasmin are responsible for caseins’ cleavage: the peptides produced are, in turn, cleaved by other proteolytic enzymes into shorter peptides and amino acids, whose content increases during ripening by the action of bacterial aminopeptidases."
+    ],
+    "From": {
+     "Name": "Reduction in the Brining Time in Parmigiano Reggiano Cheese Production Minimally Affects Proteolysis, with No Effect on Sensory Properties",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8066690/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "Capillary electrophoresis demonstrated degradation of αs₁- and β-casein, indicating residual activity of both chymosin and plasmin.",
+     "Similarly, continuous release of free amino acids supported the activity of peptidases deriving from lysed bacterial cells."
+    ],
+    "From": {
+     "Name": "Impact of Extending Hard-Cheese Ripening: A Multiparameter Characterization of Parmigiano Reggiano Cheese Ripened up to 50 Months",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7143483/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "Free amino acids steadily increase during cheese aging; indeed, given the extensive proteolytic activity of P. roqueforti in blue-veined cheeses, free amino acids and amino-derived compounds are to be expected in abundance in long-ripened cheeses."
+    ],
+    "From": {
+     "Name": "Microbial and Biochemical Analyses of High-Quality, Long-Ripened, Blue-Veined Cabrales Cheese",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12248881/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Cheese",
+  "Charts": [
+   {
+    "ID": "parmigiano-amino",
+    "Cheese": "Parmigiano Reggiano",
+    "Across": "age",
+    "AcrossUnit": "months",
+    "Lines": [
+     {
+      "Name": "total free amino acids",
+      "Unit": "g/100 g protein",
+      "Points": [
+       {
+        "Label": "",
+        "At": 12,
+        "Value": 24.2,
+        "Printed": "24.2 ± 0.08 a"
+       },
+       {
+        "Label": "",
+        "At": 18,
+        "Value": 24.6,
+        "Printed": "24.6 ± 0.17 a"
+       },
+       {
+        "Label": "",
+        "At": 24,
+        "Value": 28.4,
+        "Printed": "28.4 ± 0.25 b"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 28.6,
+        "Printed": "28.6 ± 1.30 b"
+       },
+       {
+        "Label": "",
+        "At": 40,
+        "Value": 28.4,
+        "Printed": "28.4 ± 0.26 b"
+       },
+       {
+        "Label": "",
+        "At": 50,
+        "Value": 30.0,
+        "Printed": "30.0 ± 0.86 c"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Different wheels at each age, not one wheel followed through time. Age known to 1 month.",
+    "Samples": "12 cheeses from six factories, two for each age",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Paolo D’Incecco and others, Impact of Extending Hard-Cheese Ripening: A Multiparameter Characterization of Parmigiano Reggiano Cheese Ripened up to 50 Months, Foods, 2020",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7143483/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "swiss-propionic",
+    "Cheese": "Swiss-type cheese (experimental), usual salt, starter L. helveticus CIRM-BIA103",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "Streptococcus thermophilus",
+      "Unit": "log10 CFU",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 8.15,
+        "Printed": "8.15b"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 7.68,
+        "Printed": "7.68c"
+       },
+       {
+        "Label": "",
+        "At": 34,
+        "Value": 5.95,
+        "Printed": "5.95e"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 4.97,
+        "Printed": "4.97e"
+       }
+      ]
+     },
+     {
+      "Name": "Lactobacillus helveticus",
+      "Unit": "log10 CFU",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 8.4,
+        "Printed": "8.40b"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 7.41,
+        "Printed": "7.41ab"
+       },
+       {
+        "Label": "",
+        "At": 34,
+        "Value": 5.83,
+        "Printed": "5.83a"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 5.42,
+        "Printed": "5.42a"
+       }
+      ]
+     },
+     {
+      "Name": "Propionibacterium freudenreichii",
+      "Unit": "log10 CFU",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 4.6,
+        "Printed": "4.60ab"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 4.91,
+        "Printed": "4.91ab"
+       },
+       {
+        "Label": "",
+        "At": 34,
+        "Value": 6.8,
+        "Printed": "6.80a"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 8.82,
+        "Printed": "8.82a"
+       }
+      ]
+     },
+     {
+      "Name": "pH",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 5.07,
+        "Printed": "5.07a"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 5.38,
+        "Printed": "5.38ab"
+       },
+       {
+        "Label": "",
+        "At": 34,
+        "Value": 5.43,
+        "Printed": "5.43a"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 5.49,
+        "Printed": "5.49a"
+       }
+      ]
+     },
+     {
+      "Name": "beta-casein left",
+      "Unit": "% of total N",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 29.37,
+        "Printed": "29.37a"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 24.04,
+        "Printed": "24.04ab"
+       },
+       {
+        "Label": "",
+        "At": 34,
+        "Value": 21.07,
+        "Printed": "21.07bc"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 12.4,
+        "Printed": "12.40a"
+       }
+      ]
+     },
+     {
+      "Name": "alpha-s1-casein left",
+      "Unit": "% of total N",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 47.8,
+        "Printed": "47.80a"
+       },
+       {
+        "Label": "",
+        "At": 20,
+        "Value": 36.97,
+        "Printed": "36.97ab"
+       },
+       {
+        "Label": "",
+        "At": 34,
+        "Value": 31.82,
+        "Printed": "31.82ab"
+       },
+       {
+        "Label": "",
+        "At": 48,
+        "Value": 20.94,
+        "Printed": "20.94bc"
+       }
+      ]
+     }
+    ],
+    "Conditions": "0.45 g salt/100 g cheese; the paper prints the counts per mL.",
+    "Samples": "means of three replicate cheeses",
+    "Spread": "",
+    "From": {
+     "Name": "Valérie Gagnaire and others, Little Impact of NaCl Reduction in Swiss-Type Cheese, Frontiers in Nutrition, 2022",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9243640/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Cheeses": [],
+  "Microbes": [
+   "penicillium-roqueforti"
+  ]
+ },
+ {
+  "ID": "lipolysis",
+  "Title": "How fat breaks down",
+  "Short": "Fat breaks down",
+  "Stage": 3,
+  "Words": [
+   {
+    "Sentences": [
+     "Lipolysis refers to the hydrolysis of triglycerides and results in the liberation of free fatty acids (FFAs) that are important precursors of catabolic reactions that produce volatile compounds that contribute to cheese quality and flavor."
+    ],
+    "From": {
+     "Name": "Overview of a Surface-Ripened Cheese Community Functioning by Meta-Omics Analyses",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4395090/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "In fact, in extra-hard cheeses, an extensive lipolysis of triglycerides can occur, supported by both microbial and native milk enzymes like lipases and esterases, and the FFA produced can directly or indirectly contribute to cheese aroma development."
+    ],
+    "From": {
+     "Name": "Impact of Extending Hard-Cheese Ripening: A Multiparameter Characterization of Parmigiano Reggiano Cheese Ripened up to 50 Months",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7143483/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "Throughout the ripening process, the total ketone content is constantly monitored as the distinctive flavor and aroma of blue cheese arises from methyl ketones (including 2-pentanone, 2-heptanone, and 2-nonanone) which are a metabolic product of Penicillium roqueforti."
+    ],
+    "From": {
+     "Name": "Wikipedia: Blue cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392193079",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392193079
+    }
+   }
+  ],
+  "Article": "Blue cheese",
+  "Charts": [
+   {
+    "ID": "cheddar-ffa",
+    "Cheese": "Cheddar from cow milk (Pakistan)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "free fatty acids, ripened at 4 °C",
+      "Unit": "% (as oleic acid)",
+      "Points": [
+       {
+        "Label": "",
+        "At": 0,
+        "Value": 0.11,
+        "Printed": "0.11 ± 0.01h"
+       },
+       {
+        "Label": "",
+        "At": 40,
+        "Value": 0.14,
+        "Printed": "0.14 ± 0.02h"
+       },
+       {
+        "Label": "",
+        "At": 80,
+        "Value": 0.19,
+        "Printed": "0.19 ± 0.04g"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 0.26,
+        "Printed": "0.26 ± 0.03e"
+       }
+      ]
+     },
+     {
+      "Name": "free fatty acids, ripened at 12 °C",
+      "Unit": "% (as oleic acid)",
+      "Points": [
+       {
+        "Label": "",
+        "At": 0,
+        "Value": 0.11,
+        "Printed": "0.11 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 40,
+        "Value": 0.27,
+        "Printed": "0.27 ± 0.02e"
+       },
+       {
+        "Label": "",
+        "At": 80,
+        "Value": 0.47,
+        "Printed": "0.47 ± 0.04c"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 0.62,
+        "Printed": "0.62 ± 0.03a"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Milk standardised to 3.5% fat.",
+    "Samples": "three replicates, each analysed three times",
+    "Spread": "the table does not say; the methods say standard error",
+    "From": {
+     "Name": "Maryam Batool and others, Lipolysis and antioxidant properties of cow and buffalo cheddar cheese in accelerated ripening, Lipids in Health and Disease, 2018",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6169001/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Cheeses": [],
+  "Microbes": [
+   "penicillium-roqueforti"
+  ]
+ },
+ {
+  "ID": "crystals",
+  "Title": "Crystals",
+  "Short": "Crystals",
+  "Stage": 3,
+  "Words": [
+   {
+    "Sentences": [
+     "Both the L and the DL forms occur as crystals on the surface of aging Cheddar cheese."
+    ],
+    "From": {
+     "Name": "Wikipedia: Calcium lactate",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1380101813",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1380101813
+    }
+   },
+   {
+    "Sentences": [
+     "The texture is firm, with farmhouse traditional cheddar being slightly crumbly; it should also, if mature, contain large cheese crystals consisting of calcium lactate – often precipitated when matured for times longer than six months."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheddar",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1389889835",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1389889835
+    }
+   },
+   {
+    "Sentences": [
+     "In studies of Parmigiano-Reggiano and long-aged Gouda, PXRD has confirmed that hard (crunchy) crystals that form abundantly within these cheeses consist of tyrosine.",
+     "Furthermore, PXRD has tentatively identified the presence of an unusual form of crystalline leucine in large (up to 6 mm in diameter) spherical entities, or “pearls”, that occur abundantly in 2-year-old Parmigiano Reggiano and long-aged Gouda cheeses, and on the surface of rindless hard Italian-type cheese.",
+     "Crystals also sometimes develop profusely in the eyes of long-aged Gouda, which have been shown by PXRD to consist of tyrosine and the aforementioned presumptive form of crystalline leucine.",
+     "Finally, crystals have been shown by PXRD to form in the smears of soft washed-rind cheeses."
+    ],
+    "From": {
+     "Name": "Crystal fingerprinting: elucidating the crystals of Cheddar, Parmigiano-Reggiano, Gouda, and soft washed-rind cheeses using powder x-ray diffractometry",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4768243/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Calcium lactate",
+  "Charts": [
+   {
+    "ID": "gruyere-lactate",
+    "Cheese": "Swiss Gruyère-type model cheeses A to H",
+    "Across": "cheese",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "total lactate after 24 h",
+      "Unit": "mmol/kg",
+      "Points": [
+       {
+        "Label": "A",
+        "At": 0,
+        "Value": 158.0,
+        "Printed": "158"
+       },
+       {
+        "Label": "B",
+        "At": 0,
+        "Value": 158.0,
+        "Printed": "158"
+       },
+       {
+        "Label": "C",
+        "At": 0,
+        "Value": 153.0,
+        "Printed": "153"
+       },
+       {
+        "Label": "D",
+        "At": 0,
+        "Value": 155.0,
+        "Printed": "155"
+       },
+       {
+        "Label": "E",
+        "At": 0,
+        "Value": 157.0,
+        "Printed": "157"
+       },
+       {
+        "Label": "F",
+        "At": 0,
+        "Value": 155.0,
+        "Printed": "155"
+       },
+       {
+        "Label": "G",
+        "At": 0,
+        "Value": 155.0,
+        "Printed": "155"
+       },
+       {
+        "Label": "H",
+        "At": 0,
+        "Value": 159.0,
+        "Printed": "159"
+       }
+      ]
+     },
+     {
+      "Name": "total lactate after 6 months",
+      "Unit": "mmol/kg",
+      "Points": [
+       {
+        "Label": "A",
+        "At": 0,
+        "Value": 87.0,
+        "Printed": "87"
+       },
+       {
+        "Label": "B",
+        "At": 0,
+        "Value": 91.0,
+        "Printed": "91"
+       },
+       {
+        "Label": "C",
+        "At": 0,
+        "Value": 87.0,
+        "Printed": "87"
+       },
+       {
+        "Label": "D",
+        "At": 0,
+        "Value": 92.0,
+        "Printed": "92"
+       },
+       {
+        "Label": "E",
+        "At": 0,
+        "Value": 94.0,
+        "Printed": "94"
+       },
+       {
+        "Label": "F",
+        "At": 0,
+        "Value": 100.0,
+        "Printed": "100"
+       },
+       {
+        "Label": "G",
+        "At": 0,
+        "Value": 98.0,
+        "Printed": "98"
+       },
+       {
+        "Label": "H",
+        "At": 0,
+        "Value": 103.0,
+        "Printed": "103"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Vats of 90 L.",
+    "Samples": "8 cheeses, each with another natural whey culture",
+    "Spread": "",
+    "From": {
+     "Name": "Aline Moser and others, Population Dynamics of Lactobacillus helveticus in Swiss Gruyère-Type Cheese Manufactured With Natural Whey Cultures, Frontiers in Microbiology, 2018",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5893823/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "pearls",
+    "Cheese": "Parmigiano-Reggiano",
+    "Across": "part of the cheese",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "Total solids (%)",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "pearls",
+        "At": 0,
+        "Value": 79.09,
+        "Printed": "79.09"
+       },
+       {
+        "Label": "cheese around them",
+        "At": 0,
+        "Value": 70.37,
+        "Printed": "70.37"
+       }
+      ]
+     },
+     {
+      "Name": "Fat (%)",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "pearls",
+        "At": 0,
+        "Value": 28.0,
+        "Printed": "28"
+       },
+       {
+        "Label": "cheese around them",
+        "At": 0,
+        "Value": 32.0,
+        "Printed": "32"
+       }
+      ]
+     },
+     {
+      "Name": "FDM (%)",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "pearls",
+        "At": 0,
+        "Value": 35.4,
+        "Printed": "35.4"
+       },
+       {
+        "Label": "cheese around them",
+        "At": 0,
+        "Value": 45.5,
+        "Printed": "45.5"
+       }
+      ]
+     },
+     {
+      "Name": "Free leucine (%)",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "pearls",
+        "At": 0,
+        "Value": 1.0,
+        "Printed": "1.0"
+       }
+      ]
+     }
+    ],
+    "Conditions": "White pearls picked out and analysed.",
+    "Samples": "one composite sample from five commercial cheeses",
+    "Spread": "",
+    "From": {
+     "Name": "G. F. Tansman and others, Crystal fingerprinting: elucidating the crystals of Cheddar, Parmigiano-Reggiano, Gouda, and soft washed-rind cheeses using powder x-ray diffractometry, Dairy Science & Technology, 2015",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4768243/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Cheeses": [
+   "parmigiano-reggiano",
+   "gouda",
+   "cheddar"
+  ],
+  "Microbes": []
+ },
+ {
+  "ID": "melting",
+  "Title": "Melting and stretch",
+  "Short": "Melting",
+  "Stage": 3,
+  "Words": [
+   {
+    "Sentences": [
+     "At refrigerator temperatures, the fat in a piece of cheese is as hard as unsoftened butter, and its protein structure is stiff as well.",
+     "Above room temperatures, most hard cheeses melt.",
+     "Rennet-curdled cheeses have a gel-like protein matrix that is broken down by heat.",
+     "When enough protein bonds are broken, the cheese itself turns from a solid to a viscous liquid.",
+     "Acid-set cheeses, including halloumi, paneer, some whey cheeses and many varieties of fresh goat cheese, have a protein structure that remains intact at high temperatures.",
+     "When cooked, these cheeses just get firmer as water evaporates.",
+     "Some cheeses, like raclette, melt smoothly; many tend to become stringy or suffer from a separation of their fats.",
+     "Many of these can be coaxed into melting smoothly in the presence of acids or starch.",
+     "Fondue, with wine providing the acidity, is a good example of a smoothly melted cheese dish.",
+     "Elastic stringiness is a quality that is sometimes enjoyed, in dishes including pizza and Welsh rarebit.",
+     "The saying \"you can't melt cheese twice\" (meaning \"some things can only be done once\") refers to the fact that oils leach out during the first melting and are gone, leaving the non-meltable solids behind."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390750228",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390750228
+    }
+   },
+   {
+    "Sentences": [
+     "A traditional cheese consists of individual fat globules trapped in a network of casein, with calcium holding the casein molecules together.",
+     "Processed cheese adds a calcium-sequestering agent (often mistakenly called an \"emulsifier\", though \"emulsifying salt\" and \"emulsifying agent\" are valid descriptions) to stop calcium from being able to hold this casein network together.",
+     "Smaller groups of linked casein molecules are then able to better mix into the fat when melted, forming microscopic droplets instead of large lumps.",
+     "(Tartaric acid found in wine is the calcium-sequestering agent used in Swiss fondue.)"
+    ],
+    "From": {
+     "Name": "Wikipedia: Processed cheese",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1391060082",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1391060082
+    }
+   },
+   {
+    "Sentences": [
+     "Although it can be consumed raw, halloumi is often used in cooking and can be fried until brown (without melting) due to its higher-than-typical melting point."
+    ],
+    "From": {
+     "Name": "Wikipedia: Halloumi",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1389449140",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1389449140
+    }
+   },
+   {
+    "Sentences": [
+     "A previous study of cheese has shown similar thermo-rheological behavior and two temperature ranges, one at 20–35 °C and another at 50–65 °C with a faster rate of decrease for moduli that were respectively attributed to melting of the fat phase and softening of the protein matrix.",
+     "The melting of curds has been attributed to liquefaction of fat, and softening of protein matrix due to decreased number and strength of protein-protein bonds."
+    ],
+    "From": {
+     "Name": "Effect of Water Temperature and Time during Heating on Mass Loss and Rheology of Cheese Curds",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8623044/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "A decrease in calcium mass fraction from 0.65 to 0.48, 0.42 and 0.35% increases the cheese melting capacity by 1.4-, 2.1- and 2.6-fold, respectively, because of the reduction in the crosslinks between the casein micelles of the cheese matrix, which make the cheese softer and easier to melt."
+    ],
+    "From": {
+     "Name": "Mozzarella Cheese Stretching: A Minireview",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8157083/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Cheese",
+  "Charts": [
+   {
+    "ID": "curd-fusing",
+    "Cheese": "Mozzarella curd (Cagliata), 1 cm cubes, pH 5.6",
+    "Across": "water temperature",
+    "AcrossUnit": "°C",
+    "Lines": [
+     {
+      "Name": "Surface melting",
+      "Unit": "min",
+      "Points": [
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 4.0,
+        "Printed": "4"
+       },
+       {
+        "Label": "",
+        "At": 70,
+        "Value": 2.0,
+        "Printed": "2"
+       },
+       {
+        "Label": "",
+        "At": 80,
+        "Value": 1.0,
+        "Printed": "1"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 1.0,
+        "Printed": "1"
+       }
+      ]
+     },
+     {
+      "Name": "Fully fused",
+      "Unit": "min",
+      "Points": [
+       {
+        "Label": "",
+        "At": 70,
+        "Value": 4.0,
+        "Printed": "4"
+       },
+       {
+        "Label": "",
+        "At": 80,
+        "Value": 2.0,
+        "Printed": "2"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 2.0,
+        "Printed": "2"
+       }
+      ]
+     },
+     {
+      "Name": "Separated",
+      "Unit": "min",
+      "Points": [
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 12.0,
+        "Printed": "12"
+       },
+       {
+        "Label": "",
+        "At": 70,
+        "Value": 8.0,
+        "Printed": "8"
+       },
+       {
+        "Label": "",
+        "At": 80,
+        "Value": 8.0,
+        "Printed": "8"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 8.0,
+        "Printed": "8"
+       }
+      ]
+     }
+    ],
+    "Conditions": "30 g of curd in 30 g of 2.5% salt water, shaken at 125 rpm.",
+    "Samples": "each experiment in duplicate; looked at after 1, 2, 4, 8, 12 and 16 min",
+    "Spread": "",
+    "From": {
+     "Name": "Ran Feng and others, Effect of Water Temperature and Time during Heating on Mass Loss and Rheology of Cheese Curds, Foods, 2021",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8623044/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "melting",
+    "Cheese": "Commercial Cheddar and processed cheese slices (USA)",
+    "Across": "cheese",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "transition temperature by rheometer",
+      "Unit": "°C",
+      "Points": [
+       {
+        "Label": "Mild Cheddar",
+        "At": 0,
+        "Value": 54.33,
+        "Printed": "54.33 ± 1.30a"
+       },
+       {
+        "Label": "Extra-sharp Cheddar",
+        "At": 0,
+        "Value": 55.83,
+        "Printed": "55.83 ± 6.61a"
+       },
+       {
+        "Label": "PC slice-1",
+        "At": 0,
+        "Value": 64.33,
+        "Printed": "64.33 ± 0.76a"
+       },
+       {
+        "Label": "PC slice-2",
+        "At": 0,
+        "Value": 60.5,
+        "Printed": "60.50 ± 1.32b"
+       },
+       {
+        "Label": "PC slice-3",
+        "At": 0,
+        "Value": 46.66,
+        "Printed": "46.66 ± 0.58c"
+       },
+       {
+        "Label": "PC slice-4",
+        "At": 0,
+        "Value": 61.0,
+        "Printed": "61.00 ± 0.50b"
+       }
+      ]
+     },
+     {
+      "Name": "melting by thermal image",
+      "Unit": "°C",
+      "Points": [
+       {
+        "Label": "Mild Cheddar",
+        "At": 0,
+        "Value": 54.82,
+        "Printed": "54.82 ± 0.31a"
+       },
+       {
+        "Label": "Extra-sharp Cheddar",
+        "At": 0,
+        "Value": 56.4,
+        "Printed": "56.40 ± 0.10a"
+       },
+       {
+        "Label": "PC slice-1",
+        "At": 0,
+        "Value": 64.61,
+        "Printed": "64.61 ± 0.33a"
+       },
+       {
+        "Label": "PC slice-2",
+        "At": 0,
+        "Value": 61.28,
+        "Printed": "61.28 ± 0.27b"
+       },
+       {
+        "Label": "PC slice-3",
+        "At": 0,
+        "Value": 48.1,
+        "Printed": "48.10 ± 0.52c"
+       },
+       {
+        "Label": "PC slice-4",
+        "At": 0,
+        "Value": 61.42,
+        "Printed": "61.42 ± 0.36b"
+       }
+      ]
+     },
+     {
+      "Name": "spread in the tube melt test",
+      "Unit": "mm",
+      "Points": [
+       {
+        "Label": "Mild Cheddar",
+        "At": 0,
+        "Value": 57.4,
+        "Printed": "57.40 ± 4.83b"
+       },
+       {
+        "Label": "Extra-sharp Cheddar",
+        "At": 0,
+        "Value": 90.67,
+        "Printed": "90.67 ± 5.63a"
+       },
+       {
+        "Label": "PC slice-1",
+        "At": 0,
+        "Value": 40.98,
+        "Printed": "40.98 ± 0.99b"
+       },
+       {
+        "Label": "PC slice-2",
+        "At": 0,
+        "Value": 20.41,
+        "Printed": "20.41 ± 0.71c"
+       },
+       {
+        "Label": "PC slice-3",
+        "At": 0,
+        "Value": 88.53,
+        "Printed": "88.53 ± 3.83a"
+       },
+       {
+        "Label": "PC slice-4",
+        "At": 0,
+        "Value": 18.27,
+        "Printed": "18.27 ± 3.43c"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Heated 20 to 90 °C in the rheometer.",
+    "Samples": "2 Cheddars and 4 processed slices from 3 lots; in triplicate, each in duplicate",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Zeel Modi and others, Thermal imaging for estimating melting point in cheese: A cost-effective alternative to rheology, JDS Communications, 2025",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12414376/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "mozzarella-storage",
+    "Cheese": "Part-skim mozzarella (USA)",
+    "Across": "storage at 3.3 °C",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "hardness, first bite",
+      "Unit": "g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 5,
+        "Value": 3660.0,
+        "Printed": "3660 ± 1420 a"
+       },
+       {
+        "Label": "",
+        "At": 25,
+        "Value": 2440.0,
+        "Printed": "2440 ± 770 b"
+       },
+       {
+        "Label": "",
+        "At": 50,
+        "Value": 2580.0,
+        "Printed": "2580 ± 830 b"
+       },
+       {
+        "Label": "",
+        "At": 75,
+        "Value": 2140.0,
+        "Printed": "2140 ± 670 b"
+       }
+      ]
+     },
+     {
+      "Name": "springiness",
+      "Unit": "as printed",
+      "Points": [
+       {
+        "Label": "",
+        "At": 5,
+        "Value": 6.03,
+        "Printed": "6.03 ± 0.89 a"
+       },
+       {
+        "Label": "",
+        "At": 25,
+        "Value": 5.04,
+        "Printed": "5.04 ± 0.85 b"
+       },
+       {
+        "Label": "",
+        "At": 50,
+        "Value": 4.66,
+        "Printed": "4.66 ± 0.63 bc"
+       },
+       {
+        "Label": "",
+        "At": 75,
+        "Value": 4.19,
+        "Printed": "4.19 ± 0.72 c"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Machine test of cubes.",
+    "Samples": "means over two treatments and replicate batches",
+    "Spread": "as printed, not named in the table",
+    "From": {
+     "Name": "Katherine Rehberger and others, Sensory, Physical, and Functional Properties of Part‐Skim, Pasta Filata Mozzarella Made With or Without Lacticaseibacillus casei Adjunct Culture, Journal of Food Science, 2026",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155180/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "calcium",
+    "Cheese": "Cheddar, feta, juustoleipä and mozzarella",
+    "Across": "cheese",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "pH",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "Cheddar",
+        "At": 0,
+        "Value": 5.25,
+        "Printed": "5.25 ± 0.19a"
+       },
+       {
+        "Label": "Feta",
+        "At": 0,
+        "Value": 4.79,
+        "Printed": "4.79 ± 0.05b"
+       },
+       {
+        "Label": "Juustoleipa",
+        "At": 0,
+        "Value": 6.62,
+        "Printed": "6.62 ± 0.18c"
+       },
+       {
+        "Label": "Mozzarella",
+        "At": 0,
+        "Value": 5.56,
+        "Printed": "5.56 ± 0.02d"
+       }
+      ]
+     },
+     {
+      "Name": "Moisture (%)",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "Cheddar",
+        "At": 0,
+        "Value": 33.0,
+        "Printed": "33.0 ± 0.7a"
+       },
+       {
+        "Label": "Feta",
+        "At": 0,
+        "Value": 55.0,
+        "Printed": "55.0 ± 1.1b"
+       },
+       {
+        "Label": "Juustoleipa",
+        "At": 0,
+        "Value": 42.0,
+        "Printed": "42.0 ± 1.0c"
+       },
+       {
+        "Label": "Mozzarella",
+        "At": 0,
+        "Value": 50.0,
+        "Printed": "50.0 ± 0.5d"
+       }
+      ]
+     },
+     {
+      "Name": "Total Ca (%)",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "Cheddar",
+        "At": 0,
+        "Value": 0.86,
+        "Printed": "0.86 ± 0.03a"
+       },
+       {
+        "Label": "Feta",
+        "At": 0,
+        "Value": 0.46,
+        "Printed": "0.46 ± 0.00b"
+       },
+       {
+        "Label": "Juustoleipa",
+        "At": 0,
+        "Value": 0.76,
+        "Printed": "0.76 ± 0.06c"
+       },
+       {
+        "Label": "Mozzarella",
+        "At": 0,
+        "Value": 0.55,
+        "Printed": "0.55 ± 0.02d"
+       }
+      ]
+     },
+     {
+      "Name": "INSOL Ca (%)",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "Cheddar",
+        "At": 0,
+        "Value": 0.67,
+        "Printed": "0.67 ± 0.02a"
+       },
+       {
+        "Label": "Feta",
+        "At": 0,
+        "Value": 0.15,
+        "Printed": "0.15 ± 0.02b"
+       },
+       {
+        "Label": "Juustoleipa",
+        "At": 0,
+        "Value": 0.67,
+        "Printed": "0.67 ± 0.03c"
+       },
+       {
+        "Label": "Mozzarella",
+        "At": 0,
+        "Value": 0.41,
+        "Printed": "0.41 ± 0.01d"
+       }
+      ]
+     },
+     {
+      "Name": "INSOL Ca of total Ca (%)",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "Cheddar",
+        "At": 0,
+        "Value": 79.0,
+        "Printed": "79 ± 3a"
+       },
+       {
+        "Label": "Feta",
+        "At": 0,
+        "Value": 33.0,
+        "Printed": "33 ± 4b"
+       },
+       {
+        "Label": "Juustoleipa",
+        "At": 0,
+        "Value": 88.0,
+        "Printed": "88 ± 7c"
+       },
+       {
+        "Label": "Mozzarella",
+        "At": 0,
+        "Value": 75.0,
+        "Printed": "75 ± 4ad"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Calcium bound to casein (insoluble) by an acid and base method.",
+    "Samples": "all testing in triplicate",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Rachel Lindstrom and others, Determination of insoluble calcium content in Cheddar, feta, Juustoleipa, and mozzarella cheeses using acid-base buffering curves, JDS Communications, 2024",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11770297/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "baking-moisture",
+    "Cheese": "Seven to eight commercial cheeses together",
+    "Across": "baking temperature",
+    "AcrossUnit": "°C",
+    "Lines": [
+     {
+      "Name": "mean moisture loss rate",
+      "Unit": "g/s",
+      "Points": [
+       {
+        "Label": "",
+        "At": 100,
+        "Value": 0.0014,
+        "Printed": "0.0014"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 0.0017,
+        "Printed": "0.0017"
+       },
+       {
+        "Label": "",
+        "At": 140,
+        "Value": 0.0022,
+        "Printed": "0.0022"
+       },
+       {
+        "Label": "",
+        "At": 160,
+        "Value": 0.0028,
+        "Printed": "0.0028"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 0.0033,
+        "Printed": "0.0033"
+       },
+       {
+        "Label": "",
+        "At": 200,
+        "Value": 0.0039,
+        "Printed": "0.0039"
+       }
+      ]
+     }
+    ],
+    "Conditions": "2, 4 or 6 g of cheese for 5 min in a halogen moisture analyser.",
+    "Samples": "720 readings at each temperature",
+    "Spread": "",
+    "From": {
+     "Name": "Justyna Tarapata and others, Moisture Loss from Cheese During Baking: Influence of Cheese Type, Cheese Mass, and Temperature, Foods, 2025",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11764551/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Cheeses": [],
+  "Microbes": []
+ }
+]

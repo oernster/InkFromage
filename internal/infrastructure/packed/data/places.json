@@ -1,0 +1,372 @@
+[
+ {
+  "Code": "AL",
+  "Name": "Albania",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "DZ",
+  "Name": "Algeria",
+  "Continent": "Africa"
+ },
+ {
+  "Code": "AR",
+  "Name": "Argentina",
+  "Continent": "South America"
+ },
+ {
+  "Code": "AM",
+  "Name": "Armenia",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "AT",
+  "Name": "Austria",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "BD",
+  "Name": "Bangladesh",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "BE",
+  "Name": "Belgium",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "BJ",
+  "Name": "Benin",
+  "Continent": "Africa"
+ },
+ {
+  "Code": "BT",
+  "Name": "Bhutan",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "BA",
+  "Name": "Bosnia and Herzegovina",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "BR",
+  "Name": "Brazil",
+  "Continent": "South America"
+ },
+ {
+  "Code": "BG",
+  "Name": "Bulgaria",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "CA",
+  "Name": "Canada",
+  "Continent": "North America"
+ },
+ {
+  "Code": "CL",
+  "Name": "Chile",
+  "Continent": "South America"
+ },
+ {
+  "Code": "CN",
+  "Name": "China",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "CO",
+  "Name": "Colombia",
+  "Continent": "South America"
+ },
+ {
+  "Code": "CR",
+  "Name": "Costa Rica",
+  "Continent": "North America"
+ },
+ {
+  "Code": "HR",
+  "Name": "Croatia",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "CY",
+  "Name": "Cyprus",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "CZ",
+  "Name": "Czech Republic",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "DK",
+  "Name": "Denmark",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "EG",
+  "Name": "Egypt",
+  "Continent": "Africa"
+ },
+ {
+  "Code": "ET",
+  "Name": "Ethiopia",
+  "Continent": "Africa"
+ },
+ {
+  "Code": "FI",
+  "Name": "Finland",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "FR",
+  "Name": "France",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "GE",
+  "Name": "Georgia",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "DE",
+  "Name": "Germany",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "GR",
+  "Name": "Greece",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "HN",
+  "Name": "Honduras",
+  "Continent": "North America"
+ },
+ {
+  "Code": "HU",
+  "Name": "Hungary",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "IN",
+  "Name": "India",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "ID",
+  "Name": "Indonesia",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "IR",
+  "Name": "Iran",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "IE",
+  "Name": "Ireland",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "IL",
+  "Name": "Israel",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "IT",
+  "Name": "Italy",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "JP",
+  "Name": "Japan",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "XK",
+  "Name": "Kosovo",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "LV",
+  "Name": "Latvia",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "LB",
+  "Name": "Lebanon",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "MT",
+  "Name": "Malta",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "MR",
+  "Name": "Mauritania",
+  "Continent": "Africa"
+ },
+ {
+  "Code": "MX",
+  "Name": "Mexico",
+  "Continent": "North America"
+ },
+ {
+  "Code": "MN",
+  "Name": "Mongolia",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "NP",
+  "Name": "Nepal",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "NL",
+  "Name": "Netherlands",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "NI",
+  "Name": "Nicaragua",
+  "Continent": "North America"
+ },
+ {
+  "Code": "NG",
+  "Name": "Nigeria",
+  "Continent": "Africa"
+ },
+ {
+  "Code": "MK",
+  "Name": "North Macedonia",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "NO",
+  "Name": "Norway",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "PK",
+  "Name": "Pakistan",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "PS",
+  "Name": "Palestine",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "PY",
+  "Name": "Paraguay",
+  "Continent": "South America"
+ },
+ {
+  "Code": "PH",
+  "Name": "Philippines",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "PL",
+  "Name": "Poland",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "PT",
+  "Name": "Portugal",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "RO",
+  "Name": "Romania",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "RU",
+  "Name": "Russia",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "RS",
+  "Name": "Serbia",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "SK",
+  "Name": "Slovakia",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "SI",
+  "Name": "Slovenia",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "KR",
+  "Name": "South Korea",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "ES",
+  "Name": "Spain",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "SE",
+  "Name": "Sweden",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "CH",
+  "Name": "Switzerland",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "SY",
+  "Name": "Syria",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "TN",
+  "Name": "Tunisia",
+  "Continent": "Africa"
+ },
+ {
+  "Code": "TR",
+  "Name": "Turkey",
+  "Continent": "Asia"
+ },
+ {
+  "Code": "UA",
+  "Name": "Ukraine",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "GB",
+  "Name": "United Kingdom",
+  "Continent": "Europe"
+ },
+ {
+  "Code": "US",
+  "Name": "United States",
+  "Continent": "North America"
+ },
+ {
+  "Code": "UY",
+  "Name": "Uruguay",
+  "Continent": "South America"
+ },
+ {
+  "Code": "VE",
+  "Name": "Venezuela",
+  "Continent": "South America"
+ },
+ {
+  "Code": "YE",
+  "Name": "Yemen",
+  "Continent": "Asia"
+ }
+]

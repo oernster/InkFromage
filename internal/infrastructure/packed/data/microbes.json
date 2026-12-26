@@ -1,0 +1,1665 @@
+[
+ {
+  "ID": "penicillium-roqueforti",
+  "Name": "Penicillium roqueforti",
+  "Group": 0,
+  "Role": "blue mould",
+  "Older": [],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/5082/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Penicillium roqueforti is a common saprotrophic fungus in the genus Penicillium.",
+     "The fungus has been a constituent of Roquefort, Stilton, Danish blue, Cabrales, and other blue cheeses.",
+     "First described by the American mycologist Charles Thom in 1906, P. roqueforti was initially described as heterogeneous species of blue-green, sporulating fungi.",
+     "P. roqueforti can tolerate cold temperatures, low oxygen levels, and both alkali and weaker acid preservatives, which allows the fungi to thrive and be found in dairy environments, such as cheese."
+    ],
+    "From": {
+     "Name": "Wikipedia: Penicillium roqueforti",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1391687956",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1391687956
+    }
+   },
+   {
+    "Sentences": [
+     "In addition, asexual sporulation of the fungus in cavities of the cheese results in the characteristic blue-veined appearance, with commercial strains being sold partly on the basis of colour development."
+    ],
+    "From": {
+     "Name": "New colours for old in the blue-cheese fungus Penicillium roqueforti",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10774375/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Penicillium roqueforti",
+  "Cheeses": [
+   "roquefort",
+   "stilton",
+   "cabrales",
+   "danish-blue"
+  ],
+  "Steps": [
+   "blue",
+   "proteolysis",
+   "lipolysis"
+  ],
+  "Picture": {
+   "File": "Penicillium roqueforti. makro. I.JPG",
+   "Address": "https://commons.wikimedia.org/wiki/File:Penicillium_roqueforti._makro._I.JPG",
+   "Maker": "De-okin",
+   "Licence": "CC BY-SA 3.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Penicillium_roqueforti._makro._I.JPG/960px-Penicillium_roqueforti._makro._I.JPG",
+   "Sum": "2dd9d8d57a9b770662099f9977a5472d6130ce9b90c2b4fe3ca24d83cf1973f9"
+  }
+ },
+ {
+  "ID": "penicillium-camemberti",
+  "Name": "Penicillium camemberti",
+  "Group": 0,
+  "Role": "white mould",
+  "Older": [
+   "Penicillium caseicola"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/5075/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Penicillium camemberti is a species of fungus in the genus Penicillium.",
+     "It is used in the production of soft-ripened cheeses, including Camembert, Brie, Langres, Coulommiers, and Cambozola, on which colonies of P. camemberti form a hard, white crust.",
+     "The fungus was first described by Dr. Charles Thom in 1906.",
+     "The fungus originated through artificial selection of P. biforme around 1900, which in turn was a result of artificial selection among P. fuscoglaucum."
+    ],
+    "From": {
+     "Name": "Wikipedia: Penicillium camemberti",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1379658287",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1379658287
+    }
+   }
+  ],
+  "Article": "Penicillium camemberti",
+  "Cheeses": [
+   "camembert",
+   "brie",
+   "langres",
+   "coulommiers"
+  ],
+  "Steps": [
+   "bloomy"
+  ],
+  "Picture": {
+   "File": "Pcamemberti.jpg",
+   "Address": "https://commons.wikimedia.org/wiki/File:Pcamemberti.jpg",
+   "Maker": "John W. Harshberger",
+   "Licence": "Public domain",
+   "LicenceAddress": "",
+   "Copy": "https://upload.wikimedia.org/wikipedia/commons/9/92/Pcamemberti.jpg",
+   "Sum": "1cb49738552c3a728c53dc24f076f6ac3d3cededf80257481ccd6ccb8995bd6c"
+  }
+ },
+ {
+  "ID": "penicillium-biforme",
+  "Name": "Penicillium biforme",
+  "Group": 0,
+  "Role": "grey-green mould",
+  "Older": [],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/707954/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "P. biforme, the gray-green mold used in cheesemaking.",
+     "Used in the bluish Brie cheese from before the 20th century.",
+     "Still used to make hard and blue cheeses and dried sausages."
+    ],
+    "From": {
+     "Name": "Wikipedia: Penicillium commune",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1377193891",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1377193891
+    }
+   }
+  ],
+  "Article": "Penicillium commune",
+  "Cheeses": [
+   "brie"
+  ],
+  "Steps": []
+ },
+ {
+  "ID": "penicillium-commune",
+  "Name": "Penicillium commune",
+  "Group": 0,
+  "Role": "wild and spoiling mould",
+  "Older": [],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/36653/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "It is known as one of the most common fungi spoilage moulds on cheese.",
+     "Penicillium commune is considered an ancestral wild relative of the fungus species P. camemberti, a mould commonly used in the production of soft cheese.",
+     "Being the wild ancestor of P. camemberti, the name P. commune is then paraphyletic."
+    ],
+    "From": {
+     "Name": "Wikipedia: Penicillium commune",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1377193891",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1377193891
+    }
+   }
+  ],
+  "Article": "Penicillium commune",
+  "Cheeses": [],
+  "Steps": []
+ },
+ {
+  "ID": "penicillium-glaucum",
+  "Name": "Penicillium glaucum",
+  "Group": 0,
+  "Role": "blue mould (old name)",
+  "Older": [],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": null,
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Penicillium glaucum is a mold that is used in the making of some types of blue cheese, including Bleu de Gex, Rochebaron, and some varieties of Bleu d'Auvergne and Gorgonzola."
+    ],
+    "From": {
+     "Name": "Wikipedia: Penicillium glaucum",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1379658293",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1379658293
+    }
+   }
+  ],
+  "Article": "Penicillium glaucum",
+  "Cheeses": [
+   "bleu-de-gex",
+   "bleu-dauvergne",
+   "gorgonzola"
+  ],
+  "Steps": [
+   "blue"
+  ],
+  "Picture": {
+   "File": "Penicillium glaucum conidiophores.jpg",
+   "Address": "https://commons.wikimedia.org/wiki/File:Penicillium_glaucum_conidiophores.jpg",
+   "Maker": "Zopf, Wilhelm Friedrich",
+   "Licence": "Public domain",
+   "LicenceAddress": "",
+   "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Penicillium_glaucum_conidiophores.jpg/960px-Penicillium_glaucum_conidiophores.jpg",
+   "Sum": "10ce72ee13989ead588ae08d599e0d258ae9b6d51000038c0a59c75bc097f5fe"
+  }
+ },
+ {
+  "ID": "geotrichum-candidum",
+  "Name": "Geotrichum candidum",
+  "Group": 0,
+  "Role": "yeast-like mould",
+  "Older": [
+   "Galactomyces britannicus",
+   "Galactomyces candidus",
+   "Oospora lactis"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1173061/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "G. candidum is used widely in the production of certain dairy products including rind cheeses such as Camembert, Saint-Nectaire, Reblochon, and others.",
+     "The optimum pH range for growth on cheese ranges from 4.4 to 6.7.",
+     "The fungus colonizes nearly the entire surface of the cheese during the early stages of ripening.",
+     "It is found on soft cheeses like Camembert cheese and semi-hard cheese Saint-Nectaire and Reblochon."
+    ],
+    "From": {
+     "Name": "Wikipedia: Geotrichum candidum",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1374351586",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1374351586
+    }
+   },
+   {
+    "Sentences": [
+     "Geotrichum candidum has been identified as a main species in cheese rinds, causing preliminary deacidification and facilitating microbial succession by creating favorable conditions for the secondary bacterial and fungal communities."
+    ],
+    "From": {
+     "Name": "Advances in Shotgun Metagenomics for Cheese Microbiology: From Microbial Dynamics to Functional Insights",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840160/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Geotrichum candidum",
+  "Cheeses": [
+   "camembert",
+   "saint-nectaire",
+   "reblochon"
+  ],
+  "Steps": [
+   "bloomy",
+   "washed"
+  ],
+  "Picture": {
+   "File": "Phenotypic and Genetic Characterization of the Cheese Ripening Yeast Geotrichum candidum",
+   "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7220993/",
+   "Maker": "Vincent Perkins, Stéphanie Vignola, Marie-Hélène Lessard, Pier-Luc Plante, Jacques Corbeil, Eric Dugat-Bony, Michel Frenette, Steve Labrie",
+   "Licence": "CC BY 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by/4.0/",
+   "Copy": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7220993.1/fmicb-11-00737-g001.jpg",
+   "Sum": "f5afd402ea834b1914d9956bc381b85bf3eb25b24204ee55e60ee5f4cf758543"
+  }
+ },
+ {
+  "ID": "mucor-lanceolatus",
+  "Name": "Mucor lanceolatus",
+  "Group": 0,
+  "Role": "grey mould",
+  "Older": [],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1091291/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Selected Mucor strains are used to ripen some semi-soft cheeses including Saint Nectaire, Tomme de Savoie, or Taleggio (Fox and McSweeney 2004) by producing lipases and proteases that contribute to the distinctive flavors, texture, or nutritional quality of these cheeses (Hermet et al. 2012)."
+    ],
+    "From": {
+     "Name": "Fungal communities on alpine cheese rinds in Southern Switzerland",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10008522/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "They included well-known species commonly added as ripening cultures in cheese-making (Geotrichum candidum (teleomorph Galactomyces candidus), Debaryomyces hansenii, Diutina catenulata, Fusarium domesticum, Kluyveromyces lactis, Mucor lanceolatus, Penicillium camemberti, Penicillium roqueforti, and Scopulariopsis flava)."
+    ],
+    "From": {
+     "Name": "A comprehensive, large-scale analysis of “terroir” cheese and milk microbiota reveals profiles strongly shaped by both geographical and human factors",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11301721/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Mucor",
+  "Cheeses": [
+   "tomme",
+   "tomme-de-savoie",
+   "taleggio"
+  ],
+  "Steps": [],
+  "Picture": {
+   "File": "Fungal networks shape dynamics of bacterial dispersal and community assembly in cheese rind microbiomes",
+   "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5780524/",
+   "Maker": "Yuanchen Zhang, Erik K. Kastman, Jeffrey S. Guasto, Benjamin E. Wolfe",
+   "Licence": "CC BY 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by/4.0/",
+   "Copy": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5780524.1/41467_2017_2522_Fig1_HTML.jpg",
+   "Sum": "dbc70111796d39a5b0f96ab9e2224ff913deb075c171b3b55255be784138e12e"
+  }
+ },
+ {
+  "ID": "mucor-racemosus",
+  "Name": "Mucor racemosus",
+  "Group": 0,
+  "Role": "grey mould",
+  "Older": [
+   "Mucor varians"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/4841/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Mucor racemosus is a rapidly growing, weedy mould belonging to the division Mucoromycota.",
+     "Industrial use of the fungus is in the production of enzymes and the manufacture of certain dairy foods.",
+     "Typically, it is often seen on plant-based materials such as soft fruit, fruit juice and marmalade but it has also been isolated from non-plant sources like soft camembert cheese."
+    ],
+    "From": {
+     "Name": "Wikipedia: Mucor racemosus",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1369641789",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1369641789
+    }
+   }
+  ],
+  "Article": "Mucor racemosus",
+  "Cheeses": [
+   "camembert"
+  ],
+  "Steps": [],
+  "Picture": {
+   "File": "Mucor racemosus.jpg",
+   "Address": "https://commons.wikimedia.org/wiki/File:Mucor_racemosus.jpg",
+   "Maker": "Medmyco",
+   "Licence": "CC BY-SA 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Mucor_racemosus.jpg/960px-Mucor_racemosus.jpg",
+   "Sum": "e0964c15df279af94c3a0c7c040f4ecff780d01babfb8ac09fa5508520e9a8b9"
+  }
+ },
+ {
+  "ID": "scopulariopsis-brevicaulis",
+  "Name": "Scopulariopsis brevicaulis",
+  "Group": 0,
+  "Role": "late rind mould",
+  "Older": [
+   "Microascus brevicaulis"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/561152/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Scopulariopsis has also been commonly identified in long-ripened cheeses, included VB."
+    ],
+    "From": {
+     "Name": "Austrian Raw-Milk Hard-Cheese Ripening Involves Successional Dynamics of Non-Inoculated Bacteria and Fungi",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7763656/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "They included well-known species commonly added as ripening cultures in cheese-making (Geotrichum candidum (teleomorph Galactomyces candidus), Debaryomyces hansenii, Diutina catenulata, Fusarium domesticum, Kluyveromyces lactis, Mucor lanceolatus, Penicillium camemberti, Penicillium roqueforti, and Scopulariopsis flava)."
+    ],
+    "From": {
+     "Name": "A comprehensive, large-scale analysis of “terroir” cheese and milk microbiota reveals profiles strongly shaped by both geographical and human factors",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11301721/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "",
+  "Cheeses": [],
+  "Steps": [],
+  "Picture": {
+   "File": "Scopulariopsis brevicaulis.jpg",
+   "Address": "https://commons.wikimedia.org/wiki/File:Scopulariopsis_brevicaulis.jpg",
+   "Maker": "Medmyco",
+   "Licence": "CC0",
+   "LicenceAddress": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "Copy": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Scopulariopsis_brevicaulis.jpg",
+   "Sum": "5a14389554cd188bd65ea33cc155ffd513d78c55cc1c591e74248106b37c0a42"
+  }
+ },
+ {
+  "ID": "fusarium-domesticum",
+  "Name": "Fusarium domesticum",
+  "Group": 0,
+  "Role": "rind mould",
+  "Older": [
+   "Bisifusarium domesticum",
+   "Trichothecium domesticum"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/225610/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Even though several species of Fusarium have been related to cheese defects, the ASVs identified here were assigned to F. domesticum, which was isolated from the surfaces of various European cheeses and has been characterized for its ability to increase the drying of the cheese rinds, thus reducing its stickiness."
+    ],
+    "From": {
+     "Name": "Austrian Raw-Milk Hard-Cheese Ripening Involves Successional Dynamics of Non-Inoculated Bacteria and Fungi",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7763656/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "However, the growth of mold such as Fusarium domesticum can have a favorable effect by reducing sticky surface smear defect."
+    ],
+    "From": {
+     "Name": "The Microbial Diversity on the Surface of Smear-Ripened Cheeses and Its Impact on Cheese Quality and Safety",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10814198/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "",
+  "Cheeses": [],
+  "Steps": []
+ },
+ {
+  "ID": "lactococcus-lactis",
+  "Name": "Lactococcus lactis",
+  "Group": 1,
+  "Role": "starter bacterium",
+  "Older": [
+   "Lactobacillus xylosus"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1358/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "L. lactis cells are cocci that group in pairs and short chains, and, depending on growth conditions, appear ovoid with a typical length of 0.5 - 1.5 μm.",
+     "The lactic acid produced by the bacterium curdles the milk, which then separates to form curds that are used to produce cheese.",
+     "L. lactis subsp. lactis (formerly Streptococcus lactis) is used in the early stages for the production of many cheeses, including brie, camembert, Cheddar, Colby, Gruyère, Parmesan, and Roquefort."
+    ],
+    "From": {
+     "Name": "Wikipedia: Lactococcus lactis",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1384710871",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1384710871
+    }
+   }
+  ],
+  "Article": "Lactococcus lactis",
+  "Cheeses": [
+   "cheddar",
+   "colby",
+   "gruyere",
+   "roquefort",
+   "brie",
+   "camembert",
+   "parmigiano-reggiano"
+  ],
+  "Steps": [],
+  "Picture": {
+   "File": "Lactococcus lactis, scanning electron micrograph.jpg",
+   "Address": "https://commons.wikimedia.org/wiki/File:Lactococcus_lactis%2C_scanning_electron_micrograph.jpg",
+   "Maker": "Kenneth Todar, PhD",
+   "Licence": "CC BY 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by/4.0/",
+   "Copy": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Lactococcus_lactis%2C_scanning_electron_micrograph.jpg",
+   "Sum": "22b3ada668cad92e252fff6faf2ee9e10d77711415ff93801fa4e90088655eb7"
+  }
+ },
+ {
+  "ID": "lactococcus-cremoris",
+  "Name": "Lactococcus cremoris",
+  "Group": 1,
+  "Role": "starter bacterium",
+  "Older": [
+   "Lactococcus lactis subsp. cremoris",
+   "Streptococcus cremoris",
+   "Streptococcus hollandicus",
+   "Streptococcus lactis B",
+   "Streptococcus lactis subsp. cremoris"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1359/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "In aged Cheddar cheese, up to 32 months, Lc. cremoris dominated young cheese but declined as ripening progressed, while Lcb. paracasei became increasingly abundant."
+    ],
+    "From": {
+     "Name": "Advances in Shotgun Metagenomics for Cheese Microbiology: From Microbial Dynamics to Functional Insights",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840160/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "Lactococcus strains, such as L. lactis subspecies lactis and cremoris are commonly added as part of the starter cultures in cheese manufacture and are responsible for acidification by converting milk lactose into lactic acid."
+    ],
+    "From": {
+     "Name": "Metagenomics of pasteurized and unpasteurized gouda cheese using targeted 16S rDNA sequencing",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6245907/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "",
+  "Cheeses": [
+   "cheddar"
+  ],
+  "Steps": []
+ },
+ {
+  "ID": "leuconostoc-mesenteroides",
+  "Name": "Leuconostoc mesenteroides",
+  "Group": 1,
+  "Role": "starter bacterium",
+  "Older": [
+   "Ascococcus mesenteroides",
+   "Betacoccus arabinosaceus"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1245/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "L. mesenteroides is approximately 0.5–0.7 μm in diameter and has a length of 0.7-1.2 μm, producing small grayish colonies that are typically less than 1.0 mm in diameter.",
+     "Diacetyl is important for dairy because it is the main source of aroma and flavor in many different dairy products, like buttermilk, butter, and different cheeses.",
+     "The production of CO₂ is important for the eye formation in many cheeses such as Havarti."
+    ],
+    "From": {
+     "Name": "Wikipedia: Leuconostoc mesenteroides",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392647869",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392647869
+    }
+   }
+  ],
+  "Article": "Leuconostoc mesenteroides",
+  "Cheeses": [
+   "havarti"
+  ],
+  "Steps": [],
+  "Picture": {
+   "File": "Leuconostoc mesenteroides Gram Staining.jpg",
+   "Address": "https://commons.wikimedia.org/wiki/File:Leuconostoc_mesenteroides_Gram_Staining.jpg",
+   "Maker": "Ajay Kumar Chaurasiya",
+   "Licence": "CC0",
+   "LicenceAddress": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Leuconostoc_mesenteroides_Gram_Staining.jpg/960px-Leuconostoc_mesenteroides_Gram_Staining.jpg",
+   "Sum": "454b2468a719277edd3551b7c2d61cc21982644304f87669052b446d8e60ef76"
+  }
+ },
+ {
+  "ID": "streptococcus-thermophilus",
+  "Name": "Streptococcus thermophilus",
+  "Group": 1,
+  "Role": "starter bacterium",
+  "Older": [
+   "Streptococcus salivarius subsp. thermophilus"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1308/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Streptococcus thermophilus, formerly known as Streptococcus salivarius subsp. thermophilus, is a gram-positive bacterium and fermentative facultative anaerobe that is used for producing yogurt and other fermented milk products.",
+     "It is non-motile and does not form endospores.",
+     "S. thermophilus is one of the most widely used bacteria in the dairy industry."
+    ],
+    "From": {
+     "Name": "Wikipedia: Streptococcus thermophilus",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1391690679",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1391690679
+    }
+   }
+  ],
+  "Article": "Streptococcus thermophilus",
+  "Cheeses": [],
+  "Steps": [],
+  "Picture": {
+   "File": "Streptococcus thermophilus 5 microns.jpg",
+   "Address": "https://commons.wikimedia.org/wiki/File:Streptococcus_thermophilus_5_microns.jpg",
+   "Maker": "Adam Benyoussef",
+   "Licence": "CC BY-SA 3.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Streptococcus_thermophilus_5_microns.jpg/960px-Streptococcus_thermophilus_5_microns.jpg",
+   "Sum": "d5046d1a8790d132785170645c709551e7cf1fa129591d94e95aeeeee9209e2f"
+  }
+ },
+ {
+  "ID": "lactobacillus-delbrueckii",
+  "Name": "Lactobacillus delbrueckii",
+  "Group": 1,
+  "Role": "starter bacterium",
+  "Older": [
+   "Bacillus Delbrucki",
+   "Bacillus acidificans longissimus",
+   "Bacterium delbrucki",
+   "Lactobacillus delbrucki",
+   "Lactobacterium delbrucki",
+   "Plocamobacterium delbrucki",
+   "Thermobacterium cereale",
+   "Ulvina delbrucki"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1584/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "It also plays a crucial role in the ripening of some cheeses, as well as in other processes involving naturally fermented products.",
+     "It is classified as a homofermentative lactic acid bacterium because it converts carbohydrates primarily into lactic acid as its fermentation end product.",
+     "The entity became Lactobacillus bulgaricus in 1973 with the work of Rugosa and Hansen, and was reclassified as a subspecies under Lactobacillus delbrueckii in 1984."
+    ],
+    "From": {
+     "Name": "Wikipedia: Lactobacillus delbrueckii subsp. bulgaricus",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1389060097",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1389060097
+    }
+   }
+  ],
+  "Article": "Lactobacillus delbrueckii subsp. bulgaricus",
+  "Cheeses": [],
+  "Steps": []
+ },
+ {
+  "ID": "lactobacillus-helveticus",
+  "Name": "Lactobacillus helveticus",
+  "Group": 1,
+  "Role": "starter bacterium",
+  "Older": [
+   "Bacillus casei e",
+   "Bacillus e",
+   "Caseobacterium e",
+   "Lactobacillus helveticum",
+   "Lactobacillus suntoryeus",
+   "Lactobacterium helveticum",
+   "Plocamobacterium helveticum",
+   "Thermobacterium helveticum"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1587/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Lactobacillus helveticus is a Gram-positive, lactic-acid producing, rod-shaped bacterium of the genus Lactobacillus.",
+     "It is most commonly used in the production of American Swiss cheese and Emmental cheese, but is also sometimes used in making other styles of cheese, such as Cheddar, Parmesan, Romano, provolone, and mozzarella.",
+     "The primary function of L. helveticus culture is to prevent bitterness and produce nutty flavors in the final cheese.",
+     "In Emmental cheese production, L. helveticus is used in conjunction with a Propionibacterium culture, which is responsible for developing the holes (known as \"eyes\") through production of carbon dioxide gas."
+    ],
+    "From": {
+     "Name": "Wikipedia: Lactobacillus helveticus",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1388424628",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1388424628
+    }
+   }
+  ],
+  "Article": "Lactobacillus helveticus",
+  "Cheeses": [
+   "emmental",
+   "cheddar",
+   "mozzarella",
+   "parmigiano-reggiano",
+   "provolone",
+   "swiss-cheese-north-america"
+  ],
+  "Steps": []
+ },
+ {
+  "ID": "lacticaseibacillus-casei",
+  "Name": "Lacticaseibacillus casei",
+  "Group": 2,
+  "Role": "ripening bacterium",
+  "Older": [
+   "Bacillus a",
+   "Bacillus casei a",
+   "Bacterium casei a",
+   "Caseobacterium vulgare",
+   "Lactobacillus casei",
+   "Lactobacillus casei subsp. casei",
+   "Lactobacterium casei",
+   "Streptobacterium casei"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1582/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Lacticaseibacillus casei is an organism that belongs to the largest genus in the family Lactobacillaceae, a lactic acid bacteria (LAB), that was previously classified as Lactobacillus casei.",
+     "Lacticaseibacillus casei is typically the dominant species of nonstarter lactic acid bacteria (i.e. contaminant bacteria) present in ripening cheddar cheese, and, recently, the complete genome sequence of L. casei ATCC 334 has become available."
+    ],
+    "From": {
+     "Name": "Wikipedia: Lacticaseibacillus casei",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1381744300",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1381744300
+    }
+   }
+  ],
+  "Article": "Lacticaseibacillus casei",
+  "Cheeses": [
+   "cheddar"
+  ],
+  "Steps": [],
+  "Picture": {
+   "File": "Lactobacillus casei 1.jpg",
+   "Address": "https://commons.wikimedia.org/wiki/File:Lactobacillus_casei_1.jpg",
+   "Maker": "A doubt",
+   "Licence": "CC BY-SA 3.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Lactobacillus_casei_1.jpg/960px-Lactobacillus_casei_1.jpg",
+   "Sum": "db2e4a8f9ac53a24fd3e202c711dc2a5fa61d701ab25577755ff20f1958f0ba0"
+  }
+ },
+ {
+  "ID": "lacticaseibacillus-paracasei",
+  "Name": "Lacticaseibacillus paracasei",
+  "Group": 2,
+  "Role": "ripening bacterium",
+  "Older": [
+   "Lactobacillus casei subsp. alactosus",
+   "Lactobacillus casei subsp. pseudoplantarum",
+   "Lactobacillus paracasei"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1597/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "L. paracasei has been found to show specific differences with other lactobacilli in that it is somewhat heat resistant, grows well in ripening cheese, and it has high proteolytic activity."
+    ],
+    "From": {
+     "Name": "Wikipedia: Lacticaseibacillus paracasei",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1378998837",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1378998837
+    }
+   },
+   {
+    "Sentences": [
+     "In aged Cheddar cheese, up to 32 months, Lc. cremoris dominated young cheese but declined as ripening progressed, while Lcb. paracasei became increasingly abundant."
+    ],
+    "From": {
+     "Name": "Advances in Shotgun Metagenomics for Cheese Microbiology: From Microbial Dynamics to Functional Insights",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840160/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Lacticaseibacillus paracasei",
+  "Cheeses": [
+   "cheddar"
+  ],
+  "Steps": []
+ },
+ {
+  "ID": "lactiplantibacillus-plantarum",
+  "Name": "Lactiplantibacillus plantarum",
+  "Group": 2,
+  "Role": "ripening bacterium",
+  "Older": [
+   "Lactobacillus arabinosus",
+   "Lactobacillus arizonensis",
+   "Lactobacterium plantarum",
+   "Streptobacterium plantarum"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1590/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Lactiplantibacillus plantarum (formerly Lactobacillus arabinosus and Lactobacillus plantarum) is a widespread member of the genus Lactiplantibacillus and commonly found in many fermented food products as well as anaerobic plant matter.",
+     "Lactiplantibacillus plantarum is commonly found in milk products, meat and a lot of vegetable fermentations including sauerkraut, pickles, brined olives, kimchi, Ogi, sourdough, tempoyak, and other fermented plant material, and also some cheeses, fermented sausages, and stockfish."
+    ],
+    "From": {
+     "Name": "Wikipedia: Lactiplantibacillus plantarum",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1382027959",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1382027959
+    }
+   },
+   {
+    "Sentences": [
+     "The microecosystem of Feta cheese in the early ripening stage was dominated by Lp. plantarum and E. faecium, whereas, in late ripening, the microecosystem was dominated by Weissella paramesenteroides."
+    ],
+    "From": {
+     "Name": "Microbial Ecology of Artisanal Feta and Kefalograviera Cheeses, Part I: Bacterial Community and Its Functional Characteristics with Focus on Lactic Acid Bacteria as Determined by Culture-Dependent Methods and Phenotype Microarrays",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8780491/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Lactiplantibacillus plantarum",
+  "Cheeses": [
+   "feta"
+  ],
+  "Steps": []
+ },
+ {
+  "ID": "propionibacterium-freudenreichii",
+  "Name": "Propionibacterium freudenreichii",
+  "Group": 2,
+  "Role": "eye-making bacterium",
+  "Older": [
+   "Bacterium acidi propionici a",
+   "Bacterium acidi propionici d",
+   "Propionicibacterium freudenreichii"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1744/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Propionibacterium freudenreichii is a gram-positive, non-motile bacterium that plays an important role in the creation of Emmental cheese, and to some extent, Jarlsberg cheese, Leerdammer and Maasdam cheese.",
+     "The products of this fermentation contribute to the nutty and sweet flavors of the cheese, and the carbon dioxide byproduct is responsible for forming the holes, or \"eyes\" in the cheese.",
+     "An estimated one billion living cells of P. freudenreichii are present in one gram of Emmental.",
+     "Propionibacterium freudenreichii was first discovered and isolated in the early 20th century by Eduard von Freudenreich and Sigurd Orla-Jensen."
+    ],
+    "From": {
+     "Name": "Wikipedia: Propionibacterium freudenreichii",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1389329657",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1389329657
+    }
+   }
+  ],
+  "Article": "Propionibacterium freudenreichii",
+  "Cheeses": [
+   "emmental",
+   "jarlsberg",
+   "maasdam"
+  ],
+  "Steps": [
+   "eyes"
+  ],
+  "Picture": {
+   "File": "Propionibacterium freudenreichii CIRM-BIA 129.jpg",
+   "Address": "https://commons.wikimedia.org/wiki/File:Propionibacterium_freudenreichii_CIRM-BIA_129.jpg",
+   "Maker": "Fillipe L. R. do Carmo, Houem Rabah, Song Huang, Floriane Gaucher, Martine Deplanche, Séphanie Dutertre, Julien Jardin, Yves Le Loir, Vasco Azevedo, Gwénaël Jan",
+   "Licence": "CC BY 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by/4.0/",
+   "Copy": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Propionibacterium_freudenreichii_CIRM-BIA_129.jpg",
+   "Sum": "bde44aaa3a138ae1a292df0702652fb02dede590e36b5200d730a3eacb36fa8b"
+  }
+ },
+ {
+  "ID": "brevibacterium-linens",
+  "Name": "Brevibacterium linens",
+  "Group": 3,
+  "Role": "orange rind bacterium",
+  "Older": [
+   "Bacterium linens"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1703/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Brevibacterium linens is a gram-positive, rod-shaped bacterium.",
+     "Brevibacterium linens is ubiquitously present on the human skin, where it causes foot odor.",
+     "The same bacterium is employed to ferment several washed-rind and smear-ripened cheeses, such as Munster, Limburger, Tilsit cheese, Port-Salut, Raclette, Livarot, Pont l'Eveque, Époisses, Maroilles, Wisconsin Brick, Năsal, and Pálpusztai."
+    ],
+    "From": {
+     "Name": "Wikipedia: Brevibacterium linens",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1363079561",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1363079561
+    }
+   }
+  ],
+  "Article": "Brevibacterium linens",
+  "Cheeses": [
+   "munster",
+   "limburger",
+   "tilsit",
+   "livarot",
+   "epoisses",
+   "maroilles",
+   "brick",
+   "nasal",
+   "palpusztai"
+  ],
+  "Steps": [
+   "bloomy",
+   "washed"
+  ]
+ },
+ {
+  "ID": "brevibacterium-aurantiacum",
+  "Name": "Brevibacterium aurantiacum",
+  "Group": 3,
+  "Role": "orange rind bacterium",
+  "Older": [],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/273384/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Some synthetic smear starters have been conceived and typically contain three to six strains of deacidifying fungal species (usually D. hansenii and G. candidum) and acid-susceptible bacteria (G. arilaitensis, Brev. aurantiacum, Brev. linens, and/or C. casei)."
+    ],
+    "From": {
+     "Name": "Microbial Interactions within the Cheese Ecosystem and Their Application to Improve Quality and Safety",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8000492/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "Moreover, since D. hansenii is proven to be promotive for high cheese coloration produced by B. aurantiacum, the lack of D. hansenii growth could also partially explain the fade color observed after 20 days of ripening."
+    ],
+    "From": {
+     "Name": "Investigation of Freezing and Freeze-Drying for Preserving and Re-Using a Whole Microbial Cheese Community",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11202935/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "",
+  "Cheeses": [],
+  "Steps": []
+ },
+ {
+  "ID": "corynebacterium-casei",
+  "Name": "Corynebacterium casei",
+  "Group": 3,
+  "Role": "rind bacterium",
+  "Older": [],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/160386/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Several Corynebacterium species such as C. casei, C. variabile, C. mooreparkense represent a major part of the cheese surface smear microbiota and establish in particular at later stages of ripening."
+    ],
+    "From": {
+     "Name": "The Microbial Diversity on the Surface of Smear-Ripened Cheeses and Its Impact on Cheese Quality and Safety",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10814198/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "C. variabile, C. casei, B. linens and Mc. gubbeenense are common ripening microorganisms of smear cheeses detected on soft cheeses and semi-hard cheeses."
+    ],
+    "From": {
+     "Name": "Population dynamics of two antilisterial cheese surface consortia revealed by temporal temperature gradient gel electrophoresis",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2907837/",
+     "Licence": "CC BY 2.0"
+    }
+   },
+   {
+    "Sentences": [
+     "Some synthetic smear starters have been conceived and typically contain three to six strains of deacidifying fungal species (usually D. hansenii and G. candidum) and acid-susceptible bacteria (G. arilaitensis, Brev. aurantiacum, Brev. linens, and/or C. casei)."
+    ],
+    "From": {
+     "Name": "Microbial Interactions within the Cheese Ecosystem and Their Application to Improve Quality and Safety",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8000492/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "",
+  "Cheeses": [],
+  "Steps": []
+ },
+ {
+  "ID": "glutamicibacter-arilaitensis",
+  "Name": "Glutamicibacter arilaitensis",
+  "Group": 3,
+  "Role": "yellow and pink rind bacterium",
+  "Older": [
+   "Arthrobacter arilaitensis"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/256701/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Glutamicibacter arilaitensis is a bacterium from the genus of Glutamicibacter which has been isolated from Reblochon cheese from France."
+    ],
+    "From": {
+     "Name": "Wikipedia: Glutamicibacter arilaitensis",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1314168842",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1314168842
+    }
+   },
+   {
+    "Sentences": [
+     "G. arilaitensis is widespread in surface-ripened cheeses and is commonly used as a starter culture in cheese production.",
+     "G. arilaitensis has been reported to produce desirable yellow and red-brown pigments in surface-ripened cheeses, but the genetic and molecular causes of pigment production by G. arilaitensis have not been previously characterized."
+    ],
+    "From": {
+     "Name": "Coproporphyrin III Produced by the Bacterium Glutamicibacter arilaitensis Binds Zinc and Is Upregulated by Fungi in Cheese Rinds",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6104308/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "It can be hypothesized that the color heterogeneity of the rind of Munster cheeses is related to the pigment production properties of G. arilaitensis."
+    ],
+    "From": {
+     "Name": "Deciphering Rind Color Heterogeneity of Smear-Ripened Munster Cheese and Its Association with Microbiota",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11276107/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Glutamicibacter arilaitensis",
+  "Cheeses": [
+   "reblochon",
+   "munster"
+  ],
+  "Steps": [],
+  "Picture": {
+   "File": "Coproporphyrin III Produced by the Bacterium Glutamicibacter arilaitensis Binds Zinc and Is Upregulated by Fungi in Cheese Rinds",
+   "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6104308/",
+   "Maker": "Jessica L. Cleary, Shilpa Kolachina, Benjamin E. Wolfe, Laura M. Sanchez",
+   "Licence": "CC BY 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by/4.0/",
+   "Copy": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6104308.1/sys0041822560001.jpg",
+   "Sum": "980019161aa5fd035b03e4f84b43abb5afc52491bdafb7578a69c0b2eb3e30c4"
+  }
+ },
+ {
+  "ID": "staphylococcus-equorum",
+  "Name": "Staphylococcus equorum",
+  "Group": 3,
+  "Role": "rind bacterium",
+  "Older": [],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/246432/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Strains of S. equorum have been isolated from sausage and strains comprising subspecies of this species have been isolated from Swiss mountain cheeses."
+    ],
+    "From": {
+     "Name": "Wikipedia: Staphylococcus equorum",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1054582852",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1054582852
+    }
+   },
+   {
+    "Sentences": [
+     "The species Staphylococcus equorum is especially common in cheese rinds."
+    ],
+    "From": {
+     "Name": "Penicillium molds impact the transcriptome and evolution of the cheese bacterium Staphylococcus equorum",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10449494/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "The same goes for S. equorum, a species currently used as a starter for surface-ripened cheeses."
+    ],
+    "From": {
+     "Name": "Microbial and Biochemical Analyses of High-Quality, Long-Ripened, Blue-Veined Cabrales Cheese",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12248881/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Staphylococcus equorum",
+  "Cheeses": [],
+  "Steps": []
+ },
+ {
+  "ID": "hafnia-alvei",
+  "Name": "Hafnia alvei",
+  "Group": 3,
+  "Role": "rind bacterium",
+  "Older": [
+   "Enterobacter aerogenes subsp. hafniae",
+   "Enterobacter alvei",
+   "Enterobacter hafniae",
+   "Hafnia alvei sensu stricto genomosp. 1"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/569/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "In 1977, a study concluded that at the end of Camembert manufacturing Hafnia alvei remains as the dominant species.",
+     "In 2014, a collaborative study working on cheese ripening, involving the French INRA and an Italian University, identified H. alvei in raw milk used to make the traditional caciocavallo Pugliese cheese.",
+     "Hafnia alvei is a psychrotrophic bacterium, it originates in raw milk and continues to grow in cheeses such as Camembert."
+    ],
+    "From": {
+     "Name": "Wikipedia: Hafnia (bacterium)",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1393272734",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1393272734
+    }
+   },
+   {
+    "Sentences": [
+     "Strains of Hafnia spp. were isolated from samples of Brie, Camembert and Reblochon cheeses, which were characterized to establish their impact and possible role in such products.",
+     "H. alvei has recently been linked to cheese ripening and likely beneficial interaction with Debaromyces hansenii and Brevibacterium aurantiacum with the three organisms described as a “ripening culture” in smear-ripened cheeses."
+    ],
+    "From": {
+     "Name": "Raw Milk Cheese Microbiomes: A Paradigm for Interactions of Lactic Acid Bacteria in Food Ecosystems",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13073097/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Hafnia (bacterium)",
+  "Cheeses": [
+   "camembert",
+   "brie",
+   "reblochon",
+   "caciocavallo"
+  ],
+  "Steps": [],
+  "Picture": {
+   "File": "Photo culture hafnia alvei.jpg",
+   "Address": "https://commons.wikimedia.org/wiki/File:Photo_culture_hafnia_alvei.jpg",
+   "Maker": "Antoine2003",
+   "Licence": "CC BY-SA 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Photo_culture_hafnia_alvei.jpg/960px-Photo_culture_hafnia_alvei.jpg",
+   "Sum": "dc84ae929f93d7b28f6e939b7b870d532c602afa2ba4a478543987ac79ae66b6"
+  }
+ },
+ {
+  "ID": "vibrio-casei",
+  "Name": "Vibrio casei",
+  "Group": 3,
+  "Role": "rind bacterium",
+  "Older": [],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/673372/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Vibrio casei is a Gram-negative species of bacterium in the genus Vibrio.",
+     "Strains of this species were originally isolated from portions of French soft cheese.",
+     "Genetically similar species and strains have been found in American cheesemaking plants."
+    ],
+    "From": {
+     "Name": "Wikipedia: Vibrio casei",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1356085499",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1356085499
+    }
+   }
+  ],
+  "Article": "Vibrio casei",
+  "Cheeses": [],
+  "Steps": []
+ },
+ {
+  "ID": "debaryomyces-hansenii",
+  "Name": "Debaryomyces hansenii",
+  "Group": 4,
+  "Role": "yeast",
+  "Older": [
+   "Candida famata",
+   "Candida famata var. famata",
+   "Debaryomyces tyrocola var. hansenii",
+   "Pichia hansenii",
+   "Saccharomyces hansenii",
+   "Torulaspora hansenii"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/4959/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Debaryomyces hansenii, also known as Candida famata, is a species of yeast in the family Saccharomycetaceae.",
+     "It is a common species in all types of cheese, including soft cheeses and the brines of semi-hard and hard cheeses, and the most common yeast among 383 isolates from samples of unsulfited or sulfited sausages, skinless sausages and minced beef."
+    ],
+    "From": {
+     "Name": "Wikipedia: Debaryomyces hansenii",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1330177201",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1330177201
+    }
+   },
+   {
+    "Sentences": [
+     "Debaryomyces hansenii, a salt-tolerant yeast, has been observed as a dominant species in cheese surfaces and brine solutions in smear-ripened cheeses, contributing to proteolysis and aroma development."
+    ],
+    "From": {
+     "Name": "Advances in Shotgun Metagenomics for Cheese Microbiology: From Microbial Dynamics to Functional Insights",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840160/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "D. hansenii was dominant in 63% of all cheese types studied by Banjara et al. (2015), and, together with Geotrichum candidum, it was detected in 12 French cheese varieties (Dugat-Bony et al. 2016)."
+    ],
+    "From": {
+     "Name": "Fungal communities on alpine cheese rinds in Southern Switzerland",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10008522/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Debaryomyces hansenii",
+  "Cheeses": [],
+  "Steps": [
+   "washed"
+  ],
+  "Picture": {
+   "File": "Debaryomyces hansenii 5-1-6 (Sidari 2021).jpg",
+   "Address": "https://commons.wikimedia.org/wiki/File:Debaryomyces_hansenii_5-1-6_%28Sidari_2021%29.jpg",
+   "Maker": "Rossana Sidari, Katarína Ženišová, Blanka Tobolková, Elena Belajová, Tereza Cabicarová, Mária Bučková, Andrea Puškárová, Matej Planý, Tomáš Kuchta, Domenico Pangallo",
+   "Licence": "CC BY 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by/4.0/",
+   "Copy": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Debaryomyces_hansenii_5-1-6_%28Sidari_2021%29.jpg",
+   "Sum": "8ae8dabcd1af728e9b9b3b336d15fa01e0bd417df716bcce8e577933369b122f"
+  }
+ },
+ {
+  "ID": "kluyveromyces-lactis",
+  "Name": "Kluyveromyces lactis",
+  "Group": 4,
+  "Role": "yeast",
+  "Older": [
+   "Candida sphaerica",
+   "Kluyveromyces drosophilarum",
+   "Kluyveromyces lactis var. drosophilarum",
+   "Kluyveromyces lactis var. lactis",
+   "Kluyveromyces marxianus var. drosophilarum",
+   "Saccharomyces drosophilarum",
+   "Saccharomyces lactis",
+   "Torula sphaerica",
+   "Torulaspora lactis"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/28985/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Its name comes from the ability to assimilate lactose and convert it into lactic acid.",
+     "Kluyveromyces lactis (formerly Saccharomyces lactis) is a yeast which has the ability to assimilate lactose and convert it into lactic acid.",
+     "K. lactis and other organisms i.e., Aspergillus niger var awamori and Escherichia coli K-12 are grown in fermenters to produce chymosin (rennet) on a commercial scale; this rennet, which replaces the conventional form obtained from slaughtered animals, is now widely used in cheese production."
+    ],
+    "From": {
+     "Name": "Wikipedia: Kluyveromyces lactis",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1384903572",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1384903572
+    }
+   },
+   {
+    "Sentences": [
+     "They included well-known species commonly added as ripening cultures in cheese-making (Geotrichum candidum (teleomorph Galactomyces candidus), Debaryomyces hansenii, Diutina catenulata, Fusarium domesticum, Kluyveromyces lactis, Mucor lanceolatus, Penicillium camemberti, Penicillium roqueforti, and Scopulariopsis flava)."
+    ],
+    "From": {
+     "Name": "A comprehensive, large-scale analysis of “terroir” cheese and milk microbiota reveals profiles strongly shaped by both geographical and human factors",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11301721/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Kluyveromyces lactis",
+  "Cheeses": [],
+  "Steps": [
+   "rennet"
+  ],
+  "Picture": {
+   "File": "Kluyveromyces lactis plate.png",
+   "Address": "https://commons.wikimedia.org/wiki/File:Kluyveromyces_lactis_plate.png",
+   "Maker": "SoupI",
+   "Licence": "CC BY-SA 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Kluyveromyces_lactis_plate.png/960px-Kluyveromyces_lactis_plate.png",
+   "Sum": "57cd3feab562aa236501e5f01e237732d6827d856d372802899864f4e40af383"
+  }
+ },
+ {
+  "ID": "kluyveromyces-marxianus",
+  "Name": "Kluyveromyces marxianus",
+  "Group": 4,
+  "Role": "yeast",
+  "Older": [
+   "Candida kefyr",
+   "Candida pseudotropicalis",
+   "Dekkeromyces marxianus",
+   "Guilliermondella marxiana",
+   "Kluyveromyces cicerisporus",
+   "Kluyveromyces fragilis",
+   "Saccharomyces kefyr",
+   "Saccharomyces marxianus",
+   "Zygofabospora marxiana",
+   "Zygorenospora marxiana",
+   "Zygosaccharomyces marxianus"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/4911/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "This species has a homothallic mating system and is often isolated from dairy products."
+    ],
+    "From": {
+     "Name": "Wikipedia: Kluyveromyces marxianus",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1321709731",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1321709731
+    }
+   },
+   {
+    "Sentences": [
+     "Finally, Kluyveromyces marxianus was among the predominant species found in Wagashi cheese."
+    ],
+    "From": {
+     "Name": "Advances in Shotgun Metagenomics for Cheese Microbiology: From Microbial Dynamics to Functional Insights",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840160/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Kluyveromyces marxianus",
+  "Cheeses": [
+   "wagasi"
+  ],
+  "Steps": [],
+  "Picture": {
+   "File": "Kluyveromyces marxianus colonies.jpg",
+   "Address": "https://commons.wikimedia.org/wiki/File:Kluyveromyces_marxianus_colonies.jpg",
+   "Maker": "Ude",
+   "Licence": "CC BY-SA 3.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Kluyveromyces_marxianus_colonies.jpg/960px-Kluyveromyces_marxianus_colonies.jpg",
+   "Sum": "1af76a203955e38d7af2d47ad3649d4526c33c4675fd61706a40ffa997475602"
+  }
+ },
+ {
+  "ID": "yarrowia-lipolytica",
+  "Name": "Yarrowia lipolytica",
+  "Group": 4,
+  "Role": "yeast",
+  "Older": [
+   "Candida lipolytica",
+   "Endomycopsis lipolytica",
+   "Mycotorula lipolytica"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/4952/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "K. marxianus, Yarrowia lipolytica, D. hansenii, and S. cerevisiae are important in the ripening process of cheeses, giving them their characteristic flavours and texture through proteolytic activity and lactose fermentation."
+    ],
+    "From": {
+     "Name": "Microbiological and Physicochemical Evaluation of Hydroxypropyl Methylcellulose (HPMC) and Propolis Film Coatings for Cheese Preservation",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11085808/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "For example, Ceugniez et al. (2017) described the evolution of yeasts during ripening of the Tomme d’Orchies type cheeses (France), in which prevalent species, such as Y. lipolytica, G. geotrichum, Kluyveromyces spp., and Debaryomyces spp., were detected by ITS2 rRNA gene sequencing (Illumina)."
+    ],
+    "From": {
+     "Name": "Occurrence of Yeasts in White-Brined Cheeses: Methodologies for Identification, Spoilage Potential and Good Manufacturing Practices",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7593773/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "Sentences": [
+     "Yarrowia lipolytica is a species of fungus in the family Dipodascaceae."
+    ],
+    "From": {
+     "Name": "Wikipedia: Yarrowia lipolytica",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1373724699",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1373724699
+    }
+   }
+  ],
+  "Article": "Yarrowia lipolytica",
+  "Cheeses": [
+   "tomme"
+  ],
+  "Steps": [],
+  "Picture": {
+   "File": "Filamentous cell state of Yarrowia lipolytica.jpg",
+   "Address": "https://commons.wikimedia.org/wiki/File:Filamentous_cell_state_of_Yarrowia_lipolytica.jpg",
+   "Maker": "Ger Oliver",
+   "Licence": "CC BY-SA 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "Copy": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Filamentous_cell_state_of_Yarrowia_lipolytica.jpg",
+   "Sum": "5a04442ca6f1351689de518db59a0b2da10342c888251c4add3c48fff7aeb76e"
+  }
+ },
+ {
+  "ID": "tyrophagus-casei",
+  "Name": "Tyrophagus casei",
+  "Group": 5,
+  "Role": "cheese mite",
+  "Older": [
+   "Tyroglyphus casei"
+  ],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/2922345/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Tyrophagus casei, the cheese mite, is a species of mite which is inoculated into Milbenkäse and Altenburger Ziegenkäse cheese during their production.",
+     "The surface of cheese which has been colonised by mites may be covered with a fine, grey powder or bloom, due to the mites themselves and their moulted skin and faeces."
+    ],
+    "From": {
+     "Name": "Wikipedia: Tyrophagus casei",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1361139776",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1361139776
+    }
+   },
+   {
+    "Sentences": [
+     "An enzyme in the digestive juices excreted by the mites causes the cheese to ripen."
+    ],
+    "From": {
+     "Name": "Wikipedia: Milbenkäse",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1376414460",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1376414460
+    }
+   },
+   {
+    "Sentences": [
+     "A 2010 scanning electron microscope study found that Milbenkäse cheese was produced using Tyrophagus casei mites, while Mimolette cheese used Acarus siro mites (also known as flour mites)."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese mite",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1354175639",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1354175639
+    }
+   }
+  ],
+  "Article": "Tyrophagus casei",
+  "Cheeses": [
+   "milbenkase"
+  ],
+  "Steps": [],
+  "Picture": {
+   "File": "Picture Natural History - No 302 - The Cheese Mite.png",
+   "Address": "https://commons.wikimedia.org/wiki/File:Picture_Natural_History_-_No_302_-_The_Cheese_Mite.png",
+   "Maker": "Mary E. C. Boutell",
+   "Licence": "Public domain",
+   "LicenceAddress": "",
+   "Copy": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Picture_Natural_History_-_No_302_-_The_Cheese_Mite.png",
+   "Sum": "e5638c5724d970287debedb89681e04c7dbcef35be3448a7b2375199dee68e71"
+  }
+ },
+ {
+  "ID": "acarus-siro",
+  "Name": "Acarus siro",
+  "Group": 5,
+  "Role": "cheese mite",
+  "Older": [],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/66546/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "The flour mite, Acarus siro, a pest of stored grains and animal feedstuffs, is one of many species of grain and flour mites.",
+     "An older name for the species is Tyroglyphus farinae.",
+     "The flour mite, which is pale greyish white in colour with pink legs, is the most common species of mite in foodstuffs.",
+     "Flour mites are intentionally inoculated into Mimolette cheese to improve the flavor."
+    ],
+    "From": {
+     "Name": "Wikipedia: Flour mite",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1387640404",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1387640404
+    }
+   },
+   {
+    "Sentences": [
+     "The grey-colored rind of aged Mimolette occurs from cheese mites that are added to the surface of the cheese, which serve to enhance its flavor."
+    ],
+    "From": {
+     "Name": "Wikipedia: Mimolette",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1359013708",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1359013708
+    }
+   },
+   {
+    "Sentences": [
+     "A 2010 scanning electron microscope study found that Milbenkäse cheese was produced using Tyrophagus casei mites, while Mimolette cheese used Acarus siro mites (also known as flour mites)."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cheese mite",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1354175639",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1354175639
+    }
+   }
+  ],
+  "Article": "Flour mite",
+  "Cheeses": [
+   "mimolette"
+  ],
+  "Steps": [],
+  "Picture": {
+   "File": "9-Acarus siro male ventr DIC40 BMOC 01-0903-003 (no text).jpg",
+   "Address": "https://commons.wikimedia.org/wiki/File:9-Acarus_siro_male_ventr_DIC40_BMOC_01-0903-003_%28no_text%29.jpg",
+   "Maker": "Pavel Klimov, Bee Mite ID",
+   "Licence": "Public domain",
+   "LicenceAddress": "",
+   "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/9-Acarus_siro_male_ventr_DIC40_BMOC_01-0903-003_%28no_text%29.jpg/960px-9-Acarus_siro_male_ventr_DIC40_BMOC_01-0903-003_%28no_text%29.jpg",
+   "Sum": "63cead404a50139bf4fb1c2c65ae14c9464e1568ca727eaae85761f1de44b3b1"
+  }
+ },
+ {
+  "ID": "clostridium-tyrobutyricum",
+  "Name": "Clostridium tyrobutyricum",
+  "Group": 6,
+  "Role": "spoiler, late blowing",
+  "Older": [],
+  "From": {
+   "Name": "NCBI Taxonomy",
+   "Address": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1519/",
+   "Licence": "public domain (US government work)"
+  },
+  "Words": [
+   {
+    "Sentences": [
+     "Clostridium tyrobutyricum is a rod-shaped, Gram-positive bacterium that grows under anaerobic conditions and produces butyric acid, acetic acid and hydrogen gas as the major fermentation products from glucose and xylose.",
+     "Clostridium tyrobutyricum spores present in raw milk ferments lactate causing the \"late-blowing\" defect in high-pH cheeses such as Emmentaler, Gouda or Edammer.",
+     "This defect is characterized by eyes, slits, and cracks caused by the production of the gas bubbles as well as abnormal cheese flavor from the Butyric acid."
+    ],
+    "From": {
+     "Name": "Wikipedia: Clostridium tyrobutyricum",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1345735562",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1345735562
+    }
+   },
+   {
+    "Sentences": [
+     "Late blowing during the long ripening of hard and semi-hard cheeses is usually induced by the metabolic activity and growth of butyric acid bacteria such as Clostridium butyricum and Clostridium tyrobutyricum which not only produce butyrate, but also CO₂ and H₂."
+    ],
+    "From": {
+     "Name": "The Microbial Diversity on the Surface of Smear-Ripened Cheeses and Its Impact on Cheese Quality and Safety",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10814198/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
+  "Article": "Clostridium tyrobutyricum",
+  "Cheeses": [
+   "gouda",
+   "emmental",
+   "edam"
+  ],
+  "Steps": []
+ }
+]
