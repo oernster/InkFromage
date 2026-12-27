@@ -20,6 +20,8 @@ type tastingsPainter interface {
 	ChooseTasted(of worded.Search, page int, note string) atlas.Drawn
 	NameTasted(typed, note string) atlas.Drawn
 	Tasting(of func() application.TastingPage) writing.Drawer
+	Passport(h worded.Head, of application.PassportPage, page int) atlas.Drawn
+	Copied(h worded.Head, of worded.Copied) atlas.Drawn
 }
 
 // typing is what the keys are entering in place of the list, if anything.
@@ -44,13 +46,21 @@ func (a *pages) tastings(p Painter, _ string) atlas.Drawn {
 		return p.ChooseTasted(a.desk.FindCheese(v.typed), a.view.page, v.note)
 	case naming:
 		return p.NameTasted(v.typed, v.note)
+	}
+	switch h := a.desk.Head(); a.desk.Page().Tastings.View {
+	case application.Passport:
+		return p.Passport(h, a.desk.ThePassport(p.Geometry().Passport.Map.Size()), a.view.page)
+	case application.CopiedTastings:
+		return p.Copied(h, a.desk.TheCopied())
 	default:
-		return p.Tastings(a.desk.Head(), a.desk.TheTastings(), a.view.page)
+		of := a.desk.TheTastings()
+		of.Warns = a.view.tastings.note
+		return p.Tastings(h, of, a.view.page)
 	}
 }
 
 // tastingsTap answers a tap on one of them.
-func (a *pages) tastingsTap(p Painter, s atlas.Spot, _ image.Point) {
+func (a *pages) tastingsTap(p Painter, s atlas.Spot, at image.Point) {
 	v := &a.view.tastings
 	v.note = ""
 	switch s.Act {
@@ -69,6 +79,32 @@ func (a *pages) tastingsTap(p Painter, s atlas.Spot, _ image.Point) {
 		v.note = a.desk.TasteFound(s.At)
 	case paint.TasteOther:
 		v.note = a.desk.TasteOther(v.typed)
+	default:
+		a.passportTap(p, s, at)
+	}
+}
+
+// passportTap answers a tap on the passport or on a way to it or to the copy.
+func (a *pages) passportTap(p Painter, s atlas.Spot, at image.Point) {
+	switch s.Act {
+	case paint.ZoomPassport:
+		a.desk.ZoomPassport()
+		return
+	case paint.OnPassport:
+		if a.desk.OpenTasted(at.Sub(s.Box.Min), s.Box.Size()); a.desk.Page().Subject == application.Tastings {
+			return // no country was there
+		}
+	}
+	a.view = view{}
+	switch s.Act {
+	case paint.SeePassport:
+		a.desk.SeePassport()
+	case paint.SeeTastings:
+		a.desk.First()
+	case paint.OpenStamp:
+		a.desk.OpenCountry(s.At)
+	case paint.CopyTastings:
+		a.view.tastings.note = a.desk.CopyTastings()
 	}
 }
 

@@ -130,7 +130,8 @@ then a failure. One part can be done alone: `articles`, `papers`, `documents`, `
 go run ./cmd/packfromage -only photographs
 ```
 
-The figures in Wikipedia's boxes are not checked by it; nor can it read some PDF documents, which
+The figures in Wikipedia's boxes are not checked by it, nor are the tables of foods in
+`foods.json`: a change there has to be read against the table itself. Some PDF documents it cannot read; these
 it holds to their SHA-256 alone and counts in what it prints.
 
 ## Removing it

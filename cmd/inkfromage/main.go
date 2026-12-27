@@ -20,6 +20,7 @@ import (
 	"remarkablepro-common/ui/atlas/loop"
 	"remarkablepro-common/ui/canvas"
 	"remarkablepro-common/ui/screens"
+	"remarkablepro-common/ui/theme"
 
 	"inkfromage"
 	"inkfromage/internal/application"
@@ -33,6 +34,8 @@ import (
 const (
 	appName   = "inkfromage"
 	stateFile = "state.json"
+	// copyFile is the copy of the reader's tastings, in the home folder where it is easily found.
+	copyFile = "inkfromage-tastings.html"
 	// stateFormat versions the state file.
 	stateFormat = 1
 )
@@ -71,6 +74,13 @@ func run() int {
 	}
 	pictures := atlas.Pictures{Read: packed.Picture, Log: log}
 
+	home, err := os.UserHomeDir()
+	if err != nil { // the copy is then written where the app runs, which its page says
+		log.Printf("the home folder: %v", err)
+	}
+	own := recorded.In(session.Config, log)
+	own.Copier = recorded.CopyTo(filepath.Join(home, copyFile), theme.Ink)
+
 	ctx, stop := signal.NotifyContext(context.Background(), syscall.SIGTERM, os.Interrupt)
 	defer stop()
 	app.New(app.Deps{
@@ -78,7 +88,7 @@ func run() int {
 			Stock: shelf.Open(session.Cache, inkfromage.Agent(), log), Has: atlas.Has(fonts), Log: log, Screen: session.Screen,
 			After: time.After, Awake: awake.New(appName, log).Hold, Info: info,
 		},
-		Desk: application.Open(application.Sources(all), recorded.In(session.Config, log), statefile.New[worded.State[application.Page]](filepath.Join(session.Config, stateFile), stateFormat),
+		Desk: application.Open(application.Sources(all), own, statefile.New[worded.State[application.Page]](filepath.Join(session.Config, stateFile), stateFormat),
 			session.Notebooks(), log),
 		Painters: loop.Painters[app.Painter]{
 			Landscape: paint.New(layout.Landscape, fonts, info.About).Showing(pictures), Portrait: paint.New(layout.Portrait, fonts, info.About).Showing(pictures),

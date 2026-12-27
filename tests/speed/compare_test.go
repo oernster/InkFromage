@@ -26,5 +26,7 @@ func comparePages(d *application.Desk) []page {
 		{"compare-afresh", beside, func(p *paint.Painter) atlas.Drawn { return afresh(p).Compare(d.Head(), d.TheCompare()) }},
 		{"compare-pick", d.AddCompared, func(p *paint.Painter) atlas.Drawn { return p.Pick(d.Head(), d.ThePick()) }},
 		{"ranked-afresh", d.StartRanked, func(p *paint.Painter) atlas.Drawn { return afresh(p).Ranked(d.Head(), d.TheRanked()) }},
+		{"inside", func() { d.SeeInside("roquefort") }, func(p *paint.Painter) atlas.Drawn { return p.Inside(d.Head(), d.TheInside()) }},
+		{"ranked-inside-afresh", d.RankInside, func(p *paint.Painter) atlas.Drawn { return afresh(p).Ranked(d.Head(), d.TheRankedInside()) }},
 	}
 }

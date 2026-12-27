@@ -20,6 +20,8 @@ const (
 	SideBySide
 	PickCheese // asks which cheese stands beside the others
 	RankedCheeses
+	InsideCheese // what 100 g of it holds
+	RankedInside // the cheeses of one table of foods by that
 	cheesesViews
 )
 
@@ -42,6 +44,10 @@ type CheesesAt struct {
 	// By is the figure they are ranked by, Most that the most comes first.
 	By   cheeses.Field
 	Most bool
+	// Foods is the first of a cheese's foods that shows. Part is the place of what the cheeses of
+	// a table of foods are ranked by, Table that one's ID.
+	Foods, Part int
+	Table       string
 }
 
 // with is at gone to the page from is on: what that page does not show stays as the reader
@@ -51,10 +57,14 @@ func (at CheesesAt) with(from CheesesAt) CheesesAt {
 	switch from.View {
 	case OneCheese, CheeseFigures:
 		at.Cheese = from.Cheese
+	case InsideCheese:
+		at.Cheese, at.Foods = from.Cheese, from.Foods
 	case SideBySide, PickCheese:
 		at.Beside, at.Place = from.Beside, from.Place
 	case RankedCheeses:
 		at.By, at.Most = from.By, from.Most
+	case RankedInside:
+		at.Part, at.Table, at.Most = from.Part, from.Table, from.Most
 	default:
 		at.Choice = from.Choice
 	}
@@ -119,12 +129,13 @@ func (t cheesesTopic) Mend(p *Page) {
 		at.View = AllCheeses
 	}
 	if t.Cheeses.Cheese(at.Cheese) == nil {
-		if at.Cheese = ""; at.View == OneCheese || at.View == CheeseFigures {
+		if at.Cheese = ""; at.View == OneCheese || at.View == CheeseFigures || at.View == InsideCheese {
 			at.View = AllCheeses
 		}
 	}
 	at.Choice = t.mendedChoice(at.Choice)
 	t.mendCompared(at)
+	t.mendInside(at)
 }
 
 func (t cheesesTopic) Enter() { t.page.Cheeses.View = AllCheeses }
@@ -167,7 +178,7 @@ func (t cheesesTopic) Called() string {
 // Matter is the cheese; the lists, those side by side and the ranking are about no one of them
 // (FR-016).
 func (t cheesesTopic) Matter() (atlas.Thing, bool) {
-	if v := t.page.Cheeses.View; v != OneCheese && v != CheeseFigures {
+	if v := t.page.Cheeses.View; v != OneCheese && v != CheeseFigures && v != InsideCheese {
 		return atlas.Thing{}, false
 	}
 	c := t.cheese()
@@ -201,14 +212,14 @@ func (t cheesesTopic) Behind() (heading string, words []string) {
 			pictured++
 		}
 	}
-	return Cheeses.String(), []string{
+	return Cheeses.String(), append([]string{
 		fmt.Sprintf("The words, names, countries, regions and textures of the %d cheeses are from the articles of Wikipedia, under CC BY-SA 4.0. The words are whole sentences, unchanged but for letters that this app cannot write: […] stands for those. The page of all a cheese's figures names its article with the revision that was read.", of),
 		"The figures come first from the official documents of protected names, European Union, under CC BY 4.0. Where one names several kinds or sizes, the first page runs from the least of them to the most; the page of all the figures has each by itself. A figure that holds for one grade alone is told there and nowhere else.",
 		"Where no document of its own gives a figure, that of its one protected kind is shown with that kind's name, else what Wikipedia says, marked as Wikipedia's. Wikipedia often does not say what its fat is a share of; the page then says so. Fat in dry matter is a share of what is left without the water.",
 		"Milk is told by the official document where it names one, else by Wikipedia, else by Wikidata, which is under CC0. Not known is not a no: a list chosen by milk or by texture leaves out the cheeses that no source tells it of and says how many.",
 		"Protected names were read on " + registersRead + " in the register of the European Union, under CC BY 4.0, that of the United Kingdom, under the Open Government Licence 3.0 and that of Japan, under its Public Data License 1.0. " + noProof,
 		fmt.Sprintf("Photographs are held of %d of the cheeses, most from Wikimedia Commons. Each is credited on its cheese's page; the page of all its figures names its file. No picture of another cheese stands in for one that is missing.", pictured),
-	}
+	}, t.insideBehind()...)
 }
 
 // noProof is said wherever a name may be looked for in vain (FR-030).

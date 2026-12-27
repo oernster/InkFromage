@@ -18,13 +18,15 @@ are the `LAYOUT` and `PORTRAIT` mock-ups at the root, one for each layout.
 | I-9 | Ink that cannot be saved stays on the page and is said to be unsaved | the shared `ui/writing` tests (`TestInkThatCannotBeSaved`); `TestATastingThatIsNotKept` in `internal/ui/app` |
 | I-10 | A figure stands with what it is a share of and with its source; a part's or a kind's figure never passes for the whole cheese's | `TestTheFatIsThatInDryMatter`, `TestWhatRanks`, `TestEveryPointHasItsSource` |
 | I-11 | What no source gives reads "not known"; it is never 0 and never worked out | the tests of `internal/domain/cheeses` and of each subject in `internal/application` |
+| I-12 | The values of two tables of foods never stand in one sorted list; a value one leaves out reads "not given" | `TestRankedWithinOneTable`, `TestWhatIsInACheese` |
 
 ## 2. Layers
 
 ```
 internal/domain/
   cheeses                   a cheese, its protected names and its figures with whose each is;
-                            what it may be ranked by
+                            what it may be sorted by
+  foods                     what 100 g of a cheese holds, by a country's table, digit for digit
   places                    the countries, their outlines and where a cheese is marked
   making                    the steps from milk to a ripe wheel and what was measured of each
   microbes, past            the microbes of cheese; the moments of its history
@@ -35,7 +37,8 @@ internal/infrastructure/
   packed                    the data and photographs built in and the reading of them
   sources                   the official documents and papers the data is checked against, what is
                             quoted of them and the credits
-  recorded                  where the tastings, their writing and the cheeses to try are kept
+  recorded                  where the tastings, their writing and the cheeses to try are kept; the
+                            copy of the tastings as a web page
 internal/ui/
   theme                     what each pure hue is used for, beside the shared hues
   layout                    where everything sits in each layout
@@ -58,16 +61,18 @@ tests/speed                 the pages timed, run on the tablet
 
 ### 3.1 From the sources to the tablet
 
-The lists of cheeses, steps, microbes and moments are kept by hand in `packed/data`.
+The lists of cheeses, steps, microbes, moments and foods are kept by hand in `packed/data`.
 `cmd/packfromage` holds every sentence and every official figure in them to its source, at the
-version recorded beside it; it makes the photographs, the outlines and SOURCES.md. The app reads what is built in once,
-at its start; `packed.Load` refuses data that points at something the atlas does not hold.
+version recorded beside it; it makes the photographs, the outlines and SOURCES.md. It does not
+read the tables of foods again: `foods.json` was made from them once and only the tests of `packed`
+hold it. The app reads what is built in once, at its start; `packed.Load` refuses data that points at something the atlas does not hold.
 
 ### 3.2 A subject
 
 Each of the six has files of its own name in every layer: `cheeses`, `world` (the Atlas on
-screen), `making`, `microbes`, `history` and `tastings`. The cheeses side by side and ranked
-are pages of the cheeses with files of their own, `compare` and `ranked`. What joins them is
+screen), `making`, `microbes`, `history` and `tastings`. The cheeses side by side, the
+sorted lists (`ranked` in the code) and what is in a cheese are pages of the cheeses with files of
+their own, `compare`, `ranked` and `inside`; the tastings have `passport` and `tastings_copy`. What joins them is
 `application/topics.go`, `application/page.go`, `application/see.go` (the ways from one subject
 into another), `layout/layout.go`, `paint/acts.go`, `paint/front.go` and `app/app.go`.
 
@@ -75,7 +80,7 @@ into another), `layout/layout.go`, `paint/acts.go`, `paint/front.go` and `app/ap
 
 Official figures are read from the document of a protected name; the others are what
 Wikipedia's articles say. `Cheese.Told` gives the official one first and says whose it is.
-Ranking takes the cheese's own document alone (`Cheese.Ranks`): never a part's figure, a
+Sorting takes the cheese's own document alone (`Cheese.Ranks`): never a part's figure, a
 kind's or an upper limit.
 
 ### 3.4 A tasting
@@ -83,6 +88,10 @@ kind's or an upper limit.
 A tasting is written on the shared pad. Its strip with the date and the rating is the app's
 own, drawn over the pad's frame and answered through `Pad.Own`. The date and the rating are
 in one file, the ink in another, joined by the tasting's number.
+
+The passport is counted afresh from the tastings each time it is drawn; nothing of it is kept. The
+copy is one web page that needs nothing but itself, written by the shared `infrastructure/webcopy`,
+with the tastings in it a second time as data.
 
 ### 3.5 The loop
 
@@ -99,6 +108,7 @@ tap finds its way to the subject.
 | `~/.config/inkfromage/notes/` | one file for each thing written about |
 | `~/.config/inkfromage/tastings.json`, `to-try.json` | each tasting with its cheese, date and rating; the cheeses marked to try |
 | `~/.config/inkfromage/tastings/` | the ink of each tasting, one file each |
+| `~/inkfromage-tastings.html` | the copy of the tastings, once the reader asks for one |
 | `~/.cache/inkfromage/articles/` | one file an article, with an index |
 | `~/.cache/inkfromage/pictures/` | each picture as fetched |
 
@@ -110,6 +120,7 @@ cannot be read are moved aside and kept.
 | Shared piece | Used for |
 |---|---|
 | `application/journal`, `ui/writing` | what is recorded by date; the pad with the tasting's strip |
+| `infrastructure/webcopy` | the copy of the tastings |
 | `domain/geography`, `infrastructure/rings`, `ui/plot` | the maps: their projection, outlines and fast filling |
 | `application/atlas`, `ui/atlas`, `ui/atlas/loop`, `ui/atlas/shots` | all that every atlas has: bookmarks, notes, moves, the head and foot of a page, the lists, the search, every figure of a thing, the run loop |
 | `ui/reader`, `infrastructure/shelf` | fetching, keeping and showing a Wikipedia article |

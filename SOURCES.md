@@ -741,6 +741,24 @@ cheeses are theirs, each with the phrase that states it.
 | [EL_0017_0452_SUM_EN.pdf](https://webgate.ec.europa.eu/eambrosia-api/api/v1/attachments/74180) | d63df01a17205ded8da4fc0ff670bf4bebe651b85d369363c8be12dc9d42dc6c |
 | [EL_0017_0444_SUM_EN.pdf](https://webgate.ec.europa.eu/eambrosia-api/api/v1/attachments/74284) | 0c562eeac00992400ea736daa7ea1b0748048176fc5e0b5fc153efd9c4e83a49 |
 
+## Tables of foods
+
+What 100 g of a cheese holds is as each country's own table gives it.
+
+| Table | Licence |
+|---|---|
+| [Anses, Ciqual French food composition table, 2025](https://doi.org/10.5281/zenodo.17550133) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Max Rubner-Institut, German Nutrient Database (Bundeslebensmittelschlüssel) 4.0](https://blsdb.de/download) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [National Food Institute, Technical University of Denmark, Frida 6.1](https://doi.org/10.11583/DTU.32312844) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [U.S. Department of Agriculture, FoodData Central, SR Legacy, April 2018](https://fdc.nal.usda.gov/) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Norwegian Food Safety Authority, Norwegian Food Composition Table (Matvaretabellen), 2026](https://www.matvaretabellen.no/en/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Public Health England, McCance and Widdowson's Composition of Foods Integrated Dataset, 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) | [OGL 3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
+| [Federal Food Safety and Veterinary Office, Swiss Food Composition Database 7.1](https://naehrwertdaten.ch/en/) | [own terms](https://naehrwertdaten.ch/en/downloads/) |
+| [Health Canada, Canadian Nutrient File, 2026](https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109) | [OGL Canada](https://open.canada.ca/en/open-government-licence-canada) |
+| [U.S. Department of Agriculture, FoodData Central, Foundation Foods, October 2026](https://fdc.nal.usda.gov/) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Swedish Food Agency, food composition database, 2026](https://www.livsmedelsverket.se/en/about-us/open-data/food-composition-data/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Food Standards Australia New Zealand, Australian Food Composition Database, Release 3](https://www.foodstandards.gov.au/science-data/monitoringnutrients/afcd) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
 ## Registers, places and the map
 
 - The protected names and their dates are those of eAmbrosia, the register of the European
@@ -756,13 +774,15 @@ cheeses are theirs, each with the phrase that states it.
 
 ## Papers
 
-From PubMed Central: measured values and whole sentences.
+Measured values and whole sentences, each read where the paper is linked.
 
 | Paper | Licence |
 |---|---|
+| [N. Tkachenko and others, Optimization of pressing parameters for soft bifidus-containing cheeses, Food Science and Technology, 2025](https://journals.ontu.edu.ua/index.php/foodtech/article/view/3306) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Fungal communities on alpine cheese rinds in Southern Switzerland](https://pmc.ncbi.nlm.nih.gov/articles/PMC10008522/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Detection of dairy products from multiple taxa in Late Neolithic pottery from Poland: an integrated biomolecular approach](https://pmc.ncbi.nlm.nih.gov/articles/PMC10014250/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Secondary Metabolites Produced by the Blue-Cheese Ripening Mold Penicillium roqueforti; Biosynthesis and Regulation Mechanisms](https://pmc.ncbi.nlm.nih.gov/articles/PMC10144355/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Oksana A. Voronina and others, Seasonal Changes in the Antioxidant Activity and Biochemical Parameters of Goat Milk, Animals, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10215800/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Penicillium molds impact the transcriptome and evolution of the cheese bacterium Staphylococcus equorum](https://pmc.ncbi.nlm.nih.gov/articles/PMC10449494/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [New colours for old in the blue-cheese fungus Penicillium roqueforti](https://pmc.ncbi.nlm.nih.gov/articles/PMC10774375/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [The Microbial Diversity on the Surface of Smear-Ripened Cheeses and Its Impact on Cheese Quality and Safety](https://pmc.ncbi.nlm.nih.gov/articles/PMC10814198/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -772,12 +792,17 @@ From PubMed Central: measured values and whole sentences.
 | [Hasitha Priyashantha and others, Computed tomography (CT) scanning to visualize eye formation and internal structure in Grevé cheese, Heliyon, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11260913/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Deciphering Rind Color Heterogeneity of Smear-Ripened Munster Cheese and Its Association with Microbiota](https://pmc.ncbi.nlm.nih.gov/articles/PMC11276107/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [A comprehensive, large-scale analysis of “terroir” cheese and milk microbiota reveals profiles strongly shaped by both geographical and human factors](https://pmc.ncbi.nlm.nih.gov/articles/PMC11301721/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Katarzyna Szkolnicka and others, Camembert-Type Cheese with Sweet Buttermilk: The Determination of Quality Properties and Microstructure, Foods, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11354075/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Justyna Tarapata and others, Moisture Loss from Cheese During Baking: Influence of Cheese Type, Cheese Mass, and Temperature, Foods, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11764551/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Rachel Lindstrom and others, Determination of insoluble calcium content in Cheddar, feta, Juustoleipa, and mozzarella cheeses using acid-base buffering curves, JDS Communications, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11770297/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Irene Fenga and others, Structural and Physico-Chemical Changes of Mozzarella di Bufala Campana Cheese Influenced by Covering Liquid Composition, Foods, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12071588/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Microbial and Biochemical Analyses of High-Quality, Long-Ripened, Blue-Veined Cabrales Cheese](https://pmc.ncbi.nlm.nih.gov/articles/PMC12248881/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Zeel Modi and others, Thermal imaging for estimating melting point in cheese: A cost-effective alternative to rheology, JDS Communications, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12414376/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Vanessa Eramo and others, Industrial pilot‐scale study on the ripening and quality parameters of Toma Piemontese PDO raw milk cheese in ozone‐controlled atmosphere, Journal of the Science of Food and Agriculture, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12439086/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Varineja Drašler and others, Spatial Distribution of Minerals and Selected Bioactive Compounds in White Mold-Ripened and Blue-Veined Cheeses, Molecules, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12472656/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Miriam Zago and others, Detection, Identification, and Diffusion of Yeasts Responsible for Structural Defects in Provolone Valpadana PDO Cheese Using Multiple Research Techniques, Foods, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC12785867/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Advances in Shotgun Metagenomics for Cheese Microbiology: From Microbial Dynamics to Functional Insights](https://pmc.ncbi.nlm.nih.gov/articles/PMC12840160/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Piero Franceschi and others, Relationship Between Rennet Coagulation Properties of Milk, Cheese-Making Losses, and Cheese Yield in Manufacture of Parmigiano Reggiano PDO Cheese, Foods, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC12896829/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Raw Milk Cheese Microbiomes: A Paradigm for Interactions of Lactic Acid Bacteria in Food Ecosystems](https://pmc.ncbi.nlm.nih.gov/articles/PMC13073097/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Katherine Rehberger and others, Sensory, Physical, and Functional Properties of Part‐Skim, Pasta Filata Mozzarella Made With or Without Lacticaseibacillus casei Adjunct Culture, Journal of Food Science, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13155180/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Microbiota and Cheese Quality](https://pmc.ncbi.nlm.nih.gov/articles/PMC13511756/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -785,11 +810,13 @@ From PubMed Central: measured values and whole sentences.
 | [M. P. Montet and others, Growth and Survival of Acid-Resistant and Non-Acid-Resistant Shiga-Toxin-Producing Escherichia coli Strains during the Manufacture and Ripening of Camembert Cheese, International Journal of Microbiology, 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2774579/) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 | [Population dynamics of two antilisterial cheese surface consortia revealed by temporal temperature gradient gel electrophoresis](https://pmc.ncbi.nlm.nih.gov/articles/PMC2907837/) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | [The Complete Genome of Propionibacterium freudenreichii CIRM-BIA1T, a Hardy Actinobacterium with Food and Probiotic Applications](https://pmc.ncbi.nlm.nih.gov/articles/PMC2909200/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Émilie Desfossés-Foucault and others, Assessment of Probiotic Viability during Cheddar Cheese Manufacture and Ripening Using Propidium Monoazide-PCR Quantification, Frontiers in Microbiology, 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3463833/) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 | [Neolithic dairy farming at the extreme of agriculture in northern Europe](https://pmc.ncbi.nlm.nih.gov/articles/PMC4132672/) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 | [Direct evidence of milk consumption from ancient human dental calculus](https://pmc.ncbi.nlm.nih.gov/articles/PMC4245811/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Overview of a Surface-Ripened Cheese Community Functioning by Meta-Omics Analyses](https://pmc.ncbi.nlm.nih.gov/articles/PMC4395090/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [G. F. Tansman and others, Crystal fingerprinting: elucidating the crystals of Cheddar, Parmigiano-Reggiano, Gouda, and soft washed-rind cheeses using powder x-ray diffractometry, Dairy Science & Technology, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4768243/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Chemical Analysis of Pottery Demonstrates Prehistoric Origin for High-Altitude Alpine Dairying](https://pmc.ncbi.nlm.nih.gov/articles/PMC4839595/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Dhartiben B. Kapadiya and others, Comparison of Surti goat milk with cow and buffalo milk for gross composition, nitrogen distribution, and selected minerals content, Veterinary World, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4983121/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Aline Moser and others, Population Dynamics of Lactobacillus helveticus in Swiss Gruyère-Type Cheese Manufactured With Natural Whey Cultures, Frontiers in Microbiology, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5893823/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Coproporphyrin III Produced by the Bacterium Glutamicibacter arilaitensis Binds Zinc and Is Upregulated by Fungi in Cheese Rinds](https://pmc.ncbi.nlm.nih.gov/articles/PMC6104308/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Fatty acid specific δ13C values reveal earliest Mediterranean cheese production 7,200 years ago](https://pmc.ncbi.nlm.nih.gov/articles/PMC6124750/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -798,10 +825,16 @@ From PubMed Central: measured values and whole sentences.
 | [Olaia Estrada and others, Salt Distribution in Raw Sheep Milk Cheese during Ripening and the Effect on Proteolysis and Lipolysis, Foods, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6462923/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Xiao Zhao and others, Change of proteolysis and sensory profile during ripening of Cheddar‐style cheese as influenced by a microbial rennet from rice wine, Food Science & Nutrition, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6475752/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Stelios Kaminarides and others, Influence of Salting Method on the Chemical and Texture Characteristics of Ovine Halloumi Cheese, Foods, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6678100/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Katia Liburdi and others, An Evaluation of the Clotting Properties of Three Plant Rennets in the Milks of Different Animal Species, Foods, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6963866/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Karla Inostroza and others, Variation in Milk Composition and Fatty Acid Profile during the Lactation of Araucana Creole Ewes in a Pasture-Based System, Animals, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7023034/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Chung-Shiuan Wu and others, Stability Evaluation of pH-Adjusted Goat Milk for Developing Ricotta Cheese with a Mixture of Cow Cheese Whey and Goat Milk, Foods, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7143310/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Paolo D’Incecco and others, Impact of Extending Hard-Cheese Ripening: A Multiparameter Characterization of Parmigiano Reggiano Cheese Ripened up to 50 Months, Foods, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7143483/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Eleni C. Pappa and others, Semi-Industrial Production of Kashkaval of Pindos Cheese Using Sheep or a Mixture of Sheep to Goat Milk and Utilization of the Whey for Manufacturing Urda Cheese, Foods, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7353602/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Compound specific isotope analysis of lipid residues provides the earliest direct evidence of dairy product processing in South Asia](https://pmc.ncbi.nlm.nih.gov/articles/PMC7528006/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Edson A. Rios and others, Behaviour of Non-O157 STEC and Atypical EPEC during the Manufacturing and Ripening of Raw Milk Cheese, Foods, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7554789/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Occurrence of Yeasts in White-Brined Cheeses: Methodologies for Identification, Spoilage Potential and Good Manufacturing Practices](https://pmc.ncbi.nlm.nih.gov/articles/PMC7593773/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Austrian Raw-Milk Hard-Cheese Ripening Involves Successional Dynamics of Non-Inoculated Bacteria and Fungi](https://pmc.ncbi.nlm.nih.gov/articles/PMC7763656/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Sergio Álvarez and María Fresno, Effect of the Ripening Period and Intravarietal Comparison on Chemical, Textural and Sensorial Characteristics of Palmero (PDO) Goat Cheese, Animals, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7824112/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Front-Face Fluorimeter for the Determination of Cutting Time of Cheese Curd](https://pmc.ncbi.nlm.nih.gov/articles/PMC7999451/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Microbial Interactions within the Cheese Ecosystem and Their Application to Improve Quality and Safety](https://pmc.ncbi.nlm.nih.gov/articles/PMC8000492/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Reduction in the Brining Time in Parmigiano Reggiano Cheese Production Minimally Affects Proteolysis, with No Effect on Sensory Properties](https://pmc.ncbi.nlm.nih.gov/articles/PMC8066690/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -809,3 +842,7 @@ From PubMed Central: measured values and whole sentences.
 | [Ran Feng and others, Effect of Water Temperature and Time during Heating on Mass Loss and Rheology of Cheese Curds, Foods, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8623044/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Microbial Ecology of Artisanal Feta and Kefalograviera Cheeses, Part I: Bacterial Community and Its Functional Characteristics with Focus on Lactic Acid Bacteria as Determined by Culture-Dependent Methods and Phenotype Microarrays](https://pmc.ncbi.nlm.nih.gov/articles/PMC8780491/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Valérie Gagnaire and others, Little Impact of NaCl Reduction in Swiss-Type Cheese, Frontiers in Nutrition, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9243640/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Maria D. Ioannidou and others, Physicochemical Characteristics, Fatty Acids Profile and Lipid Oxidation during Ripening of Graviera Cheese Produced with Raw and Pasteurized Milk, Foods, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9320697/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Gorka Santamarina-García and others, Relationship between the Dynamics of Gross Composition, Free Fatty Acids and Biogenic Amines, and Microbial Shifts during the Ripening of Raw Ewe Milk-Derived Idiazabal Cheese, Animals, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9686631/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Isabel Diezhandino and others, Changes in the Concentration and Profile of Free Fatty Acids during the Ripening of a Spanish Blue-Veined Cheese Made from Raw and Pasteurized Cow and Goat Milk, Dairy, 2023](https://www.mdpi.com/2624-862X/4/1/16) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [D. Sobral and others, Does the collective manual press change Minas Artisanal Cheese characteristics from Campo das Vertentes region?, Arquivo Brasileiro de Medicina Veterinária e Zootecnia, 2024](https://www.scielo.br/j/abmvz/a/wFYsSXXhHpHmsrvFTb6Lx4b/?lang=en) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |

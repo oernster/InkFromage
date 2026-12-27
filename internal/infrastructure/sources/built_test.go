@@ -8,6 +8,7 @@ import (
 	"remarkablepro-common/infrastructure/sources"
 
 	"inkfromage/internal/domain/cheeses"
+	"inkfromage/internal/domain/foods"
 	"inkfromage/internal/domain/making"
 	"inkfromage/internal/domain/microbes"
 	"inkfromage/internal/domain/past"
@@ -39,7 +40,8 @@ func built() packed.All {
 			{ID: "mould", Name: "Mould", Words: []cited.Words{{Sentences: []string{"Five."}, From: ofWiki("Mould", 10)}}, Picture: &shot},
 			{ID: "yeast", Name: "Yeast", Picture: &figure}, {ID: "mite", Name: "Mite"},
 		}),
-		Past: past.New([]past.Moment{{ID: "first", Words: cited.Words{Sentences: []string{"Six."}, From: ofWiki("History", 11)}}}),
+		Foods: foods.New([]foods.Table{{Name: "A table", Address: "https://example.com/t", Licence: "Its own", LicenceAddress: "https://example.com/l"}}, nil),
+		Past:  past.New([]past.Moment{{ID: "first", Words: cited.Words{Sentences: []string{"Six."}, From: ofWiki("History", 11)}}}),
 	}
 }
 
@@ -70,7 +72,7 @@ func TestTheCreditsNameEverySource(t *testing.T) {
 		"- [Edam](https://en.wikipedia.org/w/index.php?oldid=8)\n", "- [Milk](", "- [History](",
 		"| [Official Journal C 1](https://example.com/c1) | 5e |",
 		"| [Somebody and others, A paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC1/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |",
-		"Open Government Licence v3.0", "Natural Earth", "Wikidata",
+		"| [A table](https://example.com/t) | [Its own](https://example.com/l) |", "Open Government Licence v3.0", "Natural Earth", "Wikidata",
 	} {
 		if !strings.Contains(text, want) {
 			t.Errorf("the credits lack %q", want)

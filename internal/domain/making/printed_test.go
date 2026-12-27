@@ -22,3 +22,16 @@ func TestWhatIsPrinted(t *testing.T) {
 		}
 	}
 }
+
+// FR-093: a mean's own values are told as numbers where both ends are printed.
+func TestWhatAMeanIsOf(t *testing.T) {
+	t.Parallel()
+	if low, high, ok := (Point{Least: "60.0", Most: "73.0"}).Between(); low != 60 || high != 73 || !ok {
+		t.Errorf("between %v and %v (%v)", low, high, ok)
+	}
+	for _, p := range []Point{{}, {Least: "60.0"}, {Most: "73.0"}} {
+		if _, _, ok := p.Between(); ok {
+			t.Errorf("%+v lies between something", p)
+		}
+	}
+}

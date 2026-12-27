@@ -35,3 +35,10 @@ func (p Point) Give() (printed string, by float64, ok bool) {
 	by, err := strconv.ParseFloat(found[1], 64)
 	return found[1], by, err == nil
 }
+
+// Between is what a mean's own values lie between; false where the paper does not say.
+func (p Point) Between() (low, high float64, ok bool) {
+	low, none := strconv.ParseFloat(p.Least, 64)
+	high, neither := strconv.ParseFloat(p.Most, 64)
+	return low, high, none == nil && neither == nil
+}

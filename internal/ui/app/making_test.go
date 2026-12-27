@@ -29,7 +29,7 @@ func TestThePathOpensItsSteps(t *testing.T) {
 	r := opened(t, application.Making)
 	r.Sees("making: 4 stages")
 	r.Does(paint.OpenStep, 0)
-	r.Sees("step: Milk, chart 0 of 0")
+	r.Sees("step: Milk, chart 1 of ")
 	r.Does(atlas.Go, atlas.NavFirst)
 	r.Sees("making: ")
 	r.Screen.Turn(t, surface.Landscape)

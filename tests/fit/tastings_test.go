@@ -144,3 +144,36 @@ func (r rig) pad(what string, d writing.Drawn, strip image.Rectangle) {
 		}
 	}
 }
+
+// FR-090, FR-095: every page of the stamps holds its words with the whole world and with Europe
+// closer; so does a passport with none.
+func TestThePassportFits(t *testing.T)     { tasting(t, everything, passports) }
+func TestAnEmptyPassportFits(t *testing.T) { tasting(t, testkit.NewOwn, passports) }
+
+func passports(r rig) {
+	r.SeePassport()
+	at := r.p.Geometry().Passport
+	for range 2 {
+		of := r.ThePassport(at.Map.Size())
+		r.Letters("the passport", of.None+of.Note+of.Zoom)
+		for page := range max(1, (len(of.Stamps)+len(at.Stamps)-1)/len(at.Stamps)) {
+			r.Fits("the passport", r.p.Passport(r.Head(), of, page))
+		}
+		r.ZoomPassport()
+	}
+}
+
+// FR-091, FR-096: the page of a copy holds its words, some of it missing too; so does the list that
+// says one was not written.
+func TestTheCopyFits(t *testing.T) {
+	tasting(t, everything, func(r rig) {
+		r.CopyTastings()
+		of := r.TheCopied()
+		of.Short = "The handwriting of 888 tastings could not be read. It is not in the file."
+		r.Fits("the copy", r.p.Copied(r.Head(), of))
+		r.First()
+		list := r.TheTastings()
+		list.Warns = "Copy not written. Your tastings are unchanged."
+		r.Fits("not written", r.p.Tastings(r.Head(), list, 0))
+	})
+}

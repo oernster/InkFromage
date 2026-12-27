@@ -4,26 +4,39 @@ import (
 	"cmp"
 	"fmt"
 	"slices"
+	"strings"
 
 	"inkfromage/internal/domain/cheeses"
 )
 
-// ranking is a figure to rank by: each cheese stands by its least, which the heading says
-// (FR-033). least and most are the buttons that put that end first.
+// ranking is a figure to sort by: each cheese stands by its least, which the heading says after
+// the order (FR-033). least and most are the buttons that put that end first.
 type ranking struct {
-	by                   cheeses.Field
-	heading, least, most string
+	by                cheeses.Field
+	what, least, most string
 }
+
+// sortedName is what the reader sees such a page called: an order by one figure, no judgement.
+const (
+	sortedName  = "Sorted"
+	notQuality  = "Not a score for quality."
+	sortedForm  = "Sorted by %s"
+	mostOfForm  = "Most %s first"
+	leastOfForm = "Least %s first"
+)
 
 // rankings are in the order of their buttons.
 var rankings = []ranking{
-	{cheeses.Ageing, "The least time each cheese has to age", "Shortest first", "Longest first"},
-	{cheeses.FatInDryMatter, "The least fat each cheese has in its dry matter", "Leanest first", "Richest first"},
-	{cheeses.Weight, "The least each cheese weighs", "Lightest first", "Heaviest first"},
-	{cheeses.Salt, "The least salt each cheese has", "Least first", "Most first"},
+	{cheeses.Ageing, "the least time each has to age", "Shortest first", "Longest first"},
+	{cheeses.FatInDryMatter, "the least fat in its dry matter", "Leanest first", "Richest first"},
+	{cheeses.Weight, "the least each weighs", "Lightest first", "Heaviest first"},
+	{cheeses.Salt, "the least each has", "Least salt first", "Most salt first"},
 }
 
-const rankedFrom = "Figures: " + official + ". Photographs: on each cheese's page."
+const (
+	photographsFrom = "Photographs: on each cheese's page."
+	rankedFrom      = "Figures: " + official + ". " + photographsFrom
+)
 
 func rankingOf(f cheeses.Field) *ranking {
 	if i := slices.IndexFunc(rankings, func(r ranking) bool { return r.by == f }); i >= 0 {
@@ -32,11 +45,12 @@ func rankingOf(f cheeses.Field) *ranking {
 	return nil
 }
 
-// RankedChoice is a figure to rank by.
+// RankedChoice is a figure to rank by: At is its number among the official ones, its place among
+// those of a table of foods.
 type RankedChoice struct {
 	Label string
 	On    bool
-	By    cheeses.Field
+	At    int
 }
 
 // RankedRow is a cheese with its figure. Part is how long its bar is, from 0 to 1 for the
@@ -48,10 +62,12 @@ type RankedRow struct {
 	At              int
 }
 
-// RankedPage is the cheeses by one figure.
+// RankedPage is the cheeses by one figure, InTable by one that a table of foods has.
 type RankedPage struct {
+	InTable bool
 	Choices []RankedChoice
 	Heading string
+	Other   string // the button beside the heading, empty for none
 	Rows    []RankedRow
 	// Left says how many are not shown and why. Turn is the button that puts the other end
 	// first.
@@ -64,14 +80,14 @@ type RankedPage struct {
 func (d *Desk) TheRanked() RankedPage {
 	at := d.page.Cheeses
 	of := rankingOf(at.By)
-	page := RankedPage{Heading: of.heading, Turn: of.most}
+	page := RankedPage{Heading: of.least, Turn: of.most, Other: tablesLabel}
 	if at.Most {
-		page.Turn = of.least
+		page.Heading, page.Turn = page.Turn, page.Heading
 	}
 	for _, r := range rankings {
-		page.Choices = append(page.Choices, RankedChoice{r.by.String(), r.by == at.By, r.by})
+		page.Choices = append(page.Choices, RankedChoice{r.by.String(), r.by == at.By, int(r.by)})
 	}
-	longest, none, mostAlone := 0.0, 0, 0
+	none, mostAlone := 0, 0
 	for i, c := range d.Cheeses.All() {
 		s, ranks := c.Ranks(at.By)
 		if !ranks {
@@ -83,8 +99,20 @@ func (d *Desk) TheRanked() RankedPage {
 			continue
 		}
 		least, _ := s.Start()
-		longest = max(longest, least.Size())
 		page.Rows = append(page.Rows, RankedRow{ID: c.ID, Name: c.Name, Value: s.String(), Held: c.Picture != nil, Part: least.Size(), At: i})
+	}
+	page.order(at)
+	page.Heading += ": " + of.what
+	page.Left = strings.TrimSpace(notQuality + " " + notRanked(none, mostAlone))
+	return page
+}
+
+// order sorts the rows, each Part still in its own unit; then it makes that a share of
+// the longest.
+func (page *RankedPage) order(at CheesesAt) {
+	longest := 0.0
+	for _, r := range page.Rows {
+		longest = max(longest, r.Part)
 	}
 	slices.SortStableFunc(page.Rows, func(p, q RankedRow) int { // equal ones stay by their names
 		if at.Most {
@@ -100,18 +128,16 @@ func (d *Desk) TheRanked() RankedPage {
 			page.Chosen = i
 		}
 	}
-	page.Left = notRanked(none, mostAlone)
-	return page
 }
 
 // notRanked counts the cheeses that are not shown.
 func notRanked(none, mostAlone int) string {
 	var of []string
 	if none > 0 {
-		of = append(of, fmt.Sprintf("%d with no such figure of the whole cheese", none))
+		of = append(of, fmt.Sprintf("%d with no such figure", none))
 	}
 	if mostAlone > 0 {
-		of = append(of, fmt.Sprintf("%d with only an upper limit", mostAlone))
+		of = append(of, fmt.Sprintf("%d with only a maximum", mostAlone))
 	}
 	if len(of) == 0 {
 		return ""

@@ -18,14 +18,17 @@ type TastingsView int
 const (
 	AllTastings TastingsView = iota
 	OneTasting
+	Passport
+	CopiedTastings // where the copy of them is
 	tastingsViews
 )
 
 // TastingsAt is where the reader is among their tastings. Tasting is the number of the one
-// last looked at.
+// last looked at; Closer says that the passport's map shows Europe alone.
 type TastingsAt struct {
 	View    TastingsView
 	Tasting int
+	Closer  bool
 }
 
 // What the pages of the tastings say.
@@ -49,7 +52,22 @@ type tastingsTopic struct{ plainTopic }
 
 func (t tastingsTopic) Basis() string { return yours }
 
+func (t tastingsTopic) Heading() string {
+	if t.page.Tastings.View == Passport {
+		return passportName
+	}
+	return t.plainTopic.Heading()
+}
+
+func (t tastingsTopic) Called() string { return t.Heading() }
+
 func (t tastingsTopic) Credits() string {
+	switch t.page.Tastings.View {
+	case Passport:
+		return passportFrom
+	case CopiedTastings:
+		return "What you recorded and wrote. Nothing of it leaves the tablet."
+	}
 	return "Photographs are credited on each cheese's page. What you write stays on this tablet."
 }
 
@@ -59,7 +77,7 @@ func (t tastingsTopic) Lead()  { t.Enter() }
 
 func (t tastingsTopic) Mend(p *Page) {
 	at := &p.Tastings
-	if at.View < 0 || at.View >= tastingsViews || at.View == OneTasting && t.place(at.Tasting) < 0 {
+	if at.View < 0 || at.View >= tastingsViews || at.View == OneTasting && t.place(at.Tasting) < 0 || at.View == CopiedTastings && t.copied.path == "" {
 		at.View = AllTastings
 	}
 }
@@ -98,6 +116,7 @@ type TastingsPage struct {
 	ToTry           []ToTry
 	None, NoneToTry string
 	Note            string
+	Warns           string // what came of a copy that was not written, in place of Tasted
 }
 
 // TheTastings is that page.
@@ -113,7 +132,7 @@ func (d *Desk) TheTastings() TastingsPage {
 	if len(p.Lines) == 0 {
 		p.None = noTastings
 	} else {
-		p.Tasted += ": " + d.counted()
+		p.Tasted = d.counted()
 	}
 	if len(p.ToTry) == 0 {
 		p.NoneToTry = noneToTry

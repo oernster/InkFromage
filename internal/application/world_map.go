@@ -101,7 +101,7 @@ func (d *Desk) TheWorld(room MapRoom) WorldPage {
 		page.Above = &MapChart{Frame: worldExtent.On(worldExtent.Whole(), room.Above.X, room.Above.Y), Outlines: d.Outlines, Counts: counts}
 		page.Part = &MapPart{NorthWest: page.Map.Place(0, 0), SouthEast: page.Map.Place(float64(room.Map.X), float64(room.Map.Y))}
 	} else if view.Zoom == 0 {
-		page.Part = &MapPart{NorthWest: europeWest, SouthEast: europeEast, Label: fmt.Sprintf("%s %d", europeName, d.ofEurope())}
+		page.Part = europePart(d.ofEurope())
 	}
 	most := d.TheCountries()
 	slices.SortStableFunc(most, func(a, b CountryRow) int { return cmp.Compare(b.Count, a.Count) })
@@ -109,10 +109,15 @@ func (d *Desk) TheWorld(room MapRoom) WorldPage {
 	return page
 }
 
+// europePart is Europe as the whole world has it marked, with a number over it.
+func europePart(n int) *MapPart {
+	return &MapPart{NorthWest: europeWest, SouthEast: europeEast, Label: fmt.Sprintf("%s %d", europeName, n)}
+}
+
 // ofEurope is how many cheeses are from a country there.
 func (d *Desk) ofEurope() (n int) {
-	for _, c := range d.Cheeses.All() {
-		if slices.ContainsFunc(c.Lands, func(code string) bool { return d.Places.Country(code).Continent == europeName }) {
+	for i := range d.Cheeses.All() {
+		if d.fromEurope(&d.Cheeses.All()[i]) {
 			n++
 		}
 	}

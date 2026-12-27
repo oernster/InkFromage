@@ -63,13 +63,17 @@ func (d *Desk) WriteTasting() *notebook.Notebook {
 	})
 }
 
-// LeaveTasting goes back to where the tasting was opened from: the page of a cheese, else the list.
+// LeaveTasting goes back to where the tasting was opened from: the page of a cheese, the passport, else the
+// list.
 func (d *Desk) LeaveTasting() {
 	delete(d.written, d.page.Tastings.Tasting)
 	at := d.page.Tastings
 	at.View = AllTastings
 	if d.page = d.back; d.page.Subject == Front {
 		d.page.Subject = Tastings
+	}
+	if d.page.Subject == Tastings && d.page.Tastings.View == Passport {
+		at.View = Passport
 	}
 	d.page.Tastings = at
 }

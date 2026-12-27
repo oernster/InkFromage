@@ -10,8 +10,9 @@ import (
 // name starts NameIn from its left and the bar BarIn from there; Value is what is kept free
 // after the longest bar.
 type Ranked struct {
-	Choices              []image.Rectangle
+	Choices, Parts       []image.Rectangle // Parts are the choices of a table of foods
 	Heading, Left        atlas.Column
+	Other                image.Rectangle // beside the heading
 	Rows                 []image.Rectangle
 	Photo, NameIn, BarIn int
 	Value                int
@@ -19,7 +20,10 @@ type Ranked struct {
 
 func (g *Geometry) ranked() {
 	const (
-		choices, choiceTall = 4, 84
+		choices, parts      = 4, 6
+		choiceTall          = 84
+		otherW, otherH      = 400, 60
+		otherY              = 246
 		headingY, rowsTop   = 288, 318
 		rowsUp, leftUp      = 60, 8 // from what stands over the buttons
 		wideRows, rows      = 11, 17
@@ -29,7 +33,9 @@ func (g *Geometry) ranked() {
 	x, w := g.Across()
 	r := Ranked{
 		Choices: atlas.Grid(rect(x, atlas.PageTop, w, choiceTall), choices, 1, gap),
-		Heading: atlas.Column{X: x, Room: w, TitleY: headingY}, Left: atlas.Column{X: x, Room: w, TitleY: g.End() - leftUp},
+		Parts:   atlas.Grid(rect(x, atlas.PageTop, w, choiceTall), parts, 1, gap),
+		Other:   rect(x+w-otherW, otherY, otherW, otherH),
+		Heading: atlas.Column{X: x, Room: w - otherW - gap, TitleY: headingY}, Left: atlas.Column{X: x, Room: w, TitleY: g.End() - leftUp},
 		Photo: photo, NameIn: nameIn, BarIn: bar, Value: value,
 	}
 	n := rows

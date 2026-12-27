@@ -28,6 +28,7 @@ type Own struct {
 	Tastings journal.Store[tastings.Tasting]
 	Books    Books
 	ToTry    Marks
+	Copier   Copier
 	Today    func() dates.Date
 }
 

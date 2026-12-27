@@ -11,6 +11,7 @@ import (
 	"remarkablepro-common/domain/ink"
 
 	"inkfromage/internal/domain/cheeses"
+	"inkfromage/internal/domain/foods"
 	"inkfromage/internal/domain/making"
 	"inkfromage/internal/domain/microbes"
 	"inkfromage/internal/domain/past"
@@ -25,6 +26,7 @@ type Sources struct {
 	Path     *making.Path
 	Microbes *microbes.All
 	Past     *past.Line
+	Foods    *foods.All
 	Outlines *places.Outlines
 }
 
@@ -40,6 +42,7 @@ type Desk struct {
 	toTry    []string             // the IDs of the cheeses to try, the latest first
 	written  map[int][]ink.Stroke // what was read of the tastings' notebooks, by their numbers
 	back     Page                 // where the tasting showing was opened from
+	copied   copied
 }
 
 // Open is the desk on the front page with each subject as it first shows

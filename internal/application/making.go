@@ -167,7 +167,7 @@ func (t makingTopic) Behind() (heading string, words []string) {
 	return t.of.String(), append([]string{
 		"These pages explain how cheese is made. The drawings are InkFromage's own; they are not to scale. Each shows what the words of its step's sources say.",
 		"The words are whole sentences of their sources, unchanged. Those of Wikipedia (CC BY-SA 4.0) are from these articles, each with the number of its revision: " + strings.Join(articles, "; ") + ".",
-		"The charts show values that published experiments print. Lines join the points and add none; a line across a point is what the paper gives after ±. The letters a paper sets beside its values are left out. A k is a thousand, an M a million, a B a billion.",
+		"The charts show values that published experiments print. Lines join the points and add none; a line across a point or a bar's end is what the paper gives after ±, else the least and the most it gives. The letters a paper sets beside its values are left out. A k is a thousand, an M a million, a B a billion.",
 		"The papers:",
 	}, papers...)
 }

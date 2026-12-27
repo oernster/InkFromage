@@ -74,8 +74,10 @@ Out of scope (decided, not deferred):
 - InkBoard: REQUIREMENTS.md, FR-030 and FR-043 (turning), NFR-COLOUR-002 (colours)
 - The mock-ups at the root, one per layout (`LAYOUT` and `PORTRAIT`): `-FRONT`, `-CHEESES`,
   `-CHOOSE`, `-CHEESE`, `-CHEESE-FIGURES`, `-COMPARE`, `-RANKED`, `-WORLD`, `-COUNTRY`, `-STEPS`,
-  `-STEP`, `-MICROBES`, `-MICROBE`, `-HISTORY`, `-MOMENT`, `-TASTINGS`, `-TASTING`, each ending
-  `-MOCKUP.svg`
+  `-STEP`, `-MICROBES`, `-MICROBE`, `-HISTORY`, `-MOMENT`, `-TASTINGS`, `-TASTING`; for 1.1.0
+  `-CHEESE-MORE`, `-IN-IT`, `-IN-IT-ONE`, `-IN-RANKED`, `-STEP-RANGES`, `-STEP-AGES`, `-PASSPORT`,
+  `-PASSPORT-EMPTY`, `-COPY` and `-TASTINGS-MORE`; each ends `-MOCKUP.svg`. They say Rank and Ranked
+  where the app says Sort and Sorted: a rank reads as a judgement of quality (FR-033)
 
 ## 2. Overall description
 
@@ -102,11 +104,12 @@ The sources, measured on a computer on 2026-12-26:
 | The registers of the European Union, the United Kingdom and Japan | Protected names with their kind, state and date | 166 of the 493 have names in one of them; 164 have one that is registered |
 | Official documents | Ageing, weight, size, fat in dry matter, moisture, salt | 764 figures for 126 of the 493 cheeses. Each was held to its document: 948 phrases stand there letter for letter; 22 are in PDF files the command cannot read and were found with a PDF reader |
 | Both together | Figures for the 493 | Ageing 198, fat 175, weight 152. The rest show "not known" |
-| Articles on the science of cheese, Wikipedia and open papers | How cheese is made | 20 steps with 27 charts of measured values |
+| Articles on the science of cheese, Wikipedia and open papers | How cheese is made | 20 steps with 54 charts of measured values, each step with at least one |
 | The same | Microbes | 34 |
 | The same | History | 87 moments: 76 of history, 11 of legend |
 | Wikimedia Commons | Photographs | 330 of the 493 cheeses and 20 of the 34 microbes have one that may be used. Each was looked at; a picture of a dish, of a packet or of another cheese is refused |
 | Natural Earth 5.1.2 | Country outlines | Public domain, pinned by SHA-256 |
+| Eleven tables of foods, from ten countries (1.1.0) | What 100 g holds | 114 of the 493 cheeses have an entry of their own, 365 entries in all; 44 of them have entries in two tables or more. France's has the most entries, 76 |
 
 Sources in the plan that were turned down are in Appendix A.
 
@@ -314,10 +317,13 @@ When the reader taps Compare, InkFromage shall show two or three cheeses side by
 order: country, milk, pasteurised, texture, ageing, fat in dry matter, weight, protected name.
 Acceptance: Stilton, Roquefort and Gorgonzola in both layouts.
 
-**FR-033 Ranked by a figure** (Must)
-When the reader taps Rank and chooses ageing, fat in dry matter, weight or salt, InkFromage shall list
-the cheeses by the least value their official document gives, each with a bar on a scale.
-Acceptance: a cheese with no such figure stands in a count at the foot.
+**FR-033 Sorted by a figure** (Must)
+When the reader taps Sort and chooses ageing, fat in dry matter, weight or salt, InkFromage shall list
+the cheeses by the least value their official document gives, each with a bar on a scale. The heading
+shall say which end comes first and which figure sets the order; the page shall say that the order is
+not a score for quality.
+Acceptance: a cheese with no such figure stands in a count at the foot; by ageing the heading reads
+"Longest first: the least time each has to age".
 
 **FR-034 Marks** (Must)
 InkFromage shall let the reader mark a cheese as one to try. A cheese counts as tasted only when a
@@ -467,24 +473,64 @@ Each subject is drawn in both layouts for the user's approval before it is built
 FR-005 and FR-011 to FR-018 hold for each.
 
 **FR-090 Passport** (Must)
-InkFromage shall count from the recorded tastings alone the cheeses, countries and milks tasted, each
-beside the number the atlas holds; the countries tasted are filled on the map.
-Acceptance: deleting the only tasting of a country empties it.
+When the reader taps Passport under Tastings, InkFromage shall count from the recorded tastings alone
+the cheeses, countries and milks tasted, each beside the number the atlas holds; it shall fill the
+countries tasted on the map and give each a stamp with the day of its first tasting. A cheese
+of two countries or two milks counts for each; a cheese the atlas does not hold counts for none.
+Acceptance: deleting the only tasting of a country empties it on the map and takes its stamp away.
 
 **FR-091 The tastings can be copied** (Must)
-When the reader taps "Copy my tastings", InkFromage shall write them as one file in a folder it names
-on the page; nothing is sent anywhere. If it cannot be written, then InkFromage shall say so and leave
-the tastings as they were.
-Acceptance: the file read back gives the same tastings.
+When the reader taps the button that copies the tastings, InkFromage shall write them as one file in a
+folder it names on the page: each with its cheese, date, rating and handwriting. Nothing is sent
+anywhere. The button is there only while there is a tasting to copy.
+Acceptance: the file opens in a web browser with no network; read back, it gives the same tastings.
 
 **FR-092 What is in it** (Must)
-InkFromage shall show water, fat, protein, salt and energy in 100 g of a cheese from a named table of
-foods, with the table's own words for what was measured.
-Acceptance: each value names its table and its entry; two tables stay two columns.
+Where a table of foods has an entry for a cheese, InkFromage shall show what 100 g of it holds: water,
+fat, saturated fat, protein, carbohydrate, salt, sodium, calcium and energy, a column for each
+entry under its table's country and the entry's own name. The digits are the table's. The page
+says that an entry is the table's own food, not always the protected cheese.
+Acceptance: Roquefort shows 41.9 g of water in France's table and 41.3 g in the United Kingdom's, in
+two columns.
 
 **FR-093 More of ripening** (Must)
-InkFromage shall chart the sets of measured values not used in 1.0.0, by FR-052's rules.
-Acceptance: each chart names its paper, its cheese and its conditions.
+InkFromage shall chart the sets of measured values not used in 1.0.0, by FR-052's rules, those found
+for the six steps that had none among them: milk, rennet, whey cheese, cheddaring, pressing and blue
+veins. A value its paper calls not detected or not measured is left out, never drawn as 0. Where a
+paper finds no significant difference, the chart's title shall claim none.
+Acceptance: each chart names its paper, its cheese and its conditions; each of the six steps has a
+chart; the chart of cheddaring says that it counts bacteria, not acid.
+
+**FR-094 Sorted within one table** (Must)
+When the reader taps Sort cheeses on the page of what is in a cheese, InkFromage shall list the cheeses
+of one table by water, fat, protein, salt or energy, with the words of FR-033. It shall never set the
+values of two tables in one list nor sort a fat of the whole cheese with a fat in dry matter.
+Acceptance: every value of a list comes from the table it names; the number of cheeses with a figure
+stands at the foot.
+
+**FR-095 Nothing tasted yet** (Must; the failure path of FR-090)
+If there is no tasting of a cheese the atlas holds, then InkFromage shall show the passport empty and
+say how a country gets its stamp.
+Acceptance: a first start shows 0 of each number, no country filled and the words.
+
+**FR-096 A copy that cannot be written** (Must; the failure path of FR-091)
+If the file cannot be written, then InkFromage shall say so and leave the tastings as they were. If the
+handwriting of a tasting cannot be read, then the page shall say how many are without it.
+Acceptance: with the folder read-only, the words are shown and every tasting is still there.
+
+**FR-097 A value that is not held** (Must; the failure path of FR-092)
+If no table has an entry for a cheese, then InkFromage shall show no way to one. If an entry lacks a
+value, then its place shall say "not given"; a trace shall say "a trace". InkFromage shall not
+work salt out from sodium.
+Acceptance: Roquefort's salt reads "not given" in the United Kingdom's column; Cabrales has no way to
+a page of what is in it.
+
+**FR-098 Which entries are taken** (Must)
+InkFromage shall take an entry only where its name is the cheese's; it shall leave out those that are
+smoked, flavoured, processed or made with less fat or salt than usual. A table that copies its value from
+another in its own words gives no column of its own.
+Acceptance: a test finds none of those words in the name of an entry, save where the cheese itself is
+one by its own source, such as American cheese.
 
 ### 3.9 Non-functional requirements
 
@@ -541,7 +587,11 @@ The app's own code is GPL-3.0. Each source keeps its own terms, which NOTICE.md 
 | Papers in PubMed Central | CC BY, paper by paper | Measured values, sentences and pictures |
 | Wikimedia Commons | Public domain, CC0, CC BY or CC BY-SA, picture by picture | Photographs, each with its maker, its licence and links to both |
 | Natural Earth | Public domain | Country outlines |
-| FoodData Central and the tables of other countries (phase 2) | CC0 for the first; the rest table by table | Composition |
+| FoodData Central, United States: Foundation Foods and SR Legacy | CC0 1.0 | Composition |
+| Ciqual, France; Frida, Denmark; Australian Food Composition Database; Matvaretabellen, Norway; Bundeslebensmittelschlüssel, Germany; Livsmedelsverket, Sweden | CC BY 4.0 | Composition |
+| CoFID, United Kingdom | Open Government Licence v3.0 | Composition |
+| Canadian Nutrient File | Open Government Licence, Canada | Composition |
+| Swiss Food Composition Database | Its own terms: free use, commercial use among it, with the source named | Composition |
 
 InkFromage is not connected with any of them and uses no emblem of theirs, the seals of protected
 names among them.
@@ -568,11 +618,11 @@ answer that.
 | Original descriptions | Sentences of the sources, unchanged | No text written by AI |
 | Tastings typed, the pen if there is one | Written by hand, a typed name as the extra | The pen is what the tablet is for |
 | Content packs, downloaded and installed | Built into the app | As InkMatter: nothing can be half installed |
-| USDA through its API | Its published files, in 1.1.0 | No key; the tables need a page of their own |
+| USDA through its API | Its published files beside nine other countries' tables | No key; each country measures its own cheeses in its own way |
 | Filters by rind, family and region | Milk, texture, country, protected name, own marks | The sources give a rind for too few to choose by |
 | Lines between related cheeses with a reason | Cheeses named by a step or a microbe lead to each other | A reason would have to be written by us |
 | The registers of Switzerland, Georgia, India, Norway and Brazil | Not used | No licence that lets their lists be passed on was found |
-| Charts of acidity in the vat, of pressing and of firmness by warmth | Not drawn | No free measured values were found |
+| Charts of acidity in the vat while cheddaring, of moisture by the weight of the press and of firmness by warmth | Not drawn | No free measured values were found |
 
 ## Appendix B: Open questions
 
@@ -645,6 +695,15 @@ with `cmd` or `tests`; the golden images are those of `cmd/screenshot`:
 | FR-083 | `application`: `TestChangingATasting`, `TestDeletingATasting`; `ui/app`: `TestRecordingATasting`, `TestDeletingATasting`; `tests/fit`: `TestEveryTastingFits` |
 | FR-084 | `application`: `TestTasting`, `TestATastingThatCannotBeKept`; `infrastructure/recorded`: `TestWhatIsRecordedIsKept`; `ui/app`: `TestATastingThatIsNotKept` |
 | FR-085 | `application`: `TestNoTastings`; `tests/fit`: `TestTastingsFit` |
+| FR-090 | `application`: `TestThePassport`, `TestStampsOfOneDay`, `TestThePassportsMap`, `TestTastingFromThePassport`; `ui/app`: `TestThePassportOpens`, `TestTheStampsTurn`; `tests/fit`: `TestThePassportFits` |
+| FR-091 | `application`: `TestCopyingTheTastings`, `TestACopyIsNotKept`; `infrastructure/recorded`: `TestACopyOfTheTastings`; `ui/app`: `TestCopyingFromTheList`; `infrastructure/webcopy` of the shared module: `TestACopyStandsAlone`; `tests/fit`: `TestTheCopyFits` |
+| FR-092 | `application`: `TestWhatIsInACheese`, `TestTheSharesOfEveryFood`; `domain/foods`: `TestAnAmount`; `ui/app`: `TestTheFoods`; `tests/fit`: `TestWhatIsInACheeseFits` |
+| FR-093 | `application`: `TestEveryStep`, `TestEveryPointHasItsSource`, `TestAMeanWithItsRange`; `domain/making`: `TestWhatIsPrinted`; `tests/fit`: `TestMakingFit` |
+| FR-094 | `application`: `TestRankedWithinOneTable`, `TestOneTableAlone`; `ui/app`: `TestTheFoods`; `tests/fit`: `TestTheRankingsOfTheTablesFit` |
+| FR-095 | `application`: `TestAnEmptyPassport`; `ui/app`: `TestAnEmptyPassportLeadsToATasting`; `tests/fit`: `TestAnEmptyPassportFits` |
+| FR-096 | `application`: `TestACopyThatFails`; `ui/app`: `TestCopyingFromTheList`; `tests/fit`: `TestTheCopyFits` |
+| FR-097 | `application`: `TestWhatIsInACheese`, `TestFoodsOfFewWords` |
+| FR-098 | `infrastructure/packed`: `TestTheFoodTables` |
 | NFR-SPEED-001 | `tests/speed`, run on the tablet |
 | NFR-START-001 | by hand on the tablet |
 | NFR-ACCURATE-001 | `infrastructure/packed`: `TestEveryCountryHasAnOutline` |

@@ -30,6 +30,10 @@ func (p drawn) Ranked(h worded.Head, of application.RankedPage) atlas.Drawn {
 	return p.Said(p.Painter.Ranked(h, of), "ranked: %s from %s, page %d", of.Turn, of.Rows[0].Name, of.Page)
 }
 
+func (p drawn) Inside(h worded.Head, of application.InsidePage) atlas.Drawn {
+	return p.Said(p.Painter.Inside(h, of), "inside: %s, %s", of.Name, of.Where)
+}
+
 // onCompare is the app on a kept page of one cheese beside another.
 func onCompare(t *testing.T) *rig {
 	r := newRig(t)
@@ -97,6 +101,31 @@ func TestTheRanking(t *testing.T) {
 	r.Sees("ranked: Shortest first from Parmigiano Reggiano, page 0")
 	r.Does(paint.SeeRanked, place("parmigiano-reggiano"))
 	r.Sees("cheese: Parmigiano Reggiano")
+}
+
+// FR-092, FR-094: the foods of a cheese are gone through; the ranking opens from them, goes by
+// another part and another table, over to the official figures and back.
+func TestTheFoods(t *testing.T) {
+	t.Parallel()
+	r := onCompare(t)
+	r.Does(paint.TapCompared, 0)
+	r.Sees("cheese: Feta")
+	r.Does(paint.SeeAlso, 0)
+	r.Sees("inside: Feta, Foods 1 to 3 of ")
+	r.Does(paint.MoreFoods, 0)
+	r.Sees("inside: Feta, Foods 4 to 6 of ")
+	r.Does(paint.RankInside, 0)
+	r.Sees("ranked: Least water first from ")
+	r.Does(paint.RankByPart, 1)
+	r.Sees("ranked: Least fat first from ")
+	r.Does(paint.TurnRanked, 0)
+	r.Sees("ranked: Most fat first from ")
+	r.Does(paint.OtherRanking, 0)
+	r.Sees("ranked: Most fat first from ")
+	r.Does(paint.RankByPart, 5)
+	r.Sees("ranked: Shortest first from Parmigiano Reggiano")
+	r.Does(paint.OtherRanking, 0)
+	r.Sees("ranked: Least fat first from ")
 }
 
 // FR-019: a tap on the cheese of the day opens its page.

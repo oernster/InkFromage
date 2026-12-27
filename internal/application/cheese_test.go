@@ -138,7 +138,7 @@ func TestEveryCheese(t *testing.T) {
 		for i := range page.Also {
 			d.on(c.ID)
 			d.SeeAlso(i)
-			same(t, c.Name+" leads on", d.Page().Subject != Cheeses, true)
+			same(t, c.Name+" leads on", d.Page().Subject != Cheeses || d.Page().Cheeses.View == InsideCheese, true)
 		}
 	}
 	behind := ""
@@ -156,11 +156,11 @@ func TestSeeAlso(t *testing.T) {
 	t.Parallel()
 	d := opened()
 	page := d.on("roquefort")
-	same(t, "the ways", fmt.Sprint(page.Also), "[{France France} {Blue veins Blue veins} {Penicillium roqueforti P. roqueforti}]")
-	d.SeeAlso(0)
+	same(t, "the ways", fmt.Sprint(page.Also), "[{What is in it What is in it} {France France} {Blue veins Blue veins} {Penicillium roqueforti P. roqueforti}]")
+	d.SeeAlso(1)
 	same(t, "its country", d.Page().World.Country, "FR")
 	d.on("roquefort")
-	d.SeeAlso(2)
+	d.SeeAlso(3)
 	same(t, "its microbe", d.Page().Subject, Microbes)
 }
 
@@ -198,16 +198,18 @@ func TestNamesAndNotes(t *testing.T) {
 	d.ChooseMilk(cheeses.Goat)
 	d.StartCompare("feta")
 	d.StartRanked()
+	d.OtherRanking()
 	for v, want := range map[CheesesView][2]string{
 		AllCheeses: {"Cheeses", "Cheeses: goat"}, Choosing: {"Choose", "Choosing cheeses"}, OneCheese: {"Stilton", "Stilton"},
 		CheeseFigures: {"Stilton", "All figures: Stilton"}, SideBySide: {"Side by side", "Side by side: Feta"},
-		PickCheese: {"Choose a cheese", "Choose a cheese to compare"}, RankedCheeses: {"Ranked", "Ranked by ageing"},
+		PickCheese: {"Choose a cheese", "Choose a cheese to compare"}, RankedCheeses: {"Sorted", "Sorted by ageing"},
+		InsideCheese: {"Stilton", "What is in it: Stilton"}, RankedInside: {"Sorted", "Sorted by water, Anses, Ciqual 2025"},
 	} {
 		d.SeeCheeses(v)
 		head := d.Head()
 		same(t, "the title", head.Title, want[0])
 		same(t, "a source", strings.Contains(head.Credit, "CC BY"), true)
-		if v != OneCheese && v != CheeseFigures {
+		if v != OneCheese && v != CheeseFigures && v != InsideCheese {
 			same(t, "notes on a list", head.Notes, "")
 			same(t, "an article of a list", d.Article(), "")
 		}

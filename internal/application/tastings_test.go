@@ -79,7 +79,7 @@ func TestTheListOfTastings(t *testing.T) {
 		same(t, "a cheese of the reader's own", l.Own, w.own)
 		same(t, "a photograph", l.Held, !w.own)
 	}
-	same(t, "all of them", p.Tasted, "Tasted: 6 tastings of 3 cheeses and 2 of your own")
+	same(t, "all of them", p.Tasted, "6 tastings of 3 cheeses and 2 of your own")
 	same(t, "nothing is said", p.None+p.Note, "")
 
 	same(t, "nothing is written", len(p.Lines[0].Writing()), 0)
@@ -97,10 +97,10 @@ func TestCountingTastings(t *testing.T) {
 	t.Parallel()
 	comte, own := tastings.Tasting{Cheese: "comte"}, tastings.Tasting{Name: "Farm cheese"}
 	for want, of := range map[string][]tastings.Tasting{
-		"Tasted: 1 tasting of 1 cheese":                    {comte},
-		"Tasted: 2 tastings of 1 cheese":                   {comte, comte},
-		"Tasted: 2 tastings of 1 cheese of your own":       {own, own},
-		"Tasted: 3 tastings of 1 cheese and 2 of your own": {comte, own, {}},
+		"1 tasting of 1 cheese":                    {comte},
+		"2 tastings of 1 cheese":                   {comte, comte},
+		"2 tastings of 1 cheese of your own":       {own, own},
+		"3 tastings of 1 cheese and 2 of your own": {comte, own, {}},
 	} {
 		same(t, "the heading", recorded(of...).TheTastings().Tasted, want)
 	}

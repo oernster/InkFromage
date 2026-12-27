@@ -39,7 +39,7 @@ func Sample() application.Own {
 	}
 	return application.Own{
 		Tastings: of, Books: written, ToTry: kept[string]{"cabrales", "sulguni", "oaxaca", "gruyere"},
-		Today: func() dates.Date { return day },
+		Copier: nowhere{}, Today: func() dates.Date { return day },
 	}
 }
 
@@ -65,6 +65,13 @@ type kept[E any] []E
 
 func (k kept[E]) Read() ([]E, error) { return k, nil }
 func (kept[E]) Write([]E) error      { return nil }
+
+// nowhere says where a copy would be on the tablet and writes none.
+type nowhere struct{}
+
+func (nowhere) Copy(application.Copying) (string, error) {
+	return "/home/root/inkfromage-tastings.html", nil
+}
 
 // books are the notebooks of the sample, by the numbers of its tastings.
 type books map[int]ink.Book

@@ -49,12 +49,14 @@ type Line struct {
 }
 
 // Point is one value: At is where it stands across, 0 for one that is a name; Printed is the
-// value as its paper prints it.
+// value as its paper prints it. Least and Most are what a mean's own values lie between, as they are
+// printed; empty where the paper gives none.
 type Point struct {
-	Label   string
-	At      float64
-	Value   float64
-	Printed string
+	Label       string
+	At          float64
+	Value       float64
+	Printed     string
+	Least, Most string `json:",omitempty"`
 }
 
 // Path is the steps in their order.

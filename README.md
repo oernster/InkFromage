@@ -14,7 +14,9 @@ The others are [a page of the cheeses](cmd/screenshot/testdata/inkfromage-cheese
 [one step with its measurements](cmd/screenshot/testdata/inkfromage-step-landscape.png),
 [the history](cmd/screenshot/testdata/inkfromage-history-landscape.png),
 [a legend, marked as one](cmd/screenshot/testdata/inkfromage-moment-legend-landscape.png),
-[a microbe](cmd/screenshot/testdata/inkfromage-microbe-landscape.png) and
+[a microbe](cmd/screenshot/testdata/inkfromage-microbe-landscape.png),
+[what is in a cheese](cmd/screenshot/testdata/inkfromage-inside-landscape.png),
+[the passport](cmd/screenshot/testdata/inkfromage-passport-landscape.png) and
 [a tasting by hand](cmd/screenshot/testdata/inkfromage-tasting-landscape.png). Grey boxes in them
 stand where the app shows photographs.*
 
@@ -46,16 +48,22 @@ likes cheese and wants to know where it comes from.
   photograph where one may be used. Choose them by milk, texture, country or protected name.
 - **Official figures:** ageing, weight, size and fat from the published rules of protected
   names, each with its source.
-- **Side by side and ranked:** put two or three cheeses next to each other or rank those with a
-  figure by it.
+- **What is in it:** water, fat, protein, salt, calcium and energy in 100 g of 114 of the cheeses,
+  as the tables of foods of ten countries give them, never mixed into one.
+- **Side by side and sorted:** put two or three cheeses next to each other or sort those with a
+  figure by it. The order is that of the figure; it is no score for quality.
 - **Atlas:** how many of these cheeses each country has, on a map that can be dragged and
   brought closer.
-- **How it is made:** the steps from milk to a ripe wheel, with values measured in published
-  experiments.
+- **How it is made:** the steps from milk to a ripe wheel, each with charts of values measured in
+  published experiments.
 - **Microbes:** the moulds, bacteria, yeasts and mites that turn milk into flavour.
 - **History:** the known past of cheese; a legend is marked as one.
 - **Tastings:** record what you ate, when and how good it was, in your own handwriting. Mark the
   cheeses you want to try.
+- **Passport:** the countries, cheeses and milks you have tasted, on a map with a stamp for each
+  country.
+- **A copy of your tastings** as one file on the tablet, handwriting too, that opens in any web
+  browser. The app sends it nowhere.
 - **Cheese of the day** on the front page.
 - **Find** any of them by name, accents or not: "epoi", "hellim" or "danablu".
 - **Notes by hand** about any one cheese, step, microbe or moment.
@@ -82,6 +90,7 @@ this page, as Wikipedia asks.
 | Cheeses, steps, microbes and history | sentences of [Wikipedia](https://en.wikipedia.org), each at a recorded revision |
 | Official figures | the registers of protected names of the [European Union](https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/), the [United Kingdom](https://www.gov.uk/protected-food-drink-names) and Japan |
 | Measured values | open papers on cheese, each named on its page |
+| What is in a cheese | the tables of foods of ten countries; [SOURCES.md](SOURCES.md) names each |
 | Milk and places | [Wikidata](https://www.wikidata.org) where the other sources are silent |
 | Photographs | [Wikimedia Commons](https://commons.wikimedia.org); [SOURCES.md](SOURCES.md) names each maker |
 | Outlines of countries | [Natural Earth](https://www.naturalearthdata.com) |

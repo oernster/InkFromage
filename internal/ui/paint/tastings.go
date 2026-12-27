@@ -1,6 +1,7 @@
 package paint
 
 import (
+	"cmp"
 	"image"
 	"strings"
 	"sync"
@@ -29,6 +30,13 @@ const (
 	TypeTasting                                 // the key
 	TasteFound                                  // the cheese
 	TasteOther
+	// Those of the passport and of the copy.
+	SeePassport
+	SeeTastings
+	OnPassport // its map
+	ZoomPassport
+	OpenStamp // the place of its country
+	CopyTastings
 )
 
 // rounds is how many a rating is out of.
@@ -38,14 +46,20 @@ const rounds = 5
 const tastingEdge = 3
 
 // Tastings draws a page of the list beside the cheeses to try (FR-082, FR-085). Both turn together
-// where either takes more than one page.
+// by the arrows over the one with more pages.
 func (p *Painter) Tastings(h worded.Head, of application.TastingsPage, page int) atlas.Drawn {
 	const noneMost, tryMost, noteDown = 6, 3, 84
 	s, g := p.head(h), p.g.Tastings
-	s.Barred(g.Bar, of.Tasted)
-	s.Barred(g.TryBar, "To try")
 	lines := atlas.PlaceIn(len(of.Lines), len(g.Rows), page, of.Chosen)
 	tries := atlas.PlaceIn(len(of.ToTry), len(g.Try), max(page, 0), 0)
+	bar, tryBar := g.Bar, g.TryBar
+	if tries.Pages > lines.Pages {
+		tryBar = s.Turned(tryBar, tries, atlas.Turn)
+	} else {
+		bar = s.Turned(bar, lines, atlas.Turn)
+	}
+	s.Barred(bar, cmp.Or(of.Warns, of.Tasted))
+	s.Barred(tryBar, "To try")
 
 	at := image.Pt(g.None.X, g.None.TitleY)
 	if of.Note != "" { // which is said only while there are none
@@ -66,11 +80,11 @@ func (p *Painter) Tastings(h worded.Head, of application.TastingsPage, page int)
 		shown = append(shown, s.toTry(g.Try[i], c, tries.From+i))
 	}
 	s.Photographs(p.photographs, true, false, shown...)
-	turns := lines
-	if tries.Pages > lines.Pages {
-		turns = tries
+	own := []atlas.Button{{Label: "New tasting", Act: NewTasting}, {Label: "Other cheese", Act: OtherCheese}, {Label: "Passport", Act: SeePassport}}
+	if len(of.Lines) > 0 {
+		own = append(own, atlas.Button{Label: "Copy them", Act: CopyTastings})
 	}
-	s.Turning(turns, atlas.Button{Label: "New tasting", Act: NewTasting}, atlas.Button{Label: "Other cheese", Act: OtherCheese})
+	s.Pressed(s.g.Along(len(own)), own...)
 	return s.Finish(h)
 }
 

@@ -129,7 +129,7 @@ func (o *OneCheese) place(g *Geometry) {
 		linkH, linkUp, headUp = 84, 90, 106 // from the end of the page
 		alsoRoom, foot        = 230, 172    // foot is from the end to the last of the words
 		step                  = 72
-		ways                  = 3
+		ways                  = 4
 	)
 	x, w := g.Across()
 	o.Step, o.AlsoY = step, g.End()-headUp

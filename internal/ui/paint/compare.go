@@ -24,6 +24,11 @@ const (
 	TurnRanked // the other end first
 	SeeRanked  // the cheese's place in the atlas
 	SeeDay     // the same
+	// Those of the foods of a cheese and of the ranking of a table of them.
+	MoreFoods
+	RankInside
+	RankByPart   // its place among the choices
+	OtherRanking // beside the heading
 )
 
 // Compare draws the cheeses side by side (FR-032).
@@ -49,7 +54,7 @@ func (p *Painter) Compare(h worded.Head, of application.ComparePage) atlas.Drawn
 	}
 	s.besideHeads(of)
 	s.Compared(of.Rows, atlas.Table{Names: s.g.Compare.Side, Columns: s.g.Compare.Heads, Rows: s.g.Compare.Rows})
-	rank := atlas.Button{Label: "Rank", Act: StartRanked}
+	rank := atlas.Button{Label: "Sort", Act: StartRanked}
 	change, out := atlas.Button{Label: "Change a cheese", Act: ChangeOne}, atlas.Button{Label: "Take one out", Act: TakeOneOut}
 	switch {
 	case of.Asks != "":

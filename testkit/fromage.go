@@ -35,6 +35,7 @@ type Own struct {
 	Tastings *commonkit.Kept[[]tastings.Tasting]
 	Books    *commonkit.Numbered
 	ToTry    *commonkit.Kept[[]string]
+	Copies   Copies
 	Day      dates.Date
 }
 
@@ -45,7 +46,22 @@ func NewOwn() *Own {
 
 // Kept is it as the desk is given it.
 func (o *Own) Kept() application.Own {
-	return application.Own{Tastings: o.Tastings, Books: o.Books, ToTry: o.ToTry, Today: func() dates.Date { return o.Day }}
+	return application.Own{Tastings: o.Tastings, Books: o.Books, ToTry: o.ToTry, Copier: &o.Copies, Today: func() dates.Date { return o.Day }}
+}
+
+// Copies keeps the last copy made; Err is why none can be.
+type Copies struct {
+	Last application.Copying
+	Err  error
+}
+
+// CopyPath is where it says its copies are.
+const CopyPath = "/home/root/inkfromage-tastings.html"
+
+// Copy keeps a copy.
+func (c *Copies) Copy(of application.Copying) (string, error) {
+	c.Last = of
+	return CopyPath, c.Err
 }
 
 // Picture stands for a photograph: a plain grey one, so that a photograph changed or added

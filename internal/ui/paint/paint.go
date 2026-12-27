@@ -19,6 +19,7 @@ var Credits = []screens.Credit{
 	{Project: "Cheeses, steps, microbes and history: Wikipedia", Terms: "CC BY-SA 4.0"},
 	{Project: "Protected names: European Union, eAmbrosia", Terms: "CC BY 4.0"},
 	{Project: "Protected names: UK public sector information", Terms: "Open Government Licence v3.0"},
+	{Project: "What is in a cheese: national tables of foods", Terms: "Each named with its licence under its figures"},
 	{Project: "Photographs: Wikimedia Commons and open papers", Terms: "Credited under each"},
 	{Project: "Places: Wikidata and Natural Earth", Terms: "Public domain"},
 }

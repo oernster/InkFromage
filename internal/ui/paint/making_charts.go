@@ -151,12 +151,23 @@ const (
 	underMark = 44 // from the foot of a box to its figures
 )
 
-// upright draws the scale along the foot of a box.
+// upright draws the scale along the foot of a box, with every other figure where all of them would
+// touch.
 func (a art) upright(r image.Rectangle, marks []application.Mark) {
-	for _, m := range marks {
+	const air, other = 12, 2
+	each := 1
+	for i := 1; i < len(marks); i++ {
+		room := placed(r, marks[i].At, 0)[0] - placed(r, marks[i-1].At, 0)[0]
+		if (a.WidthOf(marks[i].Label, chartPx, canvas.Sans)+a.WidthOf(marks[i-1].Label, chartPx, canvas.Sans))/2+air > int(room) && strings.IndexByte(marks[i].Label, ' ') < 0 {
+			each = other
+		}
+	}
+	for i, m := range marks {
 		x := int(placed(r, m.At, 0)[0])
 		a.Fill(image.Rect(x-gridWide/2, r.Min.Y, x+gridWide/2, r.Max.Y), theme.ChartGrid)
-		a.Say(m.Label, image.Pt(x, r.Max.Y+underMark), chartPx, canvas.Sans, theme.Black, canvas.Middle)
+		if i%each == 0 {
+			a.Say(m.Label, image.Pt(x, r.Max.Y+underMark), chartPx, canvas.Sans, theme.Black, canvas.Middle)
+		}
 	}
 }
 
@@ -251,112 +262,4 @@ func (a art) crosses(g application.Graph, r image.Rectangle, box image.Rectangle
 		}
 	}
 	return false
-}
-
-// bar draws one of a chart in rows; the second of two is striped.
-func (a art) bar(x, y, long, thick float64, which int) {
-	const edge, stripe = 3, 14
-	if long < edge+edge {
-		long = edge + edge
-	}
-	a.box(x, y, long, thick, kindsOf(1)[min(which, 1)].col, edge)
-	if which > 0 {
-		for at := x + stripe; at < x+long-edge; at += stripe {
-			a.lines(edge, theme.White, []point{{at, y + edge}, {at, y + thick - edge}})
-		}
-	}
-}
-
-// together are a row's values on one line, in the order of the key.
-func together(g application.Graph, row int, said func(application.Measured) string) string {
-	var all []string
-	for _, l := range g.Lines {
-		for _, p := range l.Points {
-			if p.Row == row {
-				all = append(all, said(p))
-			}
-		}
-	}
-	return strings.Join(all, " / ")
-}
-
-// inRows draws values beside their names, one under another: bars from nought; points with
-// a line through them where each name follows the one over it.
-func (a art) inRows(g application.Graph, r image.Rectangle) int {
-	const (
-		named, parts, between = 38, 100, 20 // the names' share of the width
-		full, most, half      = .74, 40, 2
-		few, more             = 5, 56 // more rows than a few have a taller place where they need it
-		least                 = 32    // from a value to the next
-		namePx                = atlas.AppNamePx
-	)
-	said := func(p application.Measured) string {
-		if p.Give == "" {
-			return p.Digits
-		}
-		return p.Digits + " ± " + p.Give
-	}
-	wide := 0
-	for _, l := range g.Lines {
-		for _, p := range l.Points {
-			wide = max(wide, a.WidthOf(said(p), digitsPx, canvas.SansBold))
-		}
-	}
-	for i := range g.Rows {
-		if all := together(g, i, said); len(g.Lines)*least*len(g.Rows) > r.Dy() {
-			wide = max(wide, a.WidthOf(all, digitsPx, canvas.SansBold))
-		}
-	}
-	widest := 0
-	for _, row := range g.Rows {
-		widest = max(widest, a.WidthOf(row, atlas.AxisPx, canvas.Sans)+between)
-	}
-	names := min(widest, r.Dx()*named/parts)
-	if len(g.Rows) > few && (widest > names || len(g.Lines) > 1) {
-		r.Max.Y += more
-	}
-	plot := image.Rect(r.Min.X+names+between, r.Min.Y, r.Max.X-wide-between-between, r.Max.Y-underMark)
-	a.upright(plot, g.Across)
-	tall := float64(plot.Dy()) / float64(len(g.Rows))
-	for i, row := range g.Rows {
-		a.InTwo(row, image.Pt(plot.Min.X-between, plot.Min.Y+int(tall*(float64(i)+1.0/half))), names, namePx, canvas.Sans, canvas.End)
-	}
-	inLine := tall < float64(least*len(g.Lines)) // no room for the values under one another
-	if inLine {
-		for i := range g.Rows {
-			a.Say(together(g, i, said), image.Pt(r.Max.X, plot.Min.Y+int(tall*(float64(i)+1.0/half))+screens.LabelDrop(digitsPx)), digitsPx, canvas.SansBold, theme.Black, canvas.End)
-		}
-	}
-	thick := min(most, tall*full/float64(len(g.Lines)))
-	for i, l := range g.Lines {
-		var line []point
-		mid := func(p application.Measured) float64 {
-			return float64(plot.Min.Y) + tall*(float64(p.Row)+1.0/half) + thick*(float64(i)-float64(len(g.Lines)-1)/half)
-		}
-		value := func(p application.Measured) float64 { // as far apart as the row allows
-			return mid(p) + max(0, tall/float64(len(g.Lines))-thick-half)*(float64(i)-float64(len(g.Lines)-1)/half)
-		}
-		for _, p := range l.Points {
-			line = append(line, point{placed(plot, p.Value, 0)[0], mid(p)})
-		}
-		if g.Joined {
-			a.joined(line, kindsOf(1)[0])
-		}
-		for n, p := range l.Points {
-			at := line[n]
-			if !g.Joined {
-				a.bar(float64(plot.Min.X), at[1]-thick/half, at[0]-float64(plot.Min.X), thick, i)
-			}
-			a.give(point{placed(plot, p.Low, 0)[0], at[1]}, point{placed(plot, p.High, 0)[0], at[1]})
-			if g.Joined {
-				disc(a, at[0], at[1], theme.FewHue[0])
-			}
-			if inLine {
-				continue
-			}
-			a.Say(said(p), image.Pt(r.Max.X, int(value(p))+screens.LabelDrop(digitsPx)), digitsPx, canvas.SansBold, theme.Black, canvas.End)
-		}
-	}
-	a.Outline(plot, thin, theme.Black)
-	return r.Max.Y
 }

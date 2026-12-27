@@ -16,6 +16,7 @@ type comparePainter interface {
 	Compare(h worded.Head, of application.ComparePage) atlas.Drawn
 	Pick(h worded.Head, of application.PickPage) atlas.Drawn
 	Ranked(h worded.Head, of application.RankedPage) atlas.Drawn
+	Inside(h worded.Head, of application.InsidePage) atlas.Drawn
 }
 
 // compared draws the one of these pages that is showing; false for any other of the cheeses.
@@ -31,6 +32,12 @@ func (a *pages) compared(p Painter) (atlas.Drawn, bool) {
 		of := a.desk.TheRanked()
 		of.Page = a.view.page
 		return p.Ranked(h, of), true
+	case application.RankedInside:
+		of := a.desk.TheRankedInside()
+		of.Page = a.view.page
+		return p.Ranked(h, of), true
+	case application.InsideCheese:
+		return p.Inside(h, a.desk.TheInside()), true
 	}
 	return atlas.Drawn{}, false
 }
@@ -59,7 +66,7 @@ func (a *pages) compareTap(p Painter, s atlas.Spot, at image.Point) {
 	}
 }
 
-// rankedTap answers a tap on the ranking.
+// rankedTap answers a tap on a ranking or on what is in a cheese.
 func (a *pages) rankedTap(_ Painter, s atlas.Spot, _ image.Point) {
 	switch s.Act {
 	case paint.StartRanked:
@@ -68,6 +75,14 @@ func (a *pages) rankedTap(_ Painter, s atlas.Spot, _ image.Point) {
 		a.desk.RankBy(cheeses.Field(s.At))
 	case paint.TurnRanked:
 		a.desk.TurnRanked()
+	case paint.MoreFoods:
+		a.desk.MoreFoods()
+	case paint.RankInside:
+		a.desk.RankInside()
+	case paint.RankByPart:
+		a.desk.RankByPart(s.At)
+	case paint.OtherRanking:
+		a.desk.OtherRanking()
 	case paint.SeeRanked:
 		a.desk.SeeCheese(a.desk.Cheeses.All()[s.At].ID)
 	}

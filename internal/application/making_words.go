@@ -108,8 +108,12 @@ func chartFrom(words string, of cited.Source) (line, noted string) {
 	parts := strings.Split(of.Name, ", ")
 	who, year := parts[0], parts[len(parts)-1]
 	first, others := strings.CutSuffix(who, " and others")
-	names := strings.Fields(first)
-	who = names[len(names)-1]
+	var last []string
+	for _, name := range strings.Split(first, " and ") {
+		names := strings.Fields(name)
+		last = append(last, names[len(names)-1])
+	}
+	who = strings.Join(last, " and ")
 	if others {
 		who += " and others"
 	}

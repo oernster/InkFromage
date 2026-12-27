@@ -52,7 +52,450 @@
    }
   ],
   "Article": "Milk",
-  "Charts": [],
+  "Charts": [
+   {
+    "ID": "milk-four-animals",
+    "Cheese": "Milk of four animals (cow, buffalo, goat and sheep; Lazio, Italy)",
+    "Across": "animal",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "casein",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "Bovine",
+        "At": 0,
+        "Value": 2.89,
+        "Printed": "2.89(±0.01)"
+       },
+       {
+        "Label": "Buffalo",
+        "At": 0,
+        "Value": 3.21,
+        "Printed": "3.21(±0.01)"
+       },
+       {
+        "Label": "Goat",
+        "At": 0,
+        "Value": 2.74,
+        "Printed": "2.74(±0.01)"
+       },
+       {
+        "Label": "Sheep",
+        "At": 0,
+        "Value": 5.54,
+        "Printed": "5.54(±0.03)"
+       }
+      ]
+     },
+     {
+      "Name": "protein",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "Bovine",
+        "At": 0,
+        "Value": 3.74,
+        "Printed": "3.74(±0.01)"
+       },
+       {
+        "Label": "Buffalo",
+        "At": 0,
+        "Value": 4.15,
+        "Printed": "4.15(±0.01)"
+       },
+       {
+        "Label": "Goat",
+        "At": 0,
+        "Value": 3.74,
+        "Printed": "3.74(±0.01)"
+       },
+       {
+        "Label": "Sheep",
+        "At": 0,
+        "Value": 6.9,
+        "Printed": "6.90(±0.03)"
+       }
+      ]
+     },
+     {
+      "Name": "fat",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "Bovine",
+        "At": 0,
+        "Value": 4.1,
+        "Printed": "4.1(±0.02)"
+       },
+       {
+        "Label": "Buffalo",
+        "At": 0,
+        "Value": 7.5,
+        "Printed": "7.5(±0.05)"
+       },
+       {
+        "Label": "Goat",
+        "At": 0,
+        "Value": 4.0,
+        "Printed": "4.0(±0.04)"
+       },
+       {
+        "Label": "Sheep",
+        "At": 0,
+        "Value": 7.0,
+        "Printed": "7.0(±0.07)"
+       }
+      ]
+     },
+     {
+      "Name": "lactose",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "Bovine",
+        "At": 0,
+        "Value": 4.62,
+        "Printed": "4.62(±0.08)"
+       },
+       {
+        "Label": "Buffalo",
+        "At": 0,
+        "Value": 4.74,
+        "Printed": "4.74(±0.02)"
+       },
+       {
+        "Label": "Goat",
+        "At": 0,
+        "Value": 4.51,
+        "Printed": "4.51(±0.01)"
+       },
+       {
+        "Label": "Sheep",
+        "At": 0,
+        "Value": 4.45,
+        "Printed": "4.45(±0.01)"
+       }
+      ]
+     },
+     {
+      "Name": "pH",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "Bovine",
+        "At": 0,
+        "Value": 6.58,
+        "Printed": "6.58(±0.01)"
+       },
+       {
+        "Label": "Buffalo",
+        "At": 0,
+        "Value": 6.71,
+        "Printed": "6.71(±0.01)"
+       },
+       {
+        "Label": "Goat",
+        "At": 0,
+        "Value": 6.65,
+        "Printed": "6.65(±0.01)"
+       },
+       {
+        "Label": "Sheep",
+        "At": 0,
+        "Value": 6.34,
+        "Printed": "6.34(±0.01)"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Morning milk, warmed at 55 °C for 15 s, measured by infrared",
+    "Samples": "milk from farms in Lazio, October 2018; the paper does not give the number of animals",
+    "Spread": "as printed after ±; the table does not name it (tables 2 and 3 of the paper say standard deviation)",
+    "From": {
+     "Name": "Katia Liburdi and others, An Evaluation of the Clotting Properties of Three Plant Rennets in the Milks of Different Animal Species, Foods, 2019",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6963866/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "milk-goat-cow-buffalo",
+    "Cheese": "Milk of three animals (Surti goat, Kankrej cow and buffalo; Gujarat, India)",
+    "Across": "animal",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "fat",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "Goat",
+        "At": 0,
+        "Value": 3.84,
+        "Printed": "3.84±0.37a (3.4-4.2)"
+       },
+       {
+        "Label": "Cow",
+        "At": 0,
+        "Value": 4.88,
+        "Printed": "4.88±0.53b (4.2-5.5)"
+       },
+       {
+        "Label": "Buffalo",
+        "At": 0,
+        "Value": 8.3,
+        "Printed": "8.30±0.37c (7.9-8.8)"
+       }
+      ]
+     },
+     {
+      "Name": "total solids",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "Goat",
+        "At": 0,
+        "Value": 12.76,
+        "Printed": "12.76±0.29a (12.32-13.02)"
+       },
+       {
+        "Label": "Cow",
+        "At": 0,
+        "Value": 13.79,
+        "Printed": "13.79±0.36b (13.29-14.20)"
+       },
+       {
+        "Label": "Buffalo",
+        "At": 0,
+        "Value": 18.45,
+        "Printed": "18.45±0.56c (17.88-19.18)"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Taken between July and January",
+    "Samples": "the table does not give the number of samples",
+    "Spread": "as printed after ±, not named in the table; the range follows in brackets",
+    "From": {
+     "Name": "Dhartiben B. Kapadiya and others, Comparison of Surti goat milk with cow and buffalo milk for gross composition, nitrogen distribution, and selected minerals content, Veterinary World, 2016",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4983121/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "goat-milk-season",
+    "Cheese": "Goat milk through the year (Alpine, Nubian, Czech and Russian goats)",
+    "Across": "month",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "casein",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "April",
+        "At": 0,
+        "Value": 2.21,
+        "Printed": "2.21 ± 0.06(p ≥ 0.01) *"
+       },
+       {
+        "Label": "June",
+        "At": 0,
+        "Value": 2.51,
+        "Printed": "2.51 ± 0.06(p ≥ 0.001) *"
+       },
+       {
+        "Label": "August",
+        "At": 0,
+        "Value": 2.56,
+        "Printed": "2.56 ± 0.09(p ≥ 0.001) *"
+       },
+       {
+        "Label": "October",
+        "At": 0,
+        "Value": 3.55,
+        "Printed": "3.55 ± 0.12(p ≥ 0.001) *"
+       }
+      ]
+     },
+     {
+      "Name": "fat",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "April",
+        "At": 0,
+        "Value": 4.14,
+        "Printed": "4.14 ± 0.43"
+       },
+       {
+        "Label": "June",
+        "At": 0,
+        "Value": 3.8,
+        "Printed": "3.80 ± 0.23"
+       },
+       {
+        "Label": "August",
+        "At": 0,
+        "Value": 3.94,
+        "Printed": "3.94 ± 0.13"
+       },
+       {
+        "Label": "October",
+        "At": 0,
+        "Value": 4.65,
+        "Printed": "4.65 ± 0.24"
+       }
+      ]
+     },
+     {
+      "Name": "true protein",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "April",
+        "At": 0,
+        "Value": 2.67,
+        "Printed": "2.67 ± 0.06"
+       },
+       {
+        "Label": "June",
+        "At": 0,
+        "Value": 3.06,
+        "Printed": "3.06 ± 0.07(p ≥ 0.01) *"
+       },
+       {
+        "Label": "August",
+        "At": 0,
+        "Value": 3.17,
+        "Printed": "3.17 ± 0.12(p ≥ 0.05) *"
+       },
+       {
+        "Label": "October",
+        "At": 0,
+        "Value": 4.37,
+        "Printed": "4.37 ± 0.15"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Season and stage of milking go together here",
+    "Samples": "3 goats of each of four breeds in April and in June, 6 of each in August, 7 or 6 of each in October",
+    "Spread": "as printed after ±, not named in the table",
+    "From": {
+     "Name": "Oksana A. Voronina and others, Seasonal Changes in the Antioxidant Activity and Biochemical Parameters of Goat Milk, Animals, 2023",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10215800/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "ewe-milk-lactation",
+    "Cheese": "Ewe milk (Araucana creole sheep, Chile)",
+    "Across": "time after lambing",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "protein",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 10,
+        "Value": 4.09,
+        "Printed": "4.09 c"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 4.3,
+        "Printed": "4.30 c"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 4.77,
+        "Printed": "4.77 b"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 5.24,
+        "Printed": "5.24 a"
+       }
+      ]
+     },
+     {
+      "Name": "fat",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 10,
+        "Value": 7.09,
+        "Printed": "7.09 a"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 6.31,
+        "Printed": "6.31 a,b"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 5.76,
+        "Printed": "5.76 b"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 7.07,
+        "Printed": "7.07 a"
+       }
+      ]
+     },
+     {
+      "Name": "milk a day",
+      "Unit": "L/day",
+      "Points": [
+       {
+        "Label": "",
+        "At": 10,
+        "Value": 0.95,
+        "Printed": "0.95 b"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 1.4,
+        "Printed": "1.40 a"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 0.74,
+        "Printed": "0.74 b"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 0.68,
+        "Printed": "0.68 b"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Grazing on natural pasture. Not a dairy breed",
+    "Samples": "means of 20 ewes, each with one lamb",
+    "Spread": "",
+    "From": {
+     "Name": "Karla Inostroza and others, Variation in Milk Composition and Fatty Acid Profile during the Lactation of Araucana Creole Ewes in a Pasture-Based System, Animals, 2020",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7023034/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
   "Cheeses": [],
   "Microbes": []
  },
@@ -182,6 +625,190 @@
      "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2774579/",
      "Licence": "CC BY 3.0"
     }
+   },
+   {
+    "ID": "provolone-curd-acid",
+    "Cheese": "Provolone Valpadana (Italy)",
+    "Across": "stage of making",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "pH, making of 21 September 2023",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "curd before maturation",
+        "At": 0,
+        "Value": 5.74,
+        "Printed": "5.74"
+       },
+       {
+        "Label": "curd after maturation",
+        "At": 0,
+        "Value": 5.01,
+        "Printed": "5.01"
+       },
+       {
+        "Label": "curd after stretching",
+        "At": 0,
+        "Value": 4.97,
+        "Printed": "4.97"
+       },
+       {
+        "Label": "PV cheese 30 days",
+        "At": 0,
+        "Value": 5.43,
+        "Printed": "5.43"
+       },
+       {
+        "Label": "PV cheese 60 days",
+        "At": 0,
+        "Value": 5.44,
+        "Printed": "5.44"
+       },
+       {
+        "Label": "PV cheese 90 days",
+        "At": 0,
+        "Value": 5.49,
+        "Printed": "5.49"
+       }
+      ]
+     },
+     {
+      "Name": "lactose, making of 21 September 2023",
+      "Unit": "g/100 g",
+      "Points": [
+       {
+        "Label": "curd before maturation",
+        "At": 0,
+        "Value": 1.52,
+        "Printed": "1.52"
+       },
+       {
+        "Label": "curd after maturation",
+        "At": 0,
+        "Value": 0.05,
+        "Printed": "0.05"
+       },
+       {
+        "Label": "curd after stretching",
+        "At": 0,
+        "Value": 0.0,
+        "Printed": "0.00"
+       },
+       {
+        "Label": "PV cheese 30 days",
+        "At": 0,
+        "Value": 0.0,
+        "Printed": "0.00"
+       },
+       {
+        "Label": "PV cheese 60 days",
+        "At": 0,
+        "Value": 0.0,
+        "Printed": "0.00"
+       },
+       {
+        "Label": "PV cheese 90 days",
+        "At": 0,
+        "Value": 0.0,
+        "Printed": "0.00"
+       }
+      ]
+     },
+     {
+      "Name": "lactic acid, making of 21 September 2023",
+      "Unit": "g/100 g",
+      "Points": [
+       {
+        "Label": "curd before maturation",
+        "At": 0,
+        "Value": 0.32,
+        "Printed": "0.32"
+       },
+       {
+        "Label": "curd after maturation",
+        "At": 0,
+        "Value": 1.05,
+        "Printed": "1.05"
+       },
+       {
+        "Label": "curd after stretching",
+        "At": 0,
+        "Value": 1.06,
+        "Printed": "1.06"
+       },
+       {
+        "Label": "PV cheese 30 days",
+        "At": 0,
+        "Value": 1.16,
+        "Printed": "1.16"
+       },
+       {
+        "Label": "PV cheese 60 days",
+        "At": 0,
+        "Value": 1.33,
+        "Printed": "1.33"
+       },
+       {
+        "Label": "PV cheese 90 days",
+        "At": 0,
+        "Value": 1.38,
+        "Printed": "1.38"
+       }
+      ]
+     },
+     {
+      "Name": "pH, making of 6 February 2024",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "curd before maturation",
+        "At": 0,
+        "Value": 6.3,
+        "Printed": "6.30"
+       },
+       {
+        "Label": "curd after maturation",
+        "At": 0,
+        "Value": 4.94,
+        "Printed": "4.94"
+       },
+       {
+        "Label": "curd after stretching",
+        "At": 0,
+        "Value": 4.87,
+        "Printed": "4.87"
+       },
+       {
+        "Label": "PV cheese 30 days",
+        "At": 0,
+        "Value": 5.38,
+        "Printed": "5.38"
+       },
+       {
+        "Label": "PV cheese 60 days",
+        "At": 0,
+        "Value": 5.36,
+        "Printed": "5.36"
+       },
+       {
+        "Label": "PV cheese 90 days",
+        "At": 0,
+        "Value": 5.46,
+        "Printed": "5.46"
+       }
+      ]
+     }
+    ],
+    "Conditions": "The curd rests until it is sour enough to stretch; it is not cheddared",
+    "Samples": "two cheesemakings in one dairy; the sugar and the acid are those of September",
+    "Spread": "",
+    "From": {
+     "Name": "Miriam Zago and others, Detection, Identification, and Diffusion of Yeasts Responsible for Structural Defects in Provolone Valpadana PDO Cheese Using Multiple Research Techniques, Foods, 2026",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12785867/",
+     "Licence": "CC BY 4.0"
+    }
    }
   ],
   "Cheeses": [],
@@ -264,7 +891,230 @@
    }
   ],
   "Article": "Rennet",
-  "Charts": [],
+  "Charts": [
+   {
+    "ID": "rennet-four-milks",
+    "Cheese": "Milk of four animals (cow, buffalo, goat and sheep; set with calf rennet at 35 °C)",
+    "Across": "animal",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "firmness at 60 min (a60)",
+      "Unit": "mm",
+      "Points": [
+       {
+        "Label": "Bovine",
+        "At": 0,
+        "Value": 54.18,
+        "Printed": "54.18 aB(±1.22)"
+       },
+       {
+        "Label": "Buffalo",
+        "At": 0,
+        "Value": 52.06,
+        "Printed": "52.06 aA(±4.22)"
+       },
+       {
+        "Label": "Goat",
+        "At": 0,
+        "Value": 45.2,
+        "Printed": "45.20 aA(±8.63)"
+       },
+       {
+        "Label": "Sheep",
+        "At": 0,
+        "Value": 58.84,
+        "Printed": "58.84 aA(±3.8)"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Firmness is the width of the trace of a Formagraph. The rennet was set for each milk so that it would clot in about 10 to 40 min",
+    "Samples": "means of three trials",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Katia Liburdi and others, An Evaluation of the Clotting Properties of Three Plant Rennets in the Milks of Different Animal Species, Foods, 2019",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6963866/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "parmesan-milk-clotting",
+    "Cheese": "Milk for Parmigiano Reggiano (from the vats of 10 dairies)",
+    "Across": "how the milk sets",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "clotting time",
+      "Unit": "min",
+      "Points": [
+       {
+        "Label": "optimal",
+        "At": 0,
+        "Value": 15.5,
+        "Printed": "15.50"
+       },
+       {
+        "Label": "sub-optimal",
+        "At": 0,
+        "Value": 18.53,
+        "Printed": "18.53"
+       },
+       {
+        "Label": "poor",
+        "At": 0,
+        "Value": 21.18,
+        "Printed": "21.18"
+       }
+      ]
+     },
+     {
+      "Name": "curd firming time",
+      "Unit": "min",
+      "Points": [
+       {
+        "Label": "optimal",
+        "At": 0,
+        "Value": 6.24,
+        "Printed": "6.24"
+       },
+       {
+        "Label": "sub-optimal",
+        "At": 0,
+        "Value": 9.02,
+        "Printed": "9.02"
+       },
+       {
+        "Label": "poor",
+        "At": 0,
+        "Value": 10.92,
+        "Printed": "10.92"
+       }
+      ]
+     },
+     {
+      "Name": "curd firmness 30 min after the rennet",
+      "Unit": "mm",
+      "Points": [
+       {
+        "Label": "optimal",
+        "At": 0,
+        "Value": 35.73,
+        "Printed": "35.73"
+       },
+       {
+        "Label": "sub-optimal",
+        "At": 0,
+        "Value": 28.82,
+        "Printed": "28.82"
+       },
+       {
+        "Label": "poor",
+        "At": 0,
+        "Value": 17.02,
+        "Printed": "17.02"
+       }
+      ]
+     },
+     {
+      "Name": "strength to cut",
+      "Unit": "g",
+      "Points": [
+       {
+        "Label": "optimal",
+        "At": 0,
+        "Value": 68.97,
+        "Printed": "68.97"
+       },
+       {
+        "Label": "sub-optimal",
+        "At": 0,
+        "Value": 64.43,
+        "Printed": "64.43"
+       },
+       {
+        "Label": "poor",
+        "At": 0,
+        "Value": 44.38,
+        "Printed": "44.38"
+       }
+      ]
+     }
+    ],
+    "Conditions": "The three classes were made by this very test of how milk sets. Means adjusted by the paper's model",
+    "Samples": "20 vats in each class, 10 dairies, two years",
+    "Spread": "",
+    "From": {
+     "Name": "Piero Franceschi and others, Relationship Between Rennet Coagulation Properties of Milk, Cheese-Making Losses, and Cheese Yield in Manufacture of Parmigiano Reggiano PDO Cheese, Foods, 2026",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12896829/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "parmesan-milk-yield",
+    "Cheese": "Parmigiano Reggiano (from the vats of 10 dairies)",
+    "Across": "how the milk sets",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "cheese from 100 kg of milk",
+      "Unit": "kg/100 kg",
+      "Points": [
+       {
+        "Label": "optimal",
+        "At": 0,
+        "Value": 8.79,
+        "Printed": "8.79"
+       },
+       {
+        "Label": "sub-optimal",
+        "At": 0,
+        "Value": 8.56,
+        "Printed": "8.56"
+       },
+       {
+        "Label": "poor",
+        "At": 0,
+        "Value": 8.08,
+        "Printed": "8.08"
+       }
+      ]
+     },
+     {
+      "Name": "fat lost",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "optimal",
+        "At": 0,
+        "Value": 14.23,
+        "Printed": "14.23"
+       },
+       {
+        "Label": "sub-optimal",
+        "At": 0,
+        "Value": 15.48,
+        "Printed": "15.48"
+       },
+       {
+        "Label": "poor",
+        "At": 0,
+        "Value": 16.72,
+        "Printed": "16.72"
+       }
+      ]
+     }
+    ],
+    "Conditions": "The three classes were made by this very test of how milk sets. Means adjusted by the paper's model",
+    "Samples": "20 cheesemakings in each class, 10 dairies, two years",
+    "Spread": "",
+    "From": {
+     "Name": "Piero Franceschi and others, Relationship Between Rennet Coagulation Properties of Milk, Cheese-Making Losses, and Cheese Yield in Manufacture of Parmigiano Reggiano PDO Cheese, Foods, 2026",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12896829/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
   "Cheeses": [],
   "Microbes": [
    "kluyveromyces-lactis"
@@ -576,7 +1426,274 @@
    }
   ],
   "Article": "Ricotta",
-  "Charts": [],
+  "Charts": [
+   {
+    "ID": "ricotta-two-recipes",
+    "Cheese": "Ricotta from whey and goat milk (experimental)",
+    "Across": "recipe",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "moisture",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "whey and skimmed goat milk",
+        "At": 0,
+        "Value": 78.83,
+        "Printed": "78.83 ± 0.52 a"
+       },
+       {
+        "Label": "whey and whole goat milk",
+        "At": 0,
+        "Value": 73.42,
+        "Printed": "73.42 ± 0.16 b"
+       }
+      ]
+     },
+     {
+      "Name": "protein",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "whey and skimmed goat milk",
+        "At": 0,
+        "Value": 11.8,
+        "Printed": "11.80 ± 0.23 a"
+       },
+       {
+        "Label": "whey and whole goat milk",
+        "At": 0,
+        "Value": 9.7,
+        "Printed": "9.70 ± 0.04 b"
+       }
+      ]
+     },
+     {
+      "Name": "fat",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "whey and skimmed goat milk",
+        "At": 0,
+        "Value": 2.31,
+        "Printed": "2.31 ± 0.24 b"
+       },
+       {
+        "Label": "whey and whole goat milk",
+        "At": 0,
+        "Value": 9.45,
+        "Printed": "9.45 ± 0.70 a"
+       }
+      ]
+     }
+    ],
+    "Conditions": "80 parts of cow cheese whey to 20 parts of goat milk",
+    "Samples": "three samples",
+    "Spread": "standard error",
+    "From": {
+     "Name": "Chung-Shiuan Wu and others, Stability Evaluation of pH-Adjusted Goat Milk for Developing Ricotta Cheese with a Mixture of Cow Cheese Whey and Goat Milk, Foods, 2020",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7143310/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "urda-ripening",
+    "Cheese": "Urda (from the whey of sheep milk Kashkaval; Pindos, Greece)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "moisture",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 60.1,
+        "Printed": "60.1 ± 0.4a"
+       },
+       {
+        "Label": "",
+        "At": 16,
+        "Value": 28.2,
+        "Printed": "28.2 ± 1.2a"
+       },
+       {
+        "Label": "",
+        "At": 45,
+        "Value": 27.7,
+        "Printed": "27.7 ± 0.9a"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 26.7,
+        "Printed": "26.7 ± 0.7a"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 27.2,
+        "Printed": "27.2 ± 1.3a"
+       }
+      ]
+     },
+     {
+      "Name": "fat",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 16.3,
+        "Printed": "16.3 ± 0.2a"
+       },
+       {
+        "Label": "",
+        "At": 16,
+        "Value": 30.3,
+        "Printed": "30.3 ± 1.3a"
+       },
+       {
+        "Label": "",
+        "At": 45,
+        "Value": 30.1,
+        "Printed": "30.1 ± 0.7a"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 30.2,
+        "Printed": "30.2 ± 1.1a"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 29.6,
+        "Printed": "29.6 ± 0.9a"
+       }
+      ]
+     },
+     {
+      "Name": "protein",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 16.8,
+        "Printed": "16.8 ± 0.2a"
+       },
+       {
+        "Label": "",
+        "At": 16,
+        "Value": 30.1,
+        "Printed": "30.1 ± 0.8a"
+       },
+       {
+        "Label": "",
+        "At": 45,
+        "Value": 29.9,
+        "Printed": "29.9 ± 0.4a"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 30.2,
+        "Printed": "30.2 ± 0.2a"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 30.5,
+        "Printed": "30.5 ± 0.7a"
+       }
+      ]
+     },
+     {
+      "Name": "salt",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 1.5,
+        "Printed": "1.5 ± 0.1a"
+       },
+       {
+        "Label": "",
+        "At": 16,
+        "Value": 3.4,
+        "Printed": "3.4 ± 0.3a"
+       },
+       {
+        "Label": "",
+        "At": 45,
+        "Value": 3.4,
+        "Printed": "3.4 ± 0.6a"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 3.7,
+        "Printed": "3.7 ± 0.5a"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 4.1,
+        "Printed": "4.1 ± 0.6a"
+       }
+      ]
+     },
+     {
+      "Name": "pH",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 6.39,
+        "Printed": "6.39 ± 0.03a"
+       },
+       {
+        "Label": "",
+        "At": 16,
+        "Value": 6.07,
+        "Printed": "6.07 ± 0.31a"
+       },
+       {
+        "Label": "",
+        "At": 45,
+        "Value": 5.98,
+        "Printed": "5.98 ± 0.08a"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 5.86,
+        "Printed": "5.86 ± 0.15a"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 5.96,
+        "Printed": "5.96 ± 0.09a"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Brined for one hour at 17 °C, ripened at 12 °C until moisture reached 25 to 30%, about 16 days; vacuum packed and cold after that.",
+    "Samples": "means of three cheesemakings",
+    "Spread": "standard error",
+    "From": {
+     "Name": "Eleni C. Pappa and others, Semi-Industrial Production of Kashkaval of Pindos Cheese Using Sheep or a Mixture of Sheep to Goat Milk and Utilization of the Whey for Manufacturing Urda Cheese, Foods, 2020",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7353602/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
   "Cheeses": [
    "ricotta",
    "brunost"
@@ -870,7 +1987,60 @@
    }
   ],
   "Article": "Cheesemaking",
-  "Charts": [],
+  "Charts": [
+   {
+    "ID": "cheddar-starter-steps",
+    "Cheese": "Cheddar from pasteurised cow milk (experimental, Canada)",
+    "Across": "stage of making",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "living starter bacteria (Lactococcus)",
+      "Unit": "log10 CFU/g",
+      "Points": [
+       {
+        "Label": "Inoculation",
+        "At": 0,
+        "Value": 7.4,
+        "Printed": "7.4 ± 0.1c*"
+       },
+       {
+        "Label": "Cooking",
+        "At": 0,
+        "Value": 8.6,
+        "Printed": "8.6 ± 0.05ab"
+       },
+       {
+        "Label": "Cheddaring",
+        "At": 0,
+        "Value": 9.3,
+        "Printed": "9.3 ± 0.1a"
+       },
+       {
+        "Label": "Salting",
+        "At": 0,
+        "Value": 9.1,
+        "Printed": "9.1 ± 0.1a"
+       },
+       {
+        "Label": "Pressing",
+        "At": 0,
+        "Value": 8.7,
+        "Printed": "8.7 ± 0.2a"
+       }
+      ]
+     }
+    ],
+    "Conditions": "This counts the bacteria that make the acid, not the acid itself. Curd cut, heated to 38 °C, drained, cheddared, cut, salted (2.0%) and pressed",
+    "Samples": "four cheesemakings in 10 L vats; the control cheese without added probiotics",
+    "Spread": "as printed after ±, not named in the table",
+    "From": {
+     "Name": "Émilie Desfossés-Foucault and others, Assessment of Probiotic Viability during Cheddar Cheese Manufacture and Ripening Using Propidium Monoazide-PCR Quantification, Frontiers in Microbiology, 2012",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3463833/",
+     "Licence": "CC BY 3.0"
+    }
+   }
+  ],
   "Cheeses": [
    "cheddar"
   ],
@@ -954,6 +2124,76 @@
   ],
   "Article": "Cheese",
   "Charts": [
+   {
+    "ID": "bufala-process",
+    "Cheese": "Mozzarella di Bufala Campana",
+    "Across": "operation",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "temperature",
+      "Unit": "°C",
+      "Points": [
+       {
+        "Label": "Milk heat treatment temperature (°C)",
+        "At": 0,
+        "Value": 69.3,
+        "Printed": "69.3",
+        "Least": "60.0",
+        "Most": "73.0"
+       },
+       {
+        "Label": "Stretching fluid temperature (°C)",
+        "At": 0,
+        "Value": 94.5,
+        "Printed": "94.5",
+        "Least": "93.0",
+        "Most": "97.0"
+       },
+       {
+        "Label": "Cheese temperature after molding (°C)",
+        "At": 0,
+        "Value": 70.3,
+        "Printed": "70.3",
+        "Least": "62.0",
+        "Most": "77.0"
+       },
+       {
+        "Label": "Hardening water temperature (°C)",
+        "At": 0,
+        "Value": 14.9,
+        "Printed": "14.9",
+        "Least": "10.0",
+        "Most": "20.0"
+       },
+       {
+        "Label": "Brine temperature (°C)",
+        "At": 0,
+        "Value": 11.6,
+        "Printed": "11.6",
+        "Least": "5.0",
+        "Most": "16.0"
+       },
+       {
+        "Label": "Cheese temperature after brining (°C)",
+        "At": 0,
+        "Value": 18.1,
+        "Printed": "18.1",
+        "Least": "15.0",
+        "Most": "22.0"
+       }
+      ]
+     }
+    ],
+    "Conditions": "What the dairies reported doing. A bar ends at the mean",
+    "Samples": "8 dairies",
+    "Spread": "the least and the most",
+    "From": {
+     "Name": "Irene Fenga and others, Structural and Physico-Chemical Changes of Mozzarella di Bufala Campana Cheese Influenced by Covering Liquid Composition, Foods, 2025",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12071588/",
+     "Licence": "CC BY 4.0"
+    }
+   },
    {
     "ID": "mozzarella-storage",
     "Cheese": "Part-skim mozzarella (USA)",
@@ -1083,7 +2323,386 @@
    }
   ],
   "Article": "Cheese",
-  "Charts": [],
+  "Charts": [
+   {
+    "ID": "pressing-time-moisture",
+    "Cheese": "Fresh soft cheese (set with acid and rennet, Ukraine)",
+    "Across": "time under the press",
+    "AcrossUnit": "min",
+    "Lines": [
+     {
+      "Name": "moisture, pressed at 18.9 °C",
+      "Unit": "% of cheese",
+      "Points": [
+       {
+        "Label": "",
+        "At": 39.0,
+        "Value": 62.0,
+        "Printed": "62.0"
+       },
+       {
+        "Label": "",
+        "At": 81.0,
+        "Value": 58.0,
+        "Printed": "58.0"
+       }
+      ]
+     },
+     {
+      "Name": "moisture, pressed at 21.0 °C",
+      "Unit": "% of cheese",
+      "Points": [
+       {
+        "Label": "",
+        "At": 30.0,
+        "Value": 62.9,
+        "Printed": "62.9"
+       },
+       {
+        "Label": "",
+        "At": 60.0,
+        "Value": 59.7,
+        "Printed": "59.7"
+       },
+       {
+        "Label": "",
+        "At": 60.0,
+        "Value": 59.8,
+        "Printed": "59.8"
+       },
+       {
+        "Label": "",
+        "At": 60.0,
+        "Value": 59.7,
+        "Printed": "59.7"
+       },
+       {
+        "Label": "",
+        "At": 60.0,
+        "Value": 59.7,
+        "Printed": "59.7"
+       },
+       {
+        "Label": "",
+        "At": 90.0,
+        "Value": 56.4,
+        "Printed": "56.4"
+       }
+      ]
+     },
+     {
+      "Name": "moisture, pressed at 23.1 °C",
+      "Unit": "% of cheese",
+      "Points": [
+       {
+        "Label": "",
+        "At": 39.0,
+        "Value": 61.8,
+        "Printed": "61.8"
+       },
+       {
+        "Label": "",
+        "At": 81.0,
+        "Value": 57.5,
+        "Printed": "57.5"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Drained 60 min first, then pressed with 1 to 2 kg for each kg of curd",
+    "Samples": "10 trials, one value each; four of them alike, at 21.0 °C for 60 min",
+    "Spread": "",
+    "From": {
+     "Name": "N. Tkachenko and others, Optimization of pressing parameters for soft bifidus-containing cheeses, Food Science and Technology, 2025",
+     "Address": "https://journals.ontu.edu.ua/index.php/foodtech/article/view/3306",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "minas-hand-or-press",
+    "Cheese": "Minas artisanal cheese (raw cow milk, Campo das Vertentes, Brazil)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "moisture, pressed by hand",
+      "Unit": "% of cheese",
+      "Points": [
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 42.9,
+        "Printed": "42.90 ± 0.14 aA"
+       },
+       {
+        "Label": "",
+        "At": 14,
+        "Value": 39.1,
+        "Printed": "39.10 ± 1.34 aB"
+       },
+       {
+        "Label": "",
+        "At": 22,
+        "Value": 33.8,
+        "Printed": "33.80 ± 1.67 aC"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 30.31,
+        "Printed": "30.31 ± 2.70 aD"
+       }
+      ]
+     },
+     {
+      "Name": "moisture, pressed in a steel press",
+      "Unit": "% of cheese",
+      "Points": [
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 44.8,
+        "Printed": "44.80 ± 1.36 aA"
+       },
+       {
+        "Label": "",
+        "At": 14,
+        "Value": 39.28,
+        "Printed": "39.28 ± 1.70 aB"
+       },
+       {
+        "Label": "",
+        "At": 22,
+        "Value": 36.34,
+        "Printed": "36.34 ± 1.47 aC"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 32.99,
+        "Printed": "32.99 ± 3.10 aD"
+       }
+      ]
+     },
+     {
+      "Name": "pH, pressed by hand",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 5.16,
+        "Printed": "5.16 ± 0.07 aB"
+       },
+       {
+        "Label": "",
+        "At": 14,
+        "Value": 5.18,
+        "Printed": "5.18 ± 0.07 aB"
+       },
+       {
+        "Label": "",
+        "At": 22,
+        "Value": 5.3,
+        "Printed": "5.30 ± 0.11 aA"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 5.37,
+        "Printed": "5.37 ± 0.11 aA"
+       }
+      ]
+     },
+     {
+      "Name": "pH, pressed in a steel press",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 5.08,
+        "Printed": "5.08 ± 0.03 aB"
+       },
+       {
+        "Label": "",
+        "At": 14,
+        "Value": 5.12,
+        "Printed": "5.12 ± 0.05 aB"
+       },
+       {
+        "Label": "",
+        "At": 22,
+        "Value": 5.29,
+        "Printed": "5.29 ± 0.15 aA"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 5.26,
+        "Printed": "5.26 ± 0.08 aA"
+       }
+      ]
+     },
+     {
+      "Name": "salt, pressed by hand",
+      "Unit": "% of cheese",
+      "Points": [
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 1.08,
+        "Printed": "1.08 ± 0.58 aA"
+       },
+       {
+        "Label": "",
+        "At": 14,
+        "Value": 1.44,
+        "Printed": "1.44 ± 0.89 aA"
+       },
+       {
+        "Label": "",
+        "At": 22,
+        "Value": 1.48,
+        "Printed": "1.48 ± 0.38 aA"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 1.33,
+        "Printed": "1.33 ± 0.24 aA"
+       }
+      ]
+     },
+     {
+      "Name": "salt, pressed in a steel press",
+      "Unit": "% of cheese",
+      "Points": [
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 1.12,
+        "Printed": "1.12 ± 0.41 aA"
+       },
+       {
+        "Label": "",
+        "At": 14,
+        "Value": 1.9,
+        "Printed": "1.90 ± 0.86 aA"
+       },
+       {
+        "Label": "",
+        "At": 22,
+        "Value": 1.32,
+        "Printed": "1.32 ± 0.13 aA"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 1.46,
+        "Printed": "1.46 ± 0.39 aA"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Press: 10 kg for 60 min. By hand: squeezed in a cloth. The paper finds no significant difference in moisture between the two",
+    "Samples": "three making days",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "D. Sobral and others, Does the collective manual press change Minas Artisanal Cheese characteristics from Campo das Vertentes region?, Arquivo Brasileiro de Medicina Veterinária e Zootecnia, 2024",
+     "Address": "https://www.scielo.br/j/abmvz/a/wFYsSXXhHpHmsrvFTb6Lx4b/?lang=en",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "castellano-steps",
+    "Cheese": "Castellano-type cheese (raw cow milk, experimental, Spain)",
+    "Across": "stage of making",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "pH",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "Milk",
+        "At": 0,
+        "Value": 6.76,
+        "Printed": "6.76 ± 0.01a 3"
+       },
+       {
+        "Label": "After short incubation",
+        "At": 0,
+        "Value": 6.44,
+        "Printed": "6.44 ± 0.03 b"
+       },
+       {
+        "Label": "Freshly cut curd",
+        "At": 0,
+        "Value": 5.67,
+        "Printed": "5.67 ± 0.06 c"
+       },
+       {
+        "Label": "Curd after moulding",
+        "At": 0,
+        "Value": 5.0,
+        "Printed": "5.00 ± 0.09 d"
+       },
+       {
+        "Label": "After pressing/salting (0 d)",
+        "At": 0,
+        "Value": 5.19,
+        "Printed": "5.19 ± 0.02 g"
+       }
+      ]
+     },
+     {
+      "Name": "water activity",
+      "Unit": "aw",
+      "Points": [
+       {
+        "Label": "Milk",
+        "At": 0,
+        "Value": 1.0,
+        "Printed": "1.00 ± 0.00 a"
+       },
+       {
+        "Label": "After short incubation",
+        "At": 0,
+        "Value": 1.0,
+        "Printed": "1.00 ± 0.00 a"
+       },
+       {
+        "Label": "Freshly cut curd",
+        "At": 0,
+        "Value": 0.99,
+        "Printed": "0.99 ± 0.00 ab"
+       },
+       {
+        "Label": "Curd after moulding",
+        "At": 0,
+        "Value": 0.99,
+        "Printed": "0.99 ± 0.00 ab"
+       },
+       {
+        "Label": "After pressing/salting (0 d)",
+        "At": 0,
+        "Value": 0.97,
+        "Printed": "0.97 ± 0.01 bc"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Curd heated to 38 °C, moulded, pressed at 0.01 kg/cm² for 1 h, turned and pressed again; the last stage is salted too",
+    "Samples": "n = 6; the control cheeses, about 900 g each",
+    "Spread": "the table does not name it",
+    "From": {
+     "Name": "Edson A. Rios and others, Behaviour of Non-O157 STEC and Atypical EPEC during the Manufacturing and Ripening of Raw Milk Cheese, Foods, 2020",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7554789/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
   "Cheeses": [],
   "Microbes": []
  },
@@ -2220,6 +3839,690 @@
      "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6475752/",
      "Licence": "CC BY 4.0"
     }
+   },
+   {
+    "ID": "cheddar-starter-ripening",
+    "Cheese": "Cheddar from pasteurised cow milk (experimental, Canada)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "living starter bacteria (Lactococcus)",
+      "Unit": "log10 CFU/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 8.8,
+        "Printed": "8.8 ± 0.1ab"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 8.5,
+        "Printed": "8.5 ± 0.2b"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 7.6,
+        "Printed": "7.6 ± 0.2cd"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 7.5,
+        "Printed": "7.5 ± 0.1cde"
+       },
+       {
+        "Label": "",
+        "At": 150,
+        "Value": 7.1,
+        "Printed": "7.1 ± 0.2de"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 6.8,
+        "Printed": "6.8 ± 0.2e"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Ripened at 4 °C",
+    "Samples": "four cheesemakings; the control cheese",
+    "Spread": "as printed after ±, not named in the table",
+    "From": {
+     "Name": "Émilie Desfossés-Foucault and others, Assessment of Probiotic Viability during Cheddar Cheese Manufacture and Ripening Using Propidium Monoazide-PCR Quantification, Frontiers in Microbiology, 2012",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3463833/",
+     "Licence": "CC BY 3.0"
+    }
+   },
+   {
+    "ID": "castellano-ripening",
+    "Cheese": "Castellano-type cheese (raw cow milk, experimental, Spain)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "water activity",
+      "Unit": "aw",
+      "Points": [
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 0.96,
+        "Printed": "0.96 ± 0.01 c"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 0.95,
+        "Printed": "0.95 ± 0.01 cd"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 0.93,
+        "Printed": "0.93 ± 0.02 de"
+       },
+       {
+        "Label": "",
+        "At": 45,
+        "Value": 0.92,
+        "Printed": "0.92 ± 0.01 e"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 0.91,
+        "Printed": "0.91 ± 0.02 e"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 0.88,
+        "Printed": "0.88 ± 0.01 f"
+       }
+      ]
+     },
+     {
+      "Name": "salt",
+      "Unit": "% NaCl",
+      "Points": [
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 2.45,
+        "Printed": "2.45 ± 0.66 ab"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 2.66,
+        "Printed": "2.66 ± 0.60 abc"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 2.96,
+        "Printed": "2.96 ± 0.56 bc"
+       },
+       {
+        "Label": "",
+        "At": 45,
+        "Value": 3.26,
+        "Printed": "3.26 ± 0.19 c"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 3.02,
+        "Printed": "3.02 ± 0.70 bc"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 3.25,
+        "Printed": "3.25 ± 0.17 c"
+       }
+      ]
+     },
+     {
+      "Name": "pH",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 5.08,
+        "Printed": "5.08 ± 0.02 def"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 5.13,
+        "Printed": "5.13 ± 0.04 fg"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 5.04,
+        "Printed": "5.04 ± 0.04 def"
+       },
+       {
+        "Label": "",
+        "At": 45,
+        "Value": 5.02,
+        "Printed": "5.02 ± 0.05 de"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 5.12,
+        "Printed": "5.12 ± 0.07 efg"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 5.1,
+        "Printed": "5.10 ± 0.09 defg"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Pressed and salted, then ripened",
+    "Samples": "n = 6; control cheeses",
+    "Spread": "the table does not name it",
+    "From": {
+     "Name": "Edson A. Rios and others, Behaviour of Non-O157 STEC and Atypical EPEC during the Manufacturing and Ripening of Raw Milk Cheese, Foods, 2020",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7554789/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "camembert-ripening",
+    "Cheese": "Camembert-type cheese (cow milk, experimental, Poland)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "pH",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 4.45,
+        "Printed": "4.45 ± 0.01 a"
+       },
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 4.61,
+        "Printed": "4.61 ± 0.01 a,A"
+       },
+       {
+        "Label": "",
+        "At": 14,
+        "Value": 5.18,
+        "Printed": "5.18 ± 0.04 b,A"
+       },
+       {
+        "Label": "",
+        "At": 21,
+        "Value": 6.01,
+        "Printed": "6.01 ± 0.04 c,A"
+       },
+       {
+        "Label": "",
+        "At": 28,
+        "Value": 6.65,
+        "Printed": "6.65 ± 0.23 d,A"
+       }
+      ]
+     },
+     {
+      "Name": "lactic acid",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 1.23,
+        "Printed": "1.23 ± 0.17 b"
+       },
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 2.1,
+        "Printed": "2.10 ± 0.13 c,B"
+       },
+       {
+        "Label": "",
+        "At": 14,
+        "Value": 1.88,
+        "Printed": "1.88 ± 0.07 c,B"
+       },
+       {
+        "Label": "",
+        "At": 21,
+        "Value": 1.22,
+        "Printed": "1.22 ± 0.12 b,C"
+       },
+       {
+        "Label": "",
+        "At": 28,
+        "Value": 0.71,
+        "Printed": "0.71 ± 0.07 a,B"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Lactic acid is the acidity stated as lactic acid",
+    "Samples": "three to six measurements for each value; the number of cheesemakings is not in the table",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Katarzyna Szkolnicka and others, Camembert-Type Cheese with Sweet Buttermilk: The Determination of Quality Properties and Microstructure, Foods, 2024",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11354075/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "kashkaval-ripening",
+    "Cheese": "Kashkaval of Pindos (sheep milk, Greece)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "moisture",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 45.22,
+        "Printed": "45.22 ± 0.27a"
+       },
+       {
+        "Label": "",
+        "At": 6,
+        "Value": 43.97,
+        "Printed": "43.97 ± 0.58a"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 41.5,
+        "Printed": "41.50 ± 0.16a"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 41.39,
+        "Printed": "41.39 ± 0.56a"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 41.83,
+        "Printed": "41.83 ± 0.37a"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 41.85,
+        "Printed": "41.85 ± 0.06a"
+       }
+      ]
+     },
+     {
+      "Name": "salt",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 6,
+        "Value": 0.28,
+        "Printed": "0.28 ± 0.08a"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 1.39,
+        "Printed": "1.39 ± 0.04a"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 2.23,
+        "Printed": "2.23 ± 0.18a"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 2.0,
+        "Printed": "2.00 ± 0.13a"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 2.28,
+        "Printed": "2.28 ± 0.08a"
+       }
+      ]
+     },
+     {
+      "Name": "yield",
+      "Unit": "kg of cheese from 100 kg of milk",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 17.58,
+        "Printed": "17.58 ± 0.68a"
+       },
+       {
+        "Label": "",
+        "At": 6,
+        "Value": 17.21,
+        "Printed": "17.21 ± 0.68a"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 17.11,
+        "Printed": "17.11 ± 0.66a"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 16.11,
+        "Printed": "16.11 ± 0.71a"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 16.09,
+        "Printed": "16.09 ± 0.70a"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 15.69,
+        "Printed": "15.69 ± 1.0a"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Four days in brine at 17 °C, then at 12 °C; vacuum packed at 5 °C from 90 days. Salt was not measured at 1 day",
+    "Samples": "means of three cheesemakings",
+    "Spread": "standard error",
+    "From": {
+     "Name": "Eleni C. Pappa and others, Semi-Industrial Production of Kashkaval of Pindos Cheese Using Sheep or a Mixture of Sheep to Goat Milk and Utilization of the Whey for Manufacturing Urda Cheese, Foods, 2020",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7353602/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "graviera-ripening",
+    "Cheese": "Graviera (cow milk, Greece)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "moisture, raw milk",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 41.73,
+        "Printed": "41.73 ± 3.61 a"
+       },
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 38.89,
+        "Printed": "38.89 ± 5.10 ac"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 38.45,
+        "Printed": "38.45 ± 4.77 ac"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 38.72,
+        "Printed": "38.72 ± 2.54 ac"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 36.82,
+        "Printed": "36.82 ± 5.43 ac"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 36.36,
+        "Printed": "36.36 ± 4.50 bc"
+       }
+      ]
+     },
+     {
+      "Name": "moisture, pasteurised milk",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 42.52,
+        "Printed": "42.52 ± 1.75 a"
+       },
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 40.61,
+        "Printed": "40.61 ± 1.30 ac"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 38.01,
+        "Printed": "38.01 ± 1.92 ad"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 34.39,
+        "Printed": "34.39 ± 4.11 bd"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 35.3,
+        "Printed": "35.30 ± 4.93 bd"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 34.84,
+        "Printed": "34.84 ± 3.88 bd"
+       }
+      ]
+     },
+     {
+      "Name": "salt in moisture, raw milk",
+      "Unit": "g salt/100 g moisture",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 2.8,
+        "Printed": "2.80 ± 0.34 ab"
+       },
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 2.6,
+        "Printed": "2.60 ± 0.76 ad"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 2.71,
+        "Printed": "2.71 ± 0.49 bd"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 4.12,
+        "Printed": "4.12 ± 1.10 c"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 5.28,
+        "Printed": "5.28 ± 1.65 c"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 4.74,
+        "Printed": "4.74 ± 0.99 c"
+       }
+      ]
+     },
+     {
+      "Name": "salt in moisture, pasteurised milk",
+      "Unit": "g salt/100 g moisture",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 2.32,
+        "Printed": "2.32  a"
+       },
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 3.17,
+        "Printed": "3.17 ± 0.56 b"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 3.26,
+        "Printed": "3.26 ± 0.49 b"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 4.64,
+        "Printed": "4.64 ± 1.39 b"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 5.01,
+        "Printed": "5.01 ± 1.59 b"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 5.27,
+        "Printed": "5.27 ± 1.61 b"
+       }
+      ]
+     }
+    ],
+    "Conditions": "10 to 15 days at 13 to 14 °C, then at 6 to 8 °C.",
+    "Samples": "two batches of 200 L, one of raw and one of pasteurised milk",
+    "Spread": "as printed after ±, not named in the table",
+    "From": {
+     "Name": "Maria D. Ioannidou and others, Physicochemical Characteristics, Fatty Acids Profile and Lipid Oxidation during Ripening of Graviera Cheese Produced with Raw and Pasteurized Milk, Foods, 2022",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9320697/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "palmero",
+    "Cheese": "Palmero (raw goat milk, La Palma)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "moisture",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 36.93,
+        "Printed": "36.93 ± 1.84 c"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 33.5,
+        "Printed": "33.50 ± 3.41 b"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 28.19,
+        "Printed": "28.19 ± 2.64 a"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 29.2,
+        "Printed": "29.20 ± 0.87 a"
+       }
+      ]
+     },
+     {
+      "Name": "pH inside",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 4.9,
+        "Printed": "4.90 ± 0.12 a"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 4.98,
+        "Printed": "4.98 ± 0.14 a"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 5.01,
+        "Printed": "5.01 ± 0.14 a"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 5.17,
+        "Printed": "5.17 ± 0.18 b"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Pressed, not cooked",
+    "Samples": "48 cheeses, 12 from each of four makers",
+    "Spread": "as printed",
+    "From": {
+     "Name": "Sergio Álvarez and María Fresno, Effect of the Ripening Period and Intravarietal Comparison on Chemical, Textural and Sensorial Characteristics of Palmero (PDO) Goat Cheese, Animals, 2020",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7824112/",
+     "Licence": "CC BY 4.0"
+    }
    }
   ],
   "Cheeses": [
@@ -2987,7 +5290,816 @@
    }
   ],
   "Article": "Blue cheese",
-  "Charts": [],
+  "Charts": [
+   {
+    "ID": "valdeon-ph-salt",
+    "Cheese": "Valdeón (90% cow and 10% goat milk, Penicillium roqueforti, Spain)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "pH, pasteurised milk",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 5.03,
+        "Printed": "5.03 ± 0.14 *"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 5.19,
+        "Printed": "5.19 ± 0.13"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 5.97,
+        "Printed": "5.97 ± 0.27"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 7.07,
+        "Printed": "7.07 ± 0.39"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 6.83,
+        "Printed": "6.83 ± 0.37"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 6.85,
+        "Printed": "6.85 ± 0.41"
+       }
+      ]
+     },
+     {
+      "Name": "pH, raw milk",
+      "Unit": "pH",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 5.47,
+        "Printed": "5.47 ± 0.48"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 5.32,
+        "Printed": "5.32 ± 0.22"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 5.85,
+        "Printed": "5.85 ± 0.11"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 6.57,
+        "Printed": "6.57 ± 0.06"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 6.59,
+        "Printed": "6.59 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 6.53,
+        "Printed": "6.53 ± 0.18"
+       }
+      ]
+     },
+     {
+      "Name": "L-lactic acid, pasteurised milk",
+      "Unit": "g/100 g dry matter",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 3.24,
+        "Printed": "3.24 ± 0.33 *"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 2.23,
+        "Printed": "2.23 ± 0.51"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 1.21,
+        "Printed": "1.21 ± 0.48"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 0.49,
+        "Printed": "0.49 ± 0.24"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 0.43,
+        "Printed": "0.43 ± 0.23"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 0.38,
+        "Printed": "0.38 ± 0.21"
+       }
+      ]
+     },
+     {
+      "Name": "L-lactic acid, raw milk",
+      "Unit": "g/100 g dry matter",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 2.51,
+        "Printed": "2.51 ± 0.06"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 2.02,
+        "Printed": "2.02 ± 0.38"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 1.16,
+        "Printed": "1.16 ± 0.15"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 0.56,
+        "Printed": "0.56 ± 0.13"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 0.55,
+        "Printed": "0.55 ± 0.30"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 0.31,
+        "Printed": "0.31 ± 0.12"
+       }
+      ]
+     },
+     {
+      "Name": "salt in moisture, pasteurised milk",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 2.03,
+        "Printed": "2.03 ± 0.87"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 6.25,
+        "Printed": "6.25 ± 0.47 *"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 6.79,
+        "Printed": "6.79 ± 0.59"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 7.6,
+        "Printed": "7.60 ± 0.96"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 7.79,
+        "Printed": "7.79 ± 1.24"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 8.92,
+        "Printed": "8.92 ± 1.12"
+       }
+      ]
+     },
+     {
+      "Name": "salt in moisture, raw milk",
+      "Unit": "%",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 1.64,
+        "Printed": "1.64 ± 0.37"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 5.4,
+        "Printed": "5.40 ± 0.07"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 5.87,
+        "Printed": "5.87 ± 0.38"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 6.57,
+        "Printed": "6.57 ± 0.45"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 7.39,
+        "Printed": "7.39 ± 1.55"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 8.81,
+        "Printed": "8.81 ± 1.29"
+       }
+      ]
+     },
+     {
+      "Name": "dry matter, pasteurised milk",
+      "Unit": "g/100 g cheese",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 51.93,
+        "Printed": "51.93 ± 2.32 **"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 57.15,
+        "Printed": "57.15 ± 2.98 **"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 58.61,
+        "Printed": "58.61 ± 2.60 **"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 60.87,
+        "Printed": "60.87 ± 2.79 **"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 61.78,
+        "Printed": "61.78 ± 2.87 *"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 62.74,
+        "Printed": "62.74 ± 2.41 *"
+       }
+      ]
+     },
+     {
+      "Name": "dry matter, raw milk",
+      "Unit": "g/100 g cheese",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 44.65,
+        "Printed": "44.65 ± 0.29"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 48.84,
+        "Printed": "48.84 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 49.33,
+        "Printed": "49.33 ± 2.24"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 51.49,
+        "Printed": "51.49 ± 0.12"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 54.25,
+        "Printed": "54.25 ± 3.89"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 58.04,
+        "Printed": "58.04 ± 2.11"
+       }
+      ]
+     },
+     {
+      "Name": "water activity, pasteurised milk",
+      "Unit": "aw",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 0.98,
+        "Printed": "0.98 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 0.96,
+        "Printed": "0.96 ± 0.00"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 0.95,
+        "Printed": "0.95 ± 0.01 **"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 0.94,
+        "Printed": "0.94 ± 0.01 **"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 0.93,
+        "Printed": "0.93 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 0.92,
+        "Printed": "0.92 ± 0.01"
+       }
+      ]
+     },
+     {
+      "Name": "water activity, raw milk",
+      "Unit": "aw",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 0.98,
+        "Printed": "0.98 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 0.95,
+        "Printed": "0.95 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 0.97,
+        "Printed": "0.97 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 0.96,
+        "Printed": "0.96 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 0.93,
+        "Printed": "0.93 ± 0.01"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 0.92,
+        "Printed": "0.92 ± 0.01"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Ripened four months at 10 °C and 90% relative humidity",
+    "Samples": "eight batches with pasteurised milk and four with raw milk; one whole cheese of 2.4 kg for each sample",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Isabel Diezhandino and others, Changes in the Concentration and Profile of Free Fatty Acids during the Ripening of a Spanish Blue-Veined Cheese Made from Raw and Pasteurized Cow and Goat Milk, Dairy, 2023",
+     "Address": "https://www.mdpi.com/2624-862X/4/1/16",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "valdeon-free-fatty-acids",
+    "Cheese": "Valdeón (90% cow and 10% goat milk, Penicillium roqueforti, Spain)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "total free fatty acids, pasteurised milk",
+      "Unit": "mg/100 g dry matter",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 55.13,
+        "Printed": "55.13 ± 36.59"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 214.76,
+        "Printed": "214.76 ± 246.73"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 3013.32,
+        "Printed": "3013.32 ± 2346.89"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 6815.71,
+        "Printed": "6815.71 ± 3505.87 *"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 9161.27,
+        "Printed": "9161.27 ± 3349.41 *"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 7327.09,
+        "Printed": "7327.09 ± 2550.09 ***"
+       }
+      ]
+     },
+     {
+      "Name": "total free fatty acids, raw milk",
+      "Unit": "mg/100 g dry matter",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 91.31,
+        "Printed": "91.31 ± 61.87"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 351.56,
+        "Printed": "351.56 ± 259.55"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 938.32,
+        "Printed": "938.32 ± 364.50"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 14130.45,
+        "Printed": "14130.45 ± 2909.73"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 17400.46,
+        "Printed": "17400.46 ± 906.95"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 23081.89,
+        "Printed": "23081.89 ± 3723.84"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Ripened four months at 10 °C and 90% relative humidity. Batches differ greatly",
+    "Samples": "eight batches with pasteurised milk and four with raw milk; one whole cheese of 2.4 kg for each sample",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Isabel Diezhandino and others, Changes in the Concentration and Profile of Free Fatty Acids during the Ripening of a Spanish Blue-Veined Cheese Made from Raw and Pasteurized Cow and Goat Milk, Dairy, 2023",
+     "Address": "https://www.mdpi.com/2624-862X/4/1/16",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "valdeon-short-acids",
+    "Cheese": "Valdeón (90% cow and 10% goat milk, Penicillium roqueforti, Spain)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "butyric acid (C4:0), pasteurised milk",
+      "Unit": "mg/100 g dry matter",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 10.46,
+        "Printed": "10.46 ± 4.53"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 14.46,
+        "Printed": "14.46 ± 5.55"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 217.71,
+        "Printed": "217.71 ± 223.70"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 635.16,
+        "Printed": "635.16 ± 308.14"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 788.03,
+        "Printed": "788.03 ± 319.50"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 678.34,
+        "Printed": "678.34 ± 231.91"
+       }
+      ]
+     },
+     {
+      "Name": "butyric acid (C4:0), raw milk",
+      "Unit": "mg/100 g dry matter",
+      "Points": [
+       {
+        "Label": "",
+        "At": 2,
+        "Value": 11.27,
+        "Printed": "11.27 ± 1.52"
+       },
+       {
+        "Label": "",
+        "At": 15,
+        "Value": 13.41,
+        "Printed": "13.41 ± 3.31"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 40.55,
+        "Printed": "40.55 ± 6.94"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 1093.42,
+        "Printed": "1093.42 ± 517.63"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 1094.58,
+        "Printed": "1094.58 ± 178.77"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 1082.82,
+        "Printed": "1082.82 ± 214.84"
+       }
+      ]
+     },
+     {
+      "Name": "caproic acid (C6:0), pasteurised milk",
+      "Unit": "mg/100 g dry matter",
+      "Points": [
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 108.81,
+        "Printed": "108.81 ± 110.11"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 317.88,
+        "Printed": "317.88 ± 181.61"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 406.23,
+        "Printed": "406.23 ± 165.72 *"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 379.88,
+        "Printed": "379.88 ± 89.67 *"
+       }
+      ]
+     },
+     {
+      "Name": "caproic acid (C6:0), raw milk",
+      "Unit": "mg/100 g dry matter",
+      "Points": [
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 30.44,
+        "Printed": "30.44 ± 18.46"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 709.87,
+        "Printed": "709.87 ± 380.50"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 768.75,
+        "Printed": "768.75 ± 284.60"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 912.92,
+        "Printed": "912.92 ± 554.01"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Ripened four months at 10 °C and 90% relative humidity. Batches differ greatly; caproic acid was not detected before 30 days",
+    "Samples": "eight batches with pasteurised milk and four with raw milk; one whole cheese of 2.4 kg for each sample",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Isabel Diezhandino and others, Changes in the Concentration and Profile of Free Fatty Acids during the Ripening of a Spanish Blue-Veined Cheese Made from Raw and Pasteurized Cow and Goat Milk, Dairy, 2023",
+     "Address": "https://www.mdpi.com/2624-862X/4/1/16",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "blue-against-white",
+    "Cheese": "Seven cheeses (from shops in Ljubljana)",
+    "Across": "cheese",
+    "AcrossUnit": "",
+    "Lines": [
+     {
+      "Name": "sodium",
+      "Unit": "g/kg",
+      "Points": [
+       {
+        "Label": "Camembert, raw milk",
+        "At": 0,
+        "Value": 5.9,
+        "Printed": "5.9"
+       },
+       {
+        "Label": "Brie, raw milk",
+        "At": 0,
+        "Value": 6.6,
+        "Printed": "6.6"
+       },
+       {
+        "Label": "Camembert, pasteurised",
+        "At": 0,
+        "Value": 6.4,
+        "Printed": "6.4"
+       },
+       {
+        "Label": "Brie, pasteurised",
+        "At": 0,
+        "Value": 6.1,
+        "Printed": "6.1"
+       },
+       {
+        "Label": "Roquefort",
+        "At": 0,
+        "Value": 11.5,
+        "Printed": "11.5"
+       },
+       {
+        "Label": "Gorgonzola",
+        "At": 0,
+        "Value": 8.5,
+        "Printed": "8.5"
+       },
+       {
+        "Label": "Bleu de Laqueuille",
+        "At": 0,
+        "Value": 9.5,
+        "Printed": "9.5"
+       }
+      ]
+     },
+     {
+      "Name": "calcium",
+      "Unit": "g/kg",
+      "Points": [
+       {
+        "Label": "Camembert, raw milk",
+        "At": 0,
+        "Value": 2.7,
+        "Printed": "2.7"
+       },
+       {
+        "Label": "Brie, raw milk",
+        "At": 0,
+        "Value": 3.7,
+        "Printed": "3.7"
+       },
+       {
+        "Label": "Camembert, pasteurised",
+        "At": 0,
+        "Value": 5.5,
+        "Printed": "5.5"
+       },
+       {
+        "Label": "Brie, pasteurised",
+        "At": 0,
+        "Value": 4.5,
+        "Printed": "4.5"
+       },
+       {
+        "Label": "Roquefort",
+        "At": 0,
+        "Value": 6.9,
+        "Printed": "6.9"
+       },
+       {
+        "Label": "Gorgonzola",
+        "At": 0,
+        "Value": 6.2,
+        "Printed": "6.2"
+       },
+       {
+        "Label": "Bleu de Laqueuille",
+        "At": 0,
+        "Value": 6.1,
+        "Printed": "6.1"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Rind and paste together. One cheese of each kind stands for its kind",
+    "Samples": "one cheese of each kind",
+    "Spread": "",
+    "From": {
+     "Name": "Varineja Drašler and others, Spatial Distribution of Minerals and Selected Bioactive Compounds in White Mold-Ripened and Blue-Veined Cheeses, Molecules, 2025",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12472656/",
+     "Licence": "CC BY 4.0"
+    }
+   }
+  ],
   "Cheeses": [
    "roquefort",
    "stilton",
@@ -4162,6 +7274,64 @@
      "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9243640/",
      "Licence": "CC BY 4.0"
     }
+   },
+   {
+    "ID": "kashkaval-proteolysis",
+    "Cheese": "Kashkaval of Pindos (sheep milk, Greece)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "nitrogen soluble in water",
+      "Unit": "% of total nitrogen",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 2.5,
+        "Printed": "2.5 ± 0.2a"
+       },
+       {
+        "Label": "",
+        "At": 6,
+        "Value": 4.5,
+        "Printed": "4.5 ± 0.9a"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 9.9,
+        "Printed": "9.9 ± 0.8a"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 12.6,
+        "Printed": "12.6 ± 0.6a"
+       },
+       {
+        "Label": "",
+        "At": 90,
+        "Value": 14.6,
+        "Printed": "14.6 ± 1.4a"
+       },
+       {
+        "Label": "",
+        "At": 180,
+        "Value": 21.2,
+        "Printed": "21.2 ± 0.3a"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Four days in brine at 17 °C, then at 12 °C; vacuum packed at 5 °C from 90 days",
+    "Samples": "means of three cheesemakings",
+    "Spread": "standard error",
+    "From": {
+     "Name": "Eleni C. Pappa and others, Semi-Industrial Production of Kashkaval of Pindos Cheese Using Sheep or a Mixture of Sheep to Goat Milk and Utilization of the Whey for Manufacturing Urda Cheese, Foods, 2020",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7353602/",
+     "Licence": "CC BY 4.0"
+    }
    }
   ],
   "Cheeses": [],
@@ -4282,6 +7452,190 @@
     "From": {
      "Name": "Maryam Batool and others, Lipolysis and antioxidant properties of cow and buffalo cheddar cheese in accelerated ripening, Lipids in Health and Disease, 2018",
      "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6169001/",
+     "Licence": "CC BY 4.0"
+    }
+   },
+   {
+    "ID": "idiazabal-free-fatty-acids",
+    "Cheese": "Idiazabal (raw ewe milk, Basque Country)",
+    "Across": "age",
+    "AcrossUnit": "days",
+    "Lines": [
+     {
+      "Name": "total free fatty acids, maker A",
+      "Unit": "µmol/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 16.7,
+        "Printed": "16.7 ± 4.36"
+       },
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 32.6,
+        "Printed": "32.6 ± 2.26"
+       },
+       {
+        "Label": "",
+        "At": 14,
+        "Value": 37.2,
+        "Printed": "37.2 ± 4.92"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 41.2,
+        "Printed": "41.2 ± 7.01"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 56.4,
+        "Printed": "56.4 ± 1.00"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 77.8,
+        "Printed": "77.8 ± 8.39"
+       }
+      ]
+     },
+     {
+      "Name": "total free fatty acids, maker B",
+      "Unit": "µmol/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 6.04,
+        "Printed": "6.04 ± 0.764"
+       },
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 10.5,
+        "Printed": "10.5 ± 2.51"
+       },
+       {
+        "Label": "",
+        "At": 14,
+        "Value": 9.47,
+        "Printed": "9.47 ± 0.508"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 10.0,
+        "Printed": "10.0 ± 0.431"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 20.3,
+        "Printed": "20.3 ± 10.6"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 18.1,
+        "Printed": "18.1 ± 1.65"
+       }
+      ]
+     },
+     {
+      "Name": "total free fatty acids, maker C",
+      "Unit": "µmol/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 7.75,
+        "Printed": "7.75 ± 1.30"
+       },
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 7.63,
+        "Printed": "7.63 ± 1.96"
+       },
+       {
+        "Label": "",
+        "At": 14,
+        "Value": 7.43,
+        "Printed": "7.43 ± 1.61"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 16.3,
+        "Printed": "16.3 ± 2.77"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 30.8,
+        "Printed": "30.8 ± 4.16"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 52.1,
+        "Printed": "52.1 ± 6.96"
+       }
+      ]
+     },
+     {
+      "Name": "total free fatty acids, maker D",
+      "Unit": "µmol/g",
+      "Points": [
+       {
+        "Label": "",
+        "At": 1,
+        "Value": 17.5,
+        "Printed": "17.5 ± 1.68"
+       },
+       {
+        "Label": "",
+        "At": 7,
+        "Value": 21.2,
+        "Printed": "21.2 ± 0.441"
+       },
+       {
+        "Label": "",
+        "At": 14,
+        "Value": 22.6,
+        "Printed": "22.6 ± 2.46"
+       },
+       {
+        "Label": "",
+        "At": 30,
+        "Value": 36.1,
+        "Printed": "36.1 ± 1.77"
+       },
+       {
+        "Label": "",
+        "At": 60,
+        "Value": 38.4,
+        "Printed": "38.4 ± 1.90"
+       },
+       {
+        "Label": "",
+        "At": 120,
+        "Value": 51.6,
+        "Printed": "51.6 ± 1.92"
+       }
+      ]
+     }
+    ],
+    "Conditions": "Each maker used the milk of its own flock.",
+    "Samples": "48 cheeses: two for each of four makers at each of six ages",
+    "Spread": "standard deviation",
+    "From": {
+     "Name": "Gorka Santamarina-García and others, Relationship between the Dynamics of Gross Composition, Free Fatty Acids and Biogenic Amines, and Microbial Shifts during the Ripening of Raw Ewe Milk-Derived Idiazabal Cheese, Animals, 2022",
+     "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9686631/",
      "Licence": "CC BY 4.0"
     }
    }

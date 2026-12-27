@@ -1,0 +1,8 @@
+{{range .}}<section>
+<h2>{{.Called}}</h2>
+<table>
+{{range .Rows}}<tr><th>{{.Label}}</th><td>{{.Value}}</td></tr>
+{{end}}</table>
+{{range .Pages}}{{template "drawing" .}}
+{{end}}</section>
+{{end}}

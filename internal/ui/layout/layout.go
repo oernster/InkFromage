@@ -21,6 +21,8 @@ type Geometry struct {
 	Cheeses  Cheeses
 	Compare  Compare
 	Ranked   Ranked
+	Inside   Inside
+	Passport Passport
 	World    World
 	Making   Making
 	Microbes Microbes
@@ -48,6 +50,8 @@ func of(l surface.Layout) Geometry {
 	g.cheeses()
 	g.compare()
 	g.ranked()
+	g.inside()
+	g.passport()
 	g.world()
 	g.making()
 	g.microbes()

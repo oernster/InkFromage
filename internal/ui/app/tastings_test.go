@@ -29,7 +29,7 @@ func (p drawn) Tastings(h worded.Head, of application.TastingsPage, page int) at
 	for _, l := range of.Lines {
 		lines = append(lines, fmt.Sprintf("%s on %s rated %d with %d strokes", l.Name, l.Date, l.Rating, len(l.Writing())))
 	}
-	return p.Said(p.Painter.Tastings(h, of, page), "tastings page %d: %s", page, strings.Join(lines, "; "))
+	return p.Said(p.Painter.Tastings(h, of, page), "tastings page %d: %s%s", page, strings.Join(lines, "; "), of.Warns)
 }
 
 func (p drawn) ChooseTasted(of worded.Search, page int, note string) atlas.Drawn {

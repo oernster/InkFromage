@@ -1,0 +1,6686 @@
+{
+ "Tables": [
+  {
+   "ID": "ciqual",
+   "Land": "France",
+   "Called": "France's table",
+   "Short": "Anses, Ciqual 2025",
+   "Name": "Anses, Ciqual French food composition table, 2025",
+   "Address": "https://doi.org/10.5281/zenodo.17550133",
+   "Licence": "CC BY 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "ID": "bls",
+   "Land": "Germany",
+   "Called": "Germany's table",
+   "Short": "Max Rubner-Institut, BLS 4.0",
+   "Name": "Max Rubner-Institut, German Nutrient Database (Bundeslebensmittelschlüssel) 4.0",
+   "Address": "https://blsdb.de/download",
+   "Licence": "CC BY 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "ID": "frida",
+   "Land": "Denmark",
+   "Called": "Denmark's table",
+   "Short": "DTU, Frida 6.1",
+   "Name": "National Food Institute, Technical University of Denmark, Frida 6.1",
+   "Address": "https://doi.org/10.11583/DTU.32312844",
+   "Licence": "CC BY 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "ID": "sr-legacy",
+   "Land": "United States",
+   "Called": "the older table of the United States",
+   "Short": "USDA, SR Legacy",
+   "Name": "U.S. Department of Agriculture, FoodData Central, SR Legacy, April 2018",
+   "Address": "https://fdc.nal.usda.gov/",
+   "Licence": "CC0",
+   "LicenceAddress": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "ID": "matvaretabellen",
+   "Land": "Norway",
+   "Called": "Norway's table",
+   "Short": "Matvaretabellen 2026",
+   "Name": "Norwegian Food Safety Authority, Norwegian Food Composition Table (Matvaretabellen), 2026",
+   "Address": "https://www.matvaretabellen.no/en/",
+   "Licence": "CC BY 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "ID": "cofid",
+   "Land": "United Kingdom",
+   "Called": "the United Kingdom's table",
+   "Short": "CoFID 2021",
+   "Name": "Public Health England, McCance and Widdowson's Composition of Foods Integrated Dataset, 2021",
+   "Address": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+   "Licence": "OGL 3.0",
+   "LicenceAddress": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  {
+   "ID": "swiss",
+   "Land": "Switzerland",
+   "Called": "Switzerland's table",
+   "Short": "Swiss Food Composition Database 7.1",
+   "Name": "Federal Food Safety and Veterinary Office, Swiss Food Composition Database 7.1",
+   "Address": "https://naehrwertdaten.ch/en/",
+   "Licence": "own terms",
+   "LicenceAddress": "https://naehrwertdaten.ch/en/downloads/"
+  },
+  {
+   "ID": "cnf",
+   "Land": "Canada",
+   "Called": "Canada's table",
+   "Short": "Canadian Nutrient File 2026",
+   "Name": "Health Canada, Canadian Nutrient File, 2026",
+   "Address": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109",
+   "Licence": "OGL Canada",
+   "LicenceAddress": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  {
+   "ID": "foundation",
+   "Land": "United States",
+   "Called": "the newer table of the United States",
+   "Short": "USDA, Foundation Foods",
+   "Name": "U.S. Department of Agriculture, FoodData Central, Foundation Foods, October 2026",
+   "Address": "https://fdc.nal.usda.gov/",
+   "Licence": "CC0",
+   "LicenceAddress": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "ID": "livsmedelsverket",
+   "Land": "Sweden",
+   "Called": "Sweden's table",
+   "Short": "Livsmedelsverket 2026",
+   "Name": "Swedish Food Agency, food composition database, 2026",
+   "Address": "https://www.livsmedelsverket.se/en/about-us/open-data/food-composition-data/",
+   "Licence": "CC BY 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "ID": "afcd",
+   "Land": "Australia",
+   "Called": "Australia's table",
+   "Short": "FSANZ, AFCD 3",
+   "Name": "Food Standards Australia New Zealand, Australian Food Composition Database, Release 3",
+   "Address": "https://www.foodstandards.gov.au/science-data/monitoringnutrients/afcd",
+   "Licence": "CC BY 4.0",
+   "LicenceAddress": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "Entries": [
+  {
+   "Cheese": "abondance",
+   "Table": "ciqual",
+   "Code": "12112",
+   "Name": "Abondance cheese, from cow's milk",
+   "Holds": [
+    "37.2",
+    "31.6",
+    "20.1",
+    "27.1",
+    "trace",
+    "1.73",
+    "690",
+    "760",
+    "1630",
+    "393"
+   ]
+  },
+  {
+   "Cheese": "american-cheese",
+   "Table": "foundation",
+   "Code": "747429",
+   "Name": "Cheese, American, restaurant",
+   "Holds": [
+    "39.5",
+    "31.1",
+    "17.7",
+    "17.5",
+    "6.35",
+    "",
+    "1600.0",
+    "508",
+    "1570.0",
+    "375"
+   ]
+  },
+  {
+   "Cheese": "american-cheese",
+   "Table": "sr-legacy",
+   "Code": "171290",
+   "Name": "Cheese, pasteurized process, American, without added vitamin D",
+   "Holds": [
+    "39.61",
+    "31.79",
+    "18.057",
+    "18.13",
+    "3.7",
+    "",
+    "1671",
+    "1045",
+    "1553",
+    "371"
+   ]
+  },
+  {
+   "Cheese": "anejo",
+   "Table": "sr-legacy",
+   "Code": "172201",
+   "Name": "Cheese, mexican, queso anejo",
+   "Holds": [
+    "38.06",
+    "29.98",
+    "19.033",
+    "21.44",
+    "4.63",
+    "",
+    "1131",
+    "680",
+    "1561",
+    "373"
+   ]
+  },
+  {
+   "Cheese": "appenzeller",
+   "Table": "swiss",
+   "Code": "553",
+   "Name": "Appenzeller, at least 45% fidm",
+   "Holds": [
+    "39.6",
+    "31.7",
+    "19",
+    "24.3",
+    "0",
+    "1.6",
+    "620",
+    "740",
+    "1590",
+    "383"
+   ]
+  },
+  {
+   "Cheese": "appenzeller",
+   "Table": "swiss",
+   "Code": "554",
+   "Name": "Appenzeller, at least 15% fidm",
+   "Holds": [
+    "48.2",
+    "11.4",
+    "6.8",
+    "33.1",
+    "0",
+    "2",
+    "810",
+    "1090",
+    "985",
+    "235"
+   ]
+  },
+  {
+   "Cheese": "appenzeller",
+   "Table": "bls",
+   "Code": "M301300",
+   "Name": "Appenzeller cheese min. 20 % fat in dry matter",
+   "Holds": [
+    "48.2",
+    "11.4",
+    "7.922",
+    "33.8",
+    "0.0004",
+    "2.025",
+    "810",
+    "1090",
+    "1015",
+    "242"
+   ]
+  },
+  {
+   "Cheese": "appenzeller",
+   "Table": "bls",
+   "Code": "M301700",
+   "Name": "Appenzeller cheese min. 50 % fat in dry matter",
+   "Holds": [
+    "36.2",
+    "32.5",
+    "22.583",
+    "26.646",
+    "0.0004",
+    "1.55",
+    "620",
+    "740",
+    "1674",
+    "403"
+   ]
+  },
+  {
+   "Cheese": "appenzeller",
+   "Table": "matvaretabellen",
+   "Code": "01.344",
+   "Name": "Appenzeller, cheese",
+   "Holds": [
+    "44.0",
+    "31.7",
+    "19.0",
+    "24.3",
+    "0.0",
+    "1.6",
+    "620.0",
+    "740.0",
+    "1586.0",
+    "383"
+   ]
+  },
+  {
+   "Cheese": "asadero",
+   "Table": "sr-legacy",
+   "Code": "173437",
+   "Name": "Cheese, mexican, queso asadero",
+   "Holds": [
+    "44.16",
+    "25",
+    "14.85",
+    "22.6",
+    "4.13",
+    "",
+    "607",
+    "661",
+    "1490",
+    "356"
+   ]
+  },
+  {
+   "Cheese": "asiago",
+   "Table": "cnf",
+   "Code": "7732",
+   "Name": "Cheese, asiago",
+   "Holds": [
+    "34.500000000",
+    "32.153000000",
+    "20.644000000",
+    "25.480000000",
+    "3.470000000",
+    "",
+    "904.000000000",
+    "809.000000000",
+    "1694.000000000",
+    "405.000000000"
+   ]
+  },
+  {
+   "Cheese": "beaufort",
+   "Table": "ciqual",
+   "Code": "12105",
+   "Name": "Beaufort cheese, from cow's milk",
+   "Holds": [
+    "34.3",
+    "33",
+    "21.4",
+    "26.7",
+    "0.72",
+    "1.06",
+    "440",
+    "845",
+    "1680",
+    "404"
+   ]
+  },
+  {
+   "Cheese": "bergkase",
+   "Table": "bls",
+   "Code": "M302600",
+   "Name": "Bergkäse (Alpine cheese) min. 45 % fat in dry matter",
+   "Holds": [
+    "38",
+    "30.805",
+    "18.57",
+    "28.9",
+    "0",
+    "0.75",
+    "300",
+    "1100",
+    "1640",
+    "395"
+   ]
+  },
+  {
+   "Cheese": "bergkase",
+   "Table": "bls",
+   "Code": "M302700",
+   "Name": "Bergkäse (Alpine cheese) min. 50 % fat in dry matter",
+   "Holds": [
+    "37",
+    "34.8",
+    "16.5",
+    "26.9",
+    "0",
+    "0.988",
+    "395",
+    "996",
+    "1754",
+    "423"
+   ]
+  },
+  {
+   "Cheese": "bleu-dauvergne",
+   "Table": "ciqual",
+   "Code": "12521",
+   "Name": "Auvergne blue cheese, from cow's milk",
+   "Holds": [
+    "44.1",
+    "29",
+    "20.2",
+    "20.6",
+    "trace",
+    "2.68",
+    "1100",
+    "551",
+    "1420",
+    "342"
+   ]
+  },
+  {
+   "Cheese": "bleu-des-causses",
+   "Table": "ciqual",
+   "Code": "12523",
+   "Name": "Causses blue cheese, from cow's milk",
+   "Holds": [
+    "45.2",
+    "30",
+    "21.2",
+    "20.4",
+    "trace",
+    "3.4",
+    "1300",
+    "582",
+    "1450",
+    "350"
+   ]
+  },
+  {
+   "Cheese": "brick",
+   "Table": "sr-legacy",
+   "Code": "172176",
+   "Name": "Cheese, brick",
+   "Holds": [
+    "41.11",
+    "29.68",
+    "18.764",
+    "23.24",
+    "2.79",
+    "",
+    "560",
+    "674",
+    "1552",
+    "371"
+   ]
+  },
+  {
+   "Cheese": "brick",
+   "Table": "cnf",
+   "Code": "19",
+   "Name": "Cheese, brick",
+   "Holds": [
+    "35.630000000",
+    "30.958000000",
+    "19.147000000",
+    "24.460000000",
+    "4.740000000",
+    "",
+    "788.000000000",
+    "821.000000000",
+    "1652.000000000",
+    "395.000000000"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "ciqual",
+   "Code": "12020",
+   "Name": "Brie cheese, from cow's milk",
+   "Holds": [
+    "51.4",
+    "30.4",
+    "21.5",
+    "17.6",
+    "0.68",
+    "1.43",
+    "655",
+    "420",
+    "1430",
+    "345"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "ciqual",
+   "Code": "12022",
+   "Name": "Brie de Melun cheese, from cow's milk",
+   "Holds": [
+    "52.1",
+    "22.2",
+    "15.2",
+    "22",
+    "trace",
+    "1.89",
+    "755",
+    "180",
+    "1200",
+    "288"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "afcd",
+   "Code": "F002407",
+   "Name": "Cheese, brie",
+   "Holds": [
+    "46",
+    "31.8",
+    "20.64",
+    "18.6",
+    "0",
+    "",
+    "580",
+    "460",
+    "1517",
+    ""
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "bls",
+   "Code": "M601600",
+   "Name": "Brie cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "57",
+    "19.82",
+    "9.14",
+    "21",
+    "0",
+    "1.75",
+    "700",
+    "350",
+    "1097",
+    "264"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "bls",
+   "Code": "M601700",
+   "Name": "Brie cheese min. 50 % fat in dry matter",
+   "Holds": [
+    "44.51",
+    "27.9",
+    "12.869",
+    "22.139",
+    "0.107",
+    "1.575",
+    "630",
+    "400",
+    "1413",
+    "341"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "bls",
+   "Code": "M601800",
+   "Name": "Brie cheese min. 60 % fat in dry matter",
+   "Holds": [
+    "47.7",
+    "29.7",
+    "19.38",
+    "15.22",
+    "0.01",
+    "0.9912",
+    "396.5",
+    "458",
+    "1360",
+    "329"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "cnf",
+   "Code": "20",
+   "Name": "Cheese, brie",
+   "Holds": [
+    "43.040000000",
+    "28.899000000",
+    "18.671000000",
+    "18.380000000",
+    "6.860000000",
+    "",
+    "546.000000000",
+    "524.000000000",
+    "1501.000000000",
+    "359.000000000"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "cofid",
+   "Code": "12-344",
+   "Name": "Cheese, Brie, with outer rind removed",
+   "Holds": [
+    "48.7",
+    "29.1",
+    "18.20",
+    "20.3",
+    "trace",
+    "",
+    "556",
+    "256",
+    "1422",
+    "343"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "frida",
+   "Code": "1228",
+   "Name": "Cheese, Brie, 45 % fidm.",
+   "Holds": [
+    "52.805",
+    "22.005",
+    "14.2460557011331",
+    "20.77676",
+    "0.808240000000004",
+    "",
+    "647",
+    "720",
+    "1182.3",
+    "284.655"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "frida",
+   "Code": "1313",
+   "Name": "Cheese, Brie, 50 % fidm.",
+   "Holds": [
+    "49.3",
+    "27.8",
+    "17.9975357958873",
+    "19.79714",
+    "0.40286",
+    "",
+    "700",
+    "600",
+    "1372",
+    "331"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "frida",
+   "Code": "139",
+   "Name": "Cheese, Brie, 60 % fidm.",
+   "Holds": [
+    "48.33",
+    "29.8466666666667",
+    "19.5820844357977",
+    "18.0554",
+    "0.177933333333331",
+    "",
+    "680",
+    "505",
+    "1414.29333333333",
+    "341.553333333333"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "livsmedelsverket",
+   "Code": "92",
+   "Name": "Cheese Brie w/ rind 34% fat",
+   "Holds": [
+    "45.6",
+    "34.2",
+    "23.1",
+    "15.6",
+    "1.9",
+    "1.0",
+    "420",
+    "420",
+    "1563",
+    "374"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "livsmedelsverket",
+   "Code": "98",
+   "Name": "Cheese Brie w/ rind 30% fat",
+   "Holds": [
+    "47.4",
+    "30.2",
+    "19.5",
+    "17.0",
+    "2.8",
+    "1.0",
+    "404",
+    "409",
+    "1455",
+    "348"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "matvaretabellen",
+   "Code": "01.136",
+   "Name": "Cheese, ripened, Brie",
+   "Holds": [
+    "51.0",
+    "33.1",
+    "23.1",
+    "15.6",
+    "0.1",
+    "1.1",
+    "420.0",
+    "420.0",
+    "1491.6",
+    "361"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "swiss",
+   "Code": "613",
+   "Name": "Brie, at least 45% fidm",
+   "Holds": [
+    "51.4",
+    "23.5",
+    "14.1",
+    "21.4",
+    "0",
+    "1.3",
+    "510",
+    "420",
+    "1230",
+    "297"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "swiss",
+   "Code": "616",
+   "Name": "Brie, at least 50% fidm",
+   "Holds": [
+    "48.5",
+    "30",
+    "18",
+    "17.7",
+    "0",
+    "1.4",
+    "560",
+    "500",
+    "1420",
+    "342"
+   ]
+  },
+  {
+   "Cheese": "brie",
+   "Table": "sr-legacy",
+   "Code": "172177",
+   "Name": "Cheese, brie",
+   "Holds": [
+    "48.42",
+    "27.68",
+    "17.41",
+    "20.75",
+    "0.45",
+    "",
+    "629",
+    "184",
+    "1396",
+    "334"
+   ]
+  },
+  {
+   "Cheese": "brie-de-meaux",
+   "Table": "ciqual",
+   "Code": "12021",
+   "Name": "Brie de Meaux cheese, from cow's milk",
+   "Holds": [
+    "53.4",
+    "20.7",
+    "14.5",
+    "21.4",
+    "1.17",
+    "2.02",
+    "806",
+    "310",
+    "1150",
+    "276"
+   ]
+  },
+  {
+   "Cheese": "brunost",
+   "Table": "sr-legacy",
+   "Code": "171240",
+   "Name": "Cheese, gjetost",
+   "Holds": [
+    "13.44",
+    "29.51",
+    "19.16",
+    "9.65",
+    "42.65",
+    "",
+    "600",
+    "400",
+    "1948",
+    "466"
+   ]
+  },
+  {
+   "Cheese": "burrata",
+   "Table": "ciqual",
+   "Code": "12072",
+   "Name": "Burrata, from cow's milk",
+   "Holds": [
+    "63.2",
+    "23.4",
+    "15.4",
+    "10.8",
+    "0.93",
+    "0.53",
+    "213",
+    "208",
+    "1070",
+    "259"
+   ]
+  },
+  {
+   "Cheese": "burrata",
+   "Table": "matvaretabellen",
+   "Code": "01.345",
+   "Name": "Burrata cheese",
+   "Holds": [
+    "60.0",
+    "25.7",
+    "15.0",
+    "12.1",
+    "1.8",
+    "0.3",
+    "134.0",
+    "127.0",
+    "1187.2",
+    "287"
+   ]
+  },
+  {
+   "Cheese": "butterkase",
+   "Table": "bls",
+   "Code": "M501600",
+   "Name": "Butterkäse cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "43.835",
+    "23.5",
+    "12.3",
+    "23.614",
+    "0.1",
+    "1.98",
+    "792",
+    "1013.95",
+    "1287",
+    "310"
+   ]
+  },
+  {
+   "Cheese": "butterkase",
+   "Table": "bls",
+   "Code": "M501700",
+   "Name": "Butterkäse cheese min. 50 % fat in dry matter",
+   "Holds": [
+    "46.2",
+    "28.8",
+    "14.78",
+    "21.46",
+    "0.01",
+    "1.98",
+    "792",
+    "1013.95",
+    "1440",
+    "347"
+   ]
+  },
+  {
+   "Cheese": "butterkase",
+   "Table": "bls",
+   "Code": "M501800",
+   "Name": "Butterkäse cheese min. 60 % fat in dry matter",
+   "Holds": [
+    "44",
+    "34.7",
+    "18.2",
+    "17",
+    "0.01",
+    "1.98",
+    "792",
+    "1013.95",
+    "1589",
+    "384"
+   ]
+  },
+  {
+   "Cheese": "caerphilly",
+   "Table": "cofid",
+   "Code": "12-132",
+   "Name": "Cheese, Caerphilly",
+   "Holds": [
+    "41.8",
+    "31.3",
+    "19.60",
+    "23.2",
+    "0.1",
+    "",
+    "480",
+    "550",
+    "1554",
+    "375"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "ciqual",
+   "Code": "12001",
+   "Name": "Camembert cheese, from cow's milk",
+   "Holds": [
+    "54.8",
+    "22.5",
+    "15.8",
+    "19.5",
+    "trace",
+    "1.45",
+    "579",
+    "439",
+    "1160",
+    "280"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "ciqual",
+   "Code": "12006",
+   "Name": "Camembert cheese, from cow's milk, from raw milk or thermised milk",
+   "Holds": [
+    "55.9",
+    "20.3",
+    "14.1",
+    "20.7",
+    "trace",
+    "1.45",
+    "580",
+    "380",
+    "1110",
+    "267"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "ciqual",
+   "Code": "12007",
+   "Name": "Camembert cheese, from cow's milk, from pasteurized milk",
+   "Holds": [
+    "55.1",
+    "21.5",
+    "12.6",
+    "19.2",
+    "1.29",
+    "1.43",
+    "570",
+    "476",
+    "1140",
+    "275"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "afcd",
+   "Code": "F002408",
+   "Name": "Cheese, camembert",
+   "Holds": [
+    "49.6",
+    "27.9",
+    "18.24",
+    "18.6",
+    "0",
+    "",
+    "570",
+    "490",
+    "1374",
+    ""
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "bls",
+   "Code": "M602400",
+   "Name": "Camembert cheese min. 30 % fat in dry matter",
+   "Holds": [
+    "58.2",
+    "13.5",
+    "7.442",
+    "23.021",
+    "0",
+    "1.672",
+    "669",
+    "600",
+    "894",
+    "214"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "bls",
+   "Code": "M602600",
+   "Name": "Camembert cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "57",
+    "19.82",
+    "13.725",
+    "19.58",
+    "0.05",
+    "1.3955",
+    "558.2",
+    "557.5",
+    "1068",
+    "257"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "bls",
+   "Code": "M602700",
+   "Name": "Camembert cheese min. 50 % fat in dry matter",
+   "Holds": [
+    "50",
+    "25.7",
+    "15.017",
+    "20.082",
+    "0.101",
+    "1.672",
+    "669",
+    "510",
+    "1297",
+    "313"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "bls",
+   "Code": "M602800",
+   "Name": "Camembert cheese min. 60 % fat in dry matter",
+   "Holds": [
+    "43.9",
+    "34",
+    "18.725",
+    "17.9",
+    "0.01",
+    "1.772",
+    "709",
+    "490",
+    "1565",
+    "378"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "cofid",
+   "Code": "12-345",
+   "Name": "Cheese, Camembert",
+   "Holds": [
+    "54.4",
+    "22.7",
+    "14.20",
+    "21.5",
+    "trace",
+    "",
+    "605",
+    "235",
+    "1205",
+    "290"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "frida",
+   "Code": "1110",
+   "Name": "Cheese, Camembert, 30 % fidm.",
+   "Holds": [
+    "60.7",
+    "11",
+    "7.12342637151107",
+    "24.99684",
+    "0.00316",
+    "",
+    "1297",
+    "720",
+    "832",
+    "199"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "frida",
+   "Code": "1235",
+   "Name": "Cheese, Camembert, 45 % fidm.",
+   "Holds": [
+    "52.7",
+    "22.4",
+    "14.5017790368272",
+    "21.39852",
+    "0.15148",
+    "",
+    "1297",
+    "720",
+    "1195.8",
+    "287.95"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "frida",
+   "Code": "1277",
+   "Name": "Cheese, Camembert, 50 % fidm.",
+   "Holds": [
+    "53.2252941176471",
+    "26.1425694444444",
+    "16.9252820460739",
+    "17.4521364379085",
+    "0",
+    "",
+    "569.933333333333",
+    "490",
+    "1263.96138888889",
+    "305.091670751634"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "livsmedelsverket",
+   "Code": "81",
+   "Name": "Cheese camembert approx. 22% fat",
+   "Holds": [
+    "54.0",
+    "21.9",
+    "14.2",
+    "19.3",
+    "1.9",
+    "1.2",
+    "490",
+    "450",
+    "1171",
+    "280"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "matvaretabellen",
+   "Code": "01.025",
+   "Name": "Cheese, ripened, Camembert",
+   "Holds": [
+    "56.0",
+    "25.0",
+    "14.2",
+    "19.3",
+    "0.1",
+    "1.2",
+    "490.0",
+    "450.0",
+    "1252.95",
+    "302"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "swiss",
+   "Code": "614",
+   "Name": "Camembert, at least 45% fidm",
+   "Holds": [
+    "52.1",
+    "23.7",
+    "14.2",
+    "20.8",
+    "0",
+    "2.2",
+    "890",
+    "370",
+    "1230",
+    "297"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "swiss",
+   "Code": "619",
+   "Name": "Camembert, at least 50% fidm",
+   "Holds": [
+    "47.6",
+    "31.7",
+    "19",
+    "17.1",
+    "0",
+    "1.2",
+    "480",
+    "350",
+    "1460",
+    "354"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "swiss",
+   "Code": "622",
+   "Name": "Camembert, at least 25% fidm",
+   "Holds": [
+    "58.5",
+    "10",
+    "6",
+    "24.4",
+    "0",
+    "1.5",
+    "600",
+    "530",
+    "785",
+    "188"
+   ]
+  },
+  {
+   "Cheese": "camembert",
+   "Table": "sr-legacy",
+   "Code": "172178",
+   "Name": "Cheese, camembert",
+   "Holds": [
+    "51.8",
+    "24.26",
+    "15.259",
+    "19.8",
+    "0.46",
+    "",
+    "842",
+    "388",
+    "1253",
+    "300"
+   ]
+  },
+  {
+   "Cheese": "cancoillotte",
+   "Table": "ciqual",
+   "Code": "12325",
+   "Name": "Cancoillotte (processed cheese), from cow's milk",
+   "Holds": [
+    "72.5",
+    "10.5",
+    "7.06",
+    "13.8",
+    "0.48",
+    "1.73",
+    "692",
+    "260",
+    "629",
+    "151"
+   ]
+  },
+  {
+   "Cheese": "cantal",
+   "Table": "ciqual",
+   "Code": "12109",
+   "Name": "Cantal cheese, not matured, from cow's milk,",
+   "Holds": [
+    "40.6",
+    "29.1",
+    "18.8",
+    "24.7",
+    "trace",
+    "1.81",
+    "723",
+    "730",
+    "1510",
+    "363"
+   ]
+  },
+  {
+   "Cheese": "cantal",
+   "Table": "ciqual",
+   "Code": "12722",
+   "Name": "Cantal cheese, half matured, from cow's milk",
+   "Holds": [
+    "37.1",
+    "30.5",
+    "19.9",
+    "26.6",
+    "trace",
+    "1.85",
+    "741",
+    "791",
+    "1590",
+    "383"
+   ]
+  },
+  {
+   "Cheese": "chabichou",
+   "Table": "ciqual",
+   "Code": "12830",
+   "Name": "Chabichou cheese, from goat's milk",
+   "Holds": [
+    "50.4",
+    "24.8",
+    "17.9",
+    "19.4",
+    "1.5",
+    "1.45",
+    "742",
+    "104",
+    "1260",
+    "305"
+   ]
+  },
+  {
+   "Cheese": "chaource",
+   "Table": "ciqual",
+   "Code": "12028",
+   "Name": "Chaource cheese, from cow's milk",
+   "Holds": [
+    "56",
+    "22.9",
+    "15.8",
+    "17.3",
+    "0.58",
+    "1.9",
+    "760",
+    "110",
+    "1150",
+    "278"
+   ]
+  },
+  {
+   "Cheese": "cheddar",
+   "Table": "cofid",
+   "Code": "12-346",
+   "Name": "Cheese, Cheddar, English",
+   "Holds": [
+    "36.6",
+    "34.9",
+    "21.68",
+    "25.4",
+    "0.1",
+    "",
+    "723",
+    "739",
+    "1725",
+    "416"
+   ]
+  },
+  {
+   "Cheese": "cheddar",
+   "Table": "afcd",
+   "Code": "F002414",
+   "Name": "Cheese, cheddar, natural, regular fat",
+   "Holds": [
+    "34.7",
+    "33.4",
+    "22.65",
+    "24.6",
+    "0.3",
+    "",
+    "686",
+    "760",
+    "1686",
+    ""
+   ]
+  },
+  {
+   "Cheese": "cheddar",
+   "Table": "bls",
+   "Code": "M303600",
+   "Name": "Chester (Cheddar) cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "39",
+    "28.8",
+    "15.1",
+    "26.6",
+    "0",
+    "1.75",
+    "700",
+    "760",
+    "1535",
+    "370"
+   ]
+  },
+  {
+   "Cheese": "cheddar",
+   "Table": "bls",
+   "Code": "M303700",
+   "Name": "Chester (Cheddar) cheese min. 50 % fat in dry matter",
+   "Holds": [
+    "36.408",
+    "32.2",
+    "19.345",
+    "22.984",
+    "0.206",
+    "1.45025",
+    "580.1",
+    "804.9",
+    "1603",
+    "387"
+   ]
+  },
+  {
+   "Cheese": "cheddar",
+   "Table": "cnf",
+   "Code": "119",
+   "Name": "Cheese, cheddar, mild",
+   "Holds": [
+    "31.030000000",
+    "31.756000000",
+    "20.626000000",
+    "23.290000000",
+    "10.270000000",
+    "",
+    "784.000000000",
+    "800.000000000",
+    "1748.000000000",
+    "418.000000000"
+   ]
+  },
+  {
+   "Cheese": "cheddar",
+   "Table": "cnf",
+   "Code": "7734",
+   "Name": "Cheese, cheddar, extra old",
+   "Holds": [
+    "34.880000000",
+    "33.005000000",
+    "21.376000000",
+    "23.390000000",
+    "5.110000000",
+    "",
+    "764.000000000",
+    "743.000000000",
+    "1715.000000000",
+    "410.000000000"
+   ]
+  },
+  {
+   "Cheese": "cheddar",
+   "Table": "cnf",
+   "Code": "7735",
+   "Name": "Cheese, cheddar, old",
+   "Holds": [
+    "33.880000000",
+    "34.900000000",
+    "22.525000000",
+    "23.670000000",
+    "3.820000000",
+    "",
+    "773.000000000",
+    "805.000000000",
+    "1769.000000000",
+    "423.000000000"
+   ]
+  },
+  {
+   "Cheese": "cheddar",
+   "Table": "cnf",
+   "Code": "7737",
+   "Name": "Cheese, cheddar, medium",
+   "Holds": [
+    "33.880000000",
+    "32.645000000",
+    "19.993000000",
+    "23.300000000",
+    "6.490000000",
+    "",
+    "980.000000000",
+    "956.000000000",
+    "1723.000000000",
+    "412.000000000"
+   ]
+  },
+  {
+   "Cheese": "cheddar",
+   "Table": "cnf",
+   "Code": "7741",
+   "Name": "Cheese, cheddar, marble",
+   "Holds": [
+    "29.240000000",
+    "32.473000000",
+    "21.083000000",
+    "23.150000000",
+    "11.370000000",
+    "",
+    "1010.000000000",
+    "953.000000000",
+    "1790.000000000",
+    "428.000000000"
+   ]
+  },
+  {
+   "Cheese": "cheddar",
+   "Table": "ciqual",
+   "Code": "12726",
+   "Name": "Cheddar cheese, from cow's milk",
+   "Holds": [
+    "36.4",
+    "32.6",
+    "20.1",
+    "24.7",
+    "1.2",
+    "1.77",
+    "707",
+    "739",
+    "1650",
+    "399"
+   ]
+  },
+  {
+   "Cheese": "cheddar",
+   "Table": "frida",
+   "Code": "321",
+   "Name": "Cheese, hard, Cheddar, Danish",
+   "Holds": [
+    "36.7",
+    "33.1",
+    "21.4228087248322",
+    "25.81",
+    "0",
+    "",
+    "678",
+    "739",
+    "1681.54",
+    "405.31"
+   ]
+  },
+  {
+   "Cheese": "cheddar",
+   "Table": "matvaretabellen",
+   "Code": "01.027",
+   "Name": "Cheese, hard, Cheddar",
+   "Holds": [
+    "43.0",
+    "32.0",
+    "20.3",
+    "25.0",
+    "0.3",
+    "2.0",
+    "800.0",
+    "660.0",
+    "1614.1",
+    "389"
+   ]
+  },
+  {
+   "Cheese": "cheddar",
+   "Table": "foundation",
+   "Code": "328637",
+   "Name": "Cheese, cheddar",
+   "Holds": [
+    "36.6",
+    "34.0",
+    "19.2",
+    "23.3",
+    "2.44",
+    "",
+    "654",
+    "707",
+    "1710.0",
+    "408"
+   ]
+  },
+  {
+   "Cheese": "cheddar",
+   "Table": "sr-legacy",
+   "Code": "170899",
+   "Name": "Cheese, cheddar, sharp, sliced",
+   "Holds": [
+    "36.15",
+    "33.82",
+    "19.368",
+    "24.25",
+    "2.13",
+    "",
+    "644",
+    "711",
+    "1715",
+    "410"
+   ]
+  },
+  {
+   "Cheese": "cheddar",
+   "Table": "sr-legacy",
+   "Code": "173414",
+   "Name": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",
+   "Holds": [
+    "36.75",
+    "33.31",
+    "18.867",
+    "22.87",
+    "3.37",
+    "",
+    "653",
+    "710",
+    "1684",
+    "403"
+   ]
+  },
+  {
+   "Cheese": "cheese-curds",
+   "Table": "cnf",
+   "Code": "7745",
+   "Name": "Cheese, curds",
+   "Holds": [
+    "40.570000000",
+    "30.562000000",
+    "19.968000000",
+    "22.590000000",
+    "2.510000000",
+    "",
+    "701.000000000",
+    "730.000000000",
+    "1568.000000000",
+    "375.000000000"
+   ]
+  },
+  {
+   "Cheese": "cheshire",
+   "Table": "cofid",
+   "Code": "12-486",
+   "Name": "Cheese, White Cheshire",
+   "Holds": [
+    "40.7",
+    "31.8",
+    "21.23",
+    "23.4",
+    "0.1",
+    "",
+    "492",
+    "516",
+    "1576",
+    "380"
+   ]
+  },
+  {
+   "Cheese": "cheshire",
+   "Table": "frida",
+   "Code": "214",
+   "Name": "Cheese, hard, Cheshire, 50 % fidm.",
+   "Holds": [
+    "40.9",
+    "31.2",
+    "20.1927394843962",
+    "24.00156",
+    "0.99844",
+    "",
+    "613",
+    "890",
+    "1579.4",
+    "380.8"
+   ]
+  },
+  {
+   "Cheese": "cheshire",
+   "Table": "sr-legacy",
+   "Code": "173415",
+   "Name": "Cheese, cheshire",
+   "Holds": [
+    "37.65",
+    "30.6",
+    "19.475",
+    "23.37",
+    "4.78",
+    "",
+    "700",
+    "643",
+    "1620",
+    "387"
+   ]
+  },
+  {
+   "Cheese": "chihuahua",
+   "Table": "sr-legacy",
+   "Code": "173438",
+   "Name": "Cheese, mexican, queso chihuahua",
+   "Holds": [
+    "39.13",
+    "29.68",
+    "18.843",
+    "21.56",
+    "5.56",
+    "",
+    "617",
+    "651",
+    "1567",
+    "374"
+   ]
+  },
+  {
+   "Cheese": "colby",
+   "Table": "sr-legacy",
+   "Code": "173416",
+   "Name": "Cheese, colby",
+   "Holds": [
+    "38.2",
+    "32.11",
+    "20.218",
+    "23.76",
+    "2.57",
+    "",
+    "604",
+    "685",
+    "1647",
+    "394"
+   ]
+  },
+  {
+   "Cheese": "comte",
+   "Table": "ciqual",
+   "Code": "12110",
+   "Name": "Comté cheese, from cow's milk",
+   "Holds": [
+    "33.2",
+    "33.8",
+    "21.7",
+    "27.8",
+    "trace",
+    "0.84",
+    "403",
+    "907",
+    "1710",
+    "413"
+   ]
+  },
+  {
+   "Cheese": "cotija",
+   "Table": "foundation",
+   "Code": "2647443",
+   "Name": "Cheese, cotija, solid",
+   "Holds": [
+    "40.0",
+    "27.2",
+    "15.9",
+    "23.8",
+    "2.72",
+    "",
+    "1620.0",
+    "700",
+    "",
+    ""
+   ]
+  },
+  {
+   "Cheese": "cotija",
+   "Table": "sr-legacy",
+   "Code": "170898",
+   "Name": "Cheese, mexican, queso cotija",
+   "Holds": [
+    "38",
+    "30",
+    "17.5",
+    "20",
+    "3.97",
+    "",
+    "1400",
+    "800",
+    "1531",
+    "366"
+   ]
+  },
+  {
+   "Cheese": "cottage-cheese",
+   "Table": "afcd",
+   "Code": "F002435",
+   "Name": "Cheese, cottage",
+   "Holds": [
+    "75.4",
+    "5.7",
+    "3.47",
+    "17",
+    "1.8",
+    "",
+    "277",
+    "89",
+    "556",
+    ""
+   ]
+  },
+  {
+   "Cheese": "cottage-cheese",
+   "Table": "bls",
+   "Code": "M711100",
+   "Name": "Cottage cheese < 10 % fat in dry matter",
+   "Holds": [
+    "82.7",
+    "1.2",
+    "0.771",
+    "11.8",
+    "3",
+    "0.5",
+    "200",
+    "100",
+    "308",
+    "73"
+   ]
+  },
+  {
+   "Cheese": "cottage-cheese",
+   "Table": "bls",
+   "Code": "M711300",
+   "Name": "Cottage cheese min. 20 % fat in dry matter",
+   "Holds": [
+    "78.5",
+    "4.3",
+    "2.205",
+    "13.3",
+    "3.64",
+    "0.575",
+    "230",
+    "95",
+    "459",
+    "109"
+   ]
+  },
+  {
+   "Cheese": "cottage-cheese",
+   "Table": "cofid",
+   "Code": "12-539",
+   "Name": "Cheese, cottage, plain",
+   "Holds": [
+    "83.5",
+    "6.0",
+    "3.24",
+    "9.4",
+    "3.1",
+    "",
+    "250",
+    "127",
+    "431",
+    "103"
+   ]
+  },
+  {
+   "Cheese": "cottage-cheese",
+   "Table": "frida",
+   "Code": "1678",
+   "Name": "Cheese, cottage, 10 % fidm.",
+   "Holds": [
+    "79.9",
+    "2.2",
+    "1.45317857142857",
+    "13.079",
+    "3.531",
+    "",
+    "333",
+    "95",
+    "363.77",
+    "86.24"
+   ]
+  },
+  {
+   "Cheese": "cottage-cheese",
+   "Table": "frida",
+   "Code": "1679",
+   "Name": "Cheese, cottage, 5 % fidm.",
+   "Holds": [
+    "81.3",
+    "1.2",
+    "0.770187667560322",
+    "13.5894",
+    "2.6906",
+    "",
+    "360",
+    "54",
+    "321.16",
+    "75.92"
+   ]
+  },
+  {
+   "Cheese": "cottage-cheese",
+   "Table": "frida",
+   "Code": "517",
+   "Name": "Cheese, cottage, 20 % fidm.",
+   "Holds": [
+    "79.1725",
+    "4.245",
+    "2.73189930379747",
+    "13.2704",
+    "1.6171",
+    "",
+    "351",
+    "90",
+    "414.9625",
+    "98.865"
+   ]
+  },
+  {
+   "Cheese": "cottage-cheese",
+   "Table": "livsmedelsverket",
+   "Code": "70",
+   "Name": "Cottage cheese plain 4% fat",
+   "Holds": [
+    "79.3",
+    "4.3",
+    "2.8",
+    "13.4",
+    "1.9",
+    "0.7",
+    "270",
+    "50",
+    "419",
+    "100"
+   ]
+  },
+  {
+   "Cheese": "cottage-cheese",
+   "Table": "matvaretabellen",
+   "Code": "01.028",
+   "Name": "Cottage cheese",
+   "Holds": [
+    "81.0",
+    "4.3",
+    "2.7",
+    "13.0",
+    "1.5",
+    "0.4",
+    "160.0",
+    "80.0",
+    "406.0",
+    "97"
+   ]
+  },
+  {
+   "Cheese": "cottage-cheese",
+   "Table": "swiss",
+   "Code": "505",
+   "Name": "Cottage cheese",
+   "Holds": [
+    "78.6",
+    "4.5",
+    "2.7",
+    "12.4",
+    "2.4",
+    "0.8",
+    "320",
+    "69",
+    "418",
+    "100"
+   ]
+  },
+  {
+   "Cheese": "cottage-cheese",
+   "Table": "foundation",
+   "Code": "2346384",
+   "Name": "Cottage cheese, full fat, large or small curd",
+   "Holds": [
+    "78.1",
+    "4.22",
+    "2.6",
+    "11.6",
+    "4.6",
+    "",
+    "350",
+    "88.3",
+    "",
+    ""
+   ]
+  },
+  {
+   "Cheese": "cottage-cheese",
+   "Table": "sr-legacy",
+   "Code": "172179",
+   "Name": "Cheese, cottage, creamed, large or small curd",
+   "Holds": [
+    "79.79",
+    "4.3",
+    "1.718",
+    "11.12",
+    "3.38",
+    "",
+    "315",
+    "83",
+    "412",
+    "98"
+   ]
+  },
+  {
+   "Cheese": "coulommiers",
+   "Table": "ciqual",
+   "Code": "12010",
+   "Name": "Coulommiers cheese, from cow's milk",
+   "Holds": [
+    "51.8",
+    "23",
+    "16.1",
+    "18.8",
+    "trace",
+    "1.45",
+    "590",
+    "382",
+    "1160",
+    "280"
+   ]
+  },
+  {
+   "Cheese": "cream-cheese",
+   "Table": "foundation",
+   "Code": "2346385",
+   "Name": "Cream cheese, full fat, block",
+   "Holds": [
+    "54.7",
+    "33.5",
+    "19.7",
+    "5.79",
+    "4.56",
+    "",
+    "368",
+    "97.1",
+    "",
+    ""
+   ]
+  },
+  {
+   "Cheese": "cream-cheese",
+   "Table": "sr-legacy",
+   "Code": "173418",
+   "Name": "Cheese, cream",
+   "Holds": [
+    "52.62",
+    "34.44",
+    "20.213",
+    "6.15",
+    "5.52",
+    "",
+    "314",
+    "97",
+    "1466",
+    "350"
+   ]
+  },
+  {
+   "Cheese": "cream-cheese",
+   "Table": "afcd",
+   "Code": "F002444",
+   "Name": "Cheese, cream, plain",
+   "Holds": [
+    "53.3",
+    "34.2",
+    "22.07",
+    "8.5",
+    "0.2",
+    "",
+    "320",
+    "69",
+    "1420",
+    ""
+   ]
+  },
+  {
+   "Cheese": "cream-cheese",
+   "Table": "cnf",
+   "Code": "28",
+   "Name": "Cheese, cream cheese product, plain",
+   "Holds": [
+    "55.090000000",
+    "28.461000000",
+    "18.451000000",
+    "6.590000000",
+    "8.300000000",
+    "",
+    "422.000000000",
+    "131.000000000",
+    "1296.000000000",
+    "310.000000000"
+   ]
+  },
+  {
+   "Cheese": "cream-cheese",
+   "Table": "frida",
+   "Code": "1215",
+   "Name": "Cheese, Cream, 60 % fidm.",
+   "Holds": [
+    "54.4",
+    "31.5",
+    "20.388287705744",
+    "10.20162",
+    "1.95838",
+    "",
+    "573",
+    "200",
+    "1379.24",
+    "333.76"
+   ]
+  },
+  {
+   "Cheese": "cream-cheese",
+   "Table": "frida",
+   "Code": "1304",
+   "Name": "Cheese, Cream, 70 % fidm.",
+   "Holds": [
+    "49.4",
+    "36.9",
+    "23.8840411764706",
+    "9.6019",
+    "1.8881",
+    "",
+    "472",
+    "230",
+    "1568.56",
+    "379.89"
+   ]
+  },
+  {
+   "Cheese": "cream-cheese",
+   "Table": "frida",
+   "Code": "1772",
+   "Name": "Cheese, Cream, 30-40 % fidm.",
+   "Holds": [
+    "73.6",
+    "10.3",
+    "5.912",
+    "10.3994",
+    "4.5106",
+    "",
+    "261",
+    "82",
+    "634.57",
+    "152.34"
+   ]
+  },
+  {
+   "Cheese": "cream-cheese",
+   "Table": "frida",
+   "Code": "1773",
+   "Name": "Cheese, Cream, 45-55 % fidm.",
+   "Holds": [
+    "64.59",
+    "24.8",
+    "14.4673333333333",
+    "5.6144",
+    "3.4756",
+    "",
+    "425",
+    "113.1",
+    "1072.13",
+    "259.56"
+   ]
+  },
+  {
+   "Cheese": "cream-cheese",
+   "Table": "livsmedelsverket",
+   "Code": "101",
+   "Name": "Cream cheese 33% fat",
+   "Holds": [
+    "53.0",
+    "33.0",
+    "21.4",
+    "10.2",
+    "2.4",
+    "1.4",
+    "570",
+    "200",
+    "1435",
+    "343"
+   ]
+  },
+  {
+   "Cheese": "cream-cheese",
+   "Table": "livsmedelsverket",
+   "Code": "107",
+   "Name": "Cream cheese 27% fat",
+   "Holds": [
+    "63.1",
+    "27.3",
+    "18.0",
+    "6.1",
+    "2.4",
+    "0.7",
+    "268",
+    "88",
+    "1155",
+    "276"
+   ]
+  },
+  {
+   "Cheese": "cream-cheese",
+   "Table": "livsmedelsverket",
+   "Code": "108",
+   "Name": "Cream cheese 15% fat",
+   "Holds": [
+    "72.1",
+    "16.0",
+    "10.6",
+    "7.8",
+    "3.4",
+    "0.4",
+    "159",
+    "52",
+    "782",
+    "187"
+   ]
+  },
+  {
+   "Cheese": "cream-cheese",
+   "Table": "livsmedelsverket",
+   "Code": "109",
+   "Name": "Cream cheese 5% fat",
+   "Holds": [
+    "76.2",
+    "5.3",
+    "3.4",
+    "12.2",
+    "4.7",
+    "0.8",
+    "342",
+    "57",
+    "484",
+    "116"
+   ]
+  },
+  {
+   "Cheese": "cream-cheese",
+   "Table": "matvaretabellen",
+   "Code": "01.150",
+   "Name": "Cream cheese, plain",
+   "Holds": [
+    "64.0",
+    "27.0",
+    "17.1",
+    "6.0",
+    "2.7",
+    "1.0",
+    "400.0",
+    "96.0",
+    "1146.9",
+    "278"
+   ]
+  },
+  {
+   "Cheese": "cream-cheese",
+   "Table": "matvaretabellen",
+   "Code": "01.269",
+   "Name": "Cream cheese, Philadelphia",
+   "Holds": [
+    "64.0",
+    "27.3",
+    "18.0",
+    "6.1",
+    "2.7",
+    "0.7",
+    "268.0",
+    "88.0",
+    "1160.16",
+    "281"
+   ]
+  },
+  {
+   "Cheese": "cream-cheese",
+   "Table": "swiss",
+   "Code": "567",
+   "Name": "Cream cheese, min. 60% fidm",
+   "Holds": [
+    "52",
+    "32.1",
+    "19.2",
+    "11.1",
+    "4.5",
+    "1.3",
+    "500",
+    "110",
+    "1450",
+    "351"
+   ]
+  },
+  {
+   "Cheese": "crottin-de-chavignol",
+   "Table": "ciqual",
+   "Code": "12834",
+   "Name": "Crottin de Chavignol cheese, from goat's milk",
+   "Holds": [
+    "50.8",
+    "25.8",
+    "19",
+    "20.7",
+    "1.28",
+    "1.58",
+    "518",
+    "147",
+    "1320",
+    "318"
+   ]
+  },
+  {
+   "Cheese": "danbo",
+   "Table": "frida",
+   "Code": "109",
+   "Name": "Cheese, firm, Danbo, 45 % fidm.",
+   "Holds": [
+    "45.6210975609756",
+    "25.0698181818182",
+    "15.8528018153039",
+    "23.6864043589744",
+    "0.287423487975443",
+    "",
+    "755.884615384615",
+    "658.74358974359",
+    "1351.90834612542",
+    "325.393675024163"
+   ]
+  },
+  {
+   "Cheese": "danbo",
+   "Table": "frida",
+   "Code": "1203",
+   "Name": "Cheese, firm, Danbo, 20 % fidm.",
+   "Holds": [
+    "54.4",
+    "12.398",
+    "8.06819740100177",
+    "27.152",
+    "0",
+    "",
+    "984",
+    "705",
+    "939.16",
+    "224.54"
+   ]
+  },
+  {
+   "Cheese": "danbo",
+   "Table": "frida",
+   "Code": "1259",
+   "Name": "Cheese, firm, Danbo, 30 % fidm.",
+   "Holds": [
+    "50.6157142857143",
+    "15.8109090909091",
+    "10.1258156942533",
+    "27.6933766233766",
+    "0",
+    "",
+    "737",
+    "723",
+    "1073.73103896104",
+    "257.211688311688"
+   ]
+  },
+  {
+   "Cheese": "danbo",
+   "Table": "bls",
+   "Code": "M506600",
+   "Name": "Danbo cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "46",
+    "25",
+    "15.783",
+    "23.6",
+    "0.05",
+    "1.695",
+    "678",
+    "730",
+    "1343",
+    "323"
+   ]
+  },
+  {
+   "Cheese": "danish-blue",
+   "Table": "frida",
+   "Code": "138",
+   "Name": "Cheese, Danish Blue, 50 % fidm.",
+   "Holds": [
+    "44.6985046273746",
+    "29.5008865075499",
+    "18.712562797493",
+    "20.5206088650755",
+    "0",
+    "",
+    "1469.65153970827",
+    "618.983050847458",
+    "1449.61315148563",
+    "349.720414028251"
+   ]
+  },
+  {
+   "Cheese": "danish-blue",
+   "Table": "frida",
+   "Code": "183",
+   "Name": "Cheese, Danish Blue, 60 % fidm.",
+   "Holds": [
+    "40.1",
+    "37.4",
+    "24.2881517939282",
+    "16.269",
+    "1.301",
+    "",
+    "715.162790697674",
+    "702.48",
+    "1682.49",
+    "406.88"
+   ]
+  },
+  {
+   "Cheese": "danish-blue",
+   "Table": "bls",
+   "Code": "M516700",
+   "Name": "Danish Blue cheese min. 50 % fat in dry matter",
+   "Holds": [
+    "44",
+    "29.5",
+    "18.684",
+    "21.5",
+    "0",
+    "2.9",
+    "1160",
+    "660",
+    "1466",
+    "354"
+   ]
+  },
+  {
+   "Cheese": "danish-blue",
+   "Table": "cofid",
+   "Code": "12-354",
+   "Name": "Cheese, Danish blue",
+   "Holds": [
+    "46.3",
+    "28.9",
+    "19.13",
+    "20.5",
+    "trace",
+    "",
+    "1220",
+    "488",
+    "1418",
+    "342"
+   ]
+  },
+  {
+   "Cheese": "derby",
+   "Table": "cofid",
+   "Code": "12-152",
+   "Name": "Cheese, Derby",
+   "Holds": [
+    "38.0",
+    "33.9",
+    "21.20",
+    "24.2",
+    "0.1",
+    "",
+    "580",
+    "680",
+    "1667",
+    "402"
+   ]
+  },
+  {
+   "Cheese": "edam",
+   "Table": "afcd",
+   "Code": "F002448",
+   "Name": "Cheese, edam",
+   "Holds": [
+    "39.9",
+    "27.2",
+    "17.22",
+    "27.4",
+    "0",
+    "",
+    "900",
+    "810",
+    "1500",
+    ""
+   ]
+  },
+  {
+   "Cheese": "edam",
+   "Table": "bls",
+   "Code": "M401400",
+   "Name": "Edam cheese min. 30 % fat in dry matter",
+   "Holds": [
+    "49.1",
+    "16.2",
+    "10.109",
+    "28.046",
+    "0.049",
+    "1.28",
+    "512",
+    "800",
+    "1092",
+    "262"
+   ]
+  },
+  {
+   "Cheese": "edam",
+   "Table": "bls",
+   "Code": "M401500",
+   "Name": "Edam cheese min. 40 % fat in dry matter",
+   "Holds": [
+    "44.8",
+    "23.4",
+    "14.625",
+    "25.85",
+    "0",
+    "1.92",
+    "770",
+    "793",
+    "1320",
+    "317"
+   ]
+  },
+  {
+   "Cheese": "edam",
+   "Table": "bls",
+   "Code": "M401600",
+   "Name": "Edam cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "41.9",
+    "28.3",
+    "17.375",
+    "24.295",
+    "0",
+    "1.28",
+    "512",
+    "678",
+    "1475",
+    "355"
+   ]
+  },
+  {
+   "Cheese": "edam",
+   "Table": "bls",
+   "Code": "M401700",
+   "Name": "Edam cheese min. 50 % fat in dry matter",
+   "Holds": [
+    "40.2",
+    "29.6",
+    "18.175",
+    "25",
+    "0",
+    "1.5",
+    "600",
+    "731",
+    "1532",
+    "369"
+   ]
+  },
+  {
+   "Cheese": "edam",
+   "Table": "cnf",
+   "Code": "29",
+   "Name": "Cheese, edam, mini wheel",
+   "Holds": [
+    "48.120000000",
+    "22.117000000",
+    "14.109000000",
+    "23.020000000",
+    "3.090000000",
+    "",
+    "735.000000000",
+    "715.000000000",
+    "1276.000000000",
+    "305.000000000"
+   ]
+  },
+  {
+   "Cheese": "edam",
+   "Table": "ciqual",
+   "Code": "12729",
+   "Name": "Edam cheese, from cow's milk",
+   "Holds": [
+    "41.6",
+    "24.4",
+    "16.7",
+    "25.7",
+    "trace",
+    "2.22",
+    "800",
+    "812",
+    "1330",
+    "320"
+   ]
+  },
+  {
+   "Cheese": "edam",
+   "Table": "cofid",
+   "Code": "12-355",
+   "Name": "Cheese, Edam",
+   "Holds": [
+    "43.8",
+    "26.0",
+    "15.80",
+    "26.7",
+    "trace",
+    "",
+    "996",
+    "795",
+    "1416",
+    "341"
+   ]
+  },
+  {
+   "Cheese": "edam",
+   "Table": "matvaretabellen",
+   "Code": "01.030",
+   "Name": "Cheese, hard, Edam",
+   "Holds": [
+    "45.0",
+    "27.0",
+    "17.1",
+    "28.0",
+    "0.0",
+    "1.5",
+    "600.0",
+    "800.0",
+    "1475.0",
+    "355"
+   ]
+  },
+  {
+   "Cheese": "edam",
+   "Table": "sr-legacy",
+   "Code": "173419",
+   "Name": "Cheese, edam",
+   "Holds": [
+    "41",
+    "28.57",
+    "18.67",
+    "24.99",
+    "1.43",
+    "",
+    "973",
+    "731",
+    "1492",
+    "357"
+   ]
+  },
+  {
+   "Cheese": "emmental",
+   "Table": "swiss",
+   "Code": "555",
+   "Name": "Emmentaler cheese, at least 45% fidm",
+   "Holds": [
+    "35",
+    "32.6",
+    "20.3",
+    "28.4",
+    "0",
+    "0.4",
+    "170",
+    "1030",
+    "1690",
+    "407"
+   ]
+  },
+  {
+   "Cheese": "emmental",
+   "Table": "bls",
+   "Code": "M304600",
+   "Name": "Emmentaler cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "38",
+    "29.15",
+    "20.244",
+    "27.5",
+    "0",
+    "0.532",
+    "213",
+    "1159.1",
+    "1553",
+    "374"
+   ]
+  },
+  {
+   "Cheese": "emmental",
+   "Table": "cnf",
+   "Code": "47",
+   "Name": "Cheese, swiss (emmental)",
+   "Holds": [
+    "30.740000000",
+    "27.674000000",
+    "17.870000000",
+    "22.000000000",
+    "17.150000000",
+    "",
+    "214.000000000",
+    "687.000000000",
+    "1690.000000000",
+    "404.000000000"
+   ]
+  },
+  {
+   "Cheese": "emmental",
+   "Table": "ciqual",
+   "Code": "12099",
+   "Name": "Emmental cheese, from cow's milk, from Savoy",
+   "Holds": [
+    "34.9",
+    "30.8",
+    "21.4",
+    "29.7",
+    "trace",
+    "0.26",
+    "132",
+    "",
+    "1650",
+    "396"
+   ]
+  },
+  {
+   "Cheese": "emmental",
+   "Table": "ciqual",
+   "Code": "12115",
+   "Name": "Emmental cheese, from cow's milk",
+   "Holds": [
+    "39.1",
+    "28.8",
+    "19.7",
+    "27.9",
+    "trace",
+    "0.61",
+    "245",
+    "978",
+    "1550",
+    "373"
+   ]
+  },
+  {
+   "Cheese": "emmental",
+   "Table": "ciqual",
+   "Code": "12118",
+   "Name": "Emmental cheese, grated, from cow's milk",
+   "Holds": [
+    "39",
+    "28.2",
+    "18.1",
+    "27.6",
+    "0.58",
+    "0.68",
+    "272",
+    "977",
+    "1530",
+    "368"
+   ]
+  },
+  {
+   "Cheese": "emmental",
+   "Table": "cofid",
+   "Code": "12-493",
+   "Name": "Cheese, Emmental",
+   "Holds": [
+    "35.3",
+    "30.9",
+    "20.59",
+    "30.2",
+    "trace",
+    "",
+    "187",
+    "1025",
+    "1657",
+    "399"
+   ]
+  },
+  {
+   "Cheese": "emmental",
+   "Table": "frida",
+   "Code": "261",
+   "Name": "Cheese, hard, Emmentaler, 45 % fidm.",
+   "Holds": [
+    "38.6240476190476",
+    "29.057619047619",
+    "18.8190628592215",
+    "28.0783333333333",
+    "0",
+    "",
+    "613",
+    "990",
+    "1565.98357142857",
+    "376.951904761905"
+   ]
+  },
+  {
+   "Cheese": "epoisses",
+   "Table": "ciqual",
+   "Code": "12038",
+   "Name": "Époisses cheese, from cow's milk",
+   "Holds": [
+    "55.6",
+    "24",
+    "17",
+    "17.6",
+    "trace",
+    "1.77",
+    "702",
+    "120",
+    "1180",
+    "286"
+   ]
+  },
+  {
+   "Cheese": "esrom",
+   "Table": "frida",
+   "Code": "118",
+   "Name": "Cheese, semihard, Esrom, 45 % fidm.",
+   "Holds": [
+    "45.9",
+    "25.7",
+    "16.6413059332509",
+    "24.19934",
+    "0.39066",
+    "",
+    "755",
+    "810",
+    "1376.86",
+    "331.49"
+   ]
+  },
+  {
+   "Cheese": "esrom",
+   "Table": "frida",
+   "Code": "270",
+   "Name": "Cheese, semihard, Esrom, 60 % fidm.",
+   "Holds": [
+    "38.4",
+    "38.3",
+    "24.7766239623686",
+    "19.40158",
+    "0.44842",
+    "",
+    "730",
+    "610",
+    "1761.7",
+    "425.75"
+   ]
+  },
+  {
+   "Cheese": "esrom",
+   "Table": "bls",
+   "Code": "M507600",
+   "Name": "Esrom cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "45.9",
+    "25.7",
+    "16.642",
+    "23.7",
+    "0.01",
+    "1.945",
+    "778",
+    "810",
+    "1364",
+    "328"
+   ]
+  },
+  {
+   "Cheese": "feta",
+   "Table": "afcd",
+   "Code": "F002452",
+   "Name": "Cheese, fetta (feta)",
+   "Holds": [
+    "56.2",
+    "20.6",
+    "13.08",
+    "16.6",
+    "0.4",
+    "",
+    "1100",
+    "315",
+    "1073",
+    ""
+   ]
+  },
+  {
+   "Cheese": "feta",
+   "Table": "bls",
+   "Code": "M012200",
+   "Name": "Feta min. 45 % fat in dry matter",
+   "Holds": [
+    "55.4",
+    "24.09",
+    "16.06",
+    "15.68",
+    "0",
+    "2.392",
+    "957",
+    "248",
+    "1176",
+    "284"
+   ]
+  },
+  {
+   "Cheese": "feta",
+   "Table": "cnf",
+   "Code": "108",
+   "Name": "Cheese, feta",
+   "Holds": [
+    "56.050000000",
+    "22.461000000",
+    "14.586000000",
+    "16.770000000",
+    "0.370000000",
+    "",
+    "1843.000000000",
+    "399.000000000",
+    "1129.000000000",
+    "270.000000000"
+   ]
+  },
+  {
+   "Cheese": "feta",
+   "Table": "ciqual",
+   "Code": "12066",
+   "Name": "Feta cheese, 70% min. from ewe's milk, 30% min. from goat's milk",
+   "Holds": [
+    "55.2",
+    "24.3",
+    "16.8",
+    "15.1",
+    "0.45",
+    "2.27",
+    "908",
+    "220",
+    "1180",
+    "284"
+   ]
+  },
+  {
+   "Cheese": "feta",
+   "Table": "cofid",
+   "Code": "12-525",
+   "Name": "Cheese, Feta",
+   "Holds": [
+    "56.5",
+    "20.2",
+    "13.70",
+    "15.6",
+    "1.5",
+    "",
+    "1000",
+    "360",
+    "1037",
+    "250"
+   ]
+  },
+  {
+   "Cheese": "feta",
+   "Table": "frida",
+   "Code": "1243",
+   "Name": "Cheese, semihard, Feta, 50 % fidm",
+   "Holds": [
+    "50.9386363636364",
+    "25.1406060606061",
+    "16.2737441961562",
+    "17.8002",
+    "1.42055757575758",
+    "",
+    "1056.66666666667",
+    "219.666666666667",
+    "1256.9553030303",
+    "303.148484848485"
+   ]
+  },
+  {
+   "Cheese": "feta",
+   "Table": "frida",
+   "Code": "73",
+   "Name": "Cheese, semihard, Feta, 40 % fidm",
+   "Holds": [
+    "57.232",
+    "20.398",
+    "13.0511258772273",
+    "17.4166666666667",
+    "0",
+    "",
+    "1056.66666666667",
+    "219.666666666667",
+    "1071.34933333333",
+    "257.988666666667"
+   ]
+  },
+  {
+   "Cheese": "feta",
+   "Table": "matvaretabellen",
+   "Code": "01.188",
+   "Name": "Cheese, goat milk, Feta",
+   "Holds": [
+    "61.0",
+    "20.8",
+    "13.3",
+    "18.1",
+    "0.2",
+    "2.7",
+    "1060.0",
+    "220.0",
+    "1080.547",
+    "260"
+   ]
+  },
+  {
+   "Cheese": "feta",
+   "Table": "swiss",
+   "Code": "539",
+   "Name": "Feta, cow milk",
+   "Holds": [
+    "55.3",
+    "20.7",
+    "12.4",
+    "16",
+    "1.4",
+    "3.7",
+    "1500",
+    "480",
+    "1060",
+    "256"
+   ]
+  },
+  {
+   "Cheese": "feta",
+   "Table": "swiss",
+   "Code": "549",
+   "Name": "Feta, ewe-/goat milk",
+   "Holds": [
+    "55.2",
+    "24.3",
+    "16.8",
+    "14.8",
+    "0.7",
+    "2.3",
+    "910",
+    "220",
+    "1160",
+    "281"
+   ]
+  },
+  {
+   "Cheese": "feta",
+   "Table": "foundation",
+   "Code": "2259796",
+   "Name": "Cheese, feta, whole milk, crumbled",
+   "Holds": [
+    "51.9",
+    "19.1",
+    "11.2",
+    "19.7",
+    "5.58",
+    "",
+    "1030.0",
+    "371",
+    "",
+    ""
+   ]
+  },
+  {
+   "Cheese": "feta",
+   "Table": "sr-legacy",
+   "Code": "173420",
+   "Name": "Cheese, feta",
+   "Holds": [
+    "55.22",
+    "21.49",
+    "13.3",
+    "14.21",
+    "3.88",
+    "",
+    "1139",
+    "493",
+    "1107",
+    "265"
+   ]
+  },
+  {
+   "Cheese": "fontina",
+   "Table": "bls",
+   "Code": "M406700",
+   "Name": "Fontina cheese min. 50 % fat in dry matter",
+   "Holds": [
+    "40",
+    "31.1",
+    "20.1",
+    "25.6",
+    "0",
+    "1.95",
+    "780",
+    "620",
+    "1600",
+    "386"
+   ]
+  },
+  {
+   "Cheese": "fontina",
+   "Table": "ciqual",
+   "Code": "12121",
+   "Name": "Fontina cheese, from cow's milk",
+   "Holds": [
+    "37.9",
+    "31.1",
+    "19.2",
+    "25.6",
+    "0.8",
+    "2",
+    "800",
+    "550",
+    "1590",
+    "384"
+   ]
+  },
+  {
+   "Cheese": "fontina",
+   "Table": "sr-legacy",
+   "Code": "170843",
+   "Name": "Cheese, fontina",
+   "Holds": [
+    "37.92",
+    "31.14",
+    "19.196",
+    "25.6",
+    "1.55",
+    "",
+    "800",
+    "550",
+    "1628",
+    "389"
+   ]
+  },
+  {
+   "Cheese": "fourme-dambert",
+   "Table": "ciqual",
+   "Code": "12522",
+   "Name": "Fourme d'Ambert cheese, from cow's milk",
+   "Holds": [
+    "46.6",
+    "28.4",
+    "16.3",
+    "20.6",
+    "trace",
+    "2.2",
+    "881",
+    "591",
+    "1400",
+    "339"
+   ]
+  },
+  {
+   "Cheese": "fourme-de-montbrison",
+   "Table": "ciqual",
+   "Code": "12519",
+   "Name": "Fourme de Montbrison cheese, from cow's milk,",
+   "Holds": [
+    "42.8",
+    "30.8",
+    "20.5",
+    "22.5",
+    "0",
+    "1.63",
+    "652",
+    "",
+    "1510",
+    "365"
+   ]
+  },
+  {
+   "Cheese": "friulano",
+   "Table": "cnf",
+   "Code": "7755",
+   "Name": "Cheese, friulano",
+   "Holds": [
+    "35.170000000",
+    "31.168000000",
+    "20.711000000",
+    "24.920000000",
+    "4.750000000",
+    "",
+    "796.000000000",
+    "792.000000000",
+    "1669.000000000",
+    "399.000000000"
+   ]
+  },
+  {
+   "Cheese": "fynbo",
+   "Table": "frida",
+   "Code": "184",
+   "Name": "Cheese, firm, Fynbo, 45 % fidm.",
+   "Holds": [
+    "42.1",
+    "27.7",
+    "17.9281497131931",
+    "25.9028",
+    "0.9972",
+    "",
+    "735",
+    "910",
+    "1482.2",
+    "356.9"
+   ]
+  },
+  {
+   "Cheese": "gamalost",
+   "Table": "matvaretabellen",
+   "Code": "01.032",
+   "Name": "Cheese, skimmed milk, matured, sharp, Gammelost",
+   "Holds": [
+    "45.0",
+    "0.6",
+    "0.4",
+    "54.0",
+    "0.0",
+    "0.1",
+    "20.0",
+    "150.0",
+    "940.0",
+    "221"
+   ]
+  },
+  {
+   "Cheese": "gloucester",
+   "Table": "cofid",
+   "Code": "12-487",
+   "Name": "Cheese, Double Gloucester",
+   "Holds": [
+    "37.9",
+    "35.0",
+    "21.93",
+    "24.4",
+    "0.1",
+    "",
+    "673",
+    "660",
+    "1711",
+    "413"
+   ]
+  },
+  {
+   "Cheese": "gorgonzola",
+   "Table": "bls",
+   "Code": "M5B1600",
+   "Name": "Gorgonzola cheese min. 48 % fat in dry matter",
+   "Holds": [
+    "49.4",
+    "28.06",
+    "18.183",
+    "18.65",
+    "0",
+    "1.868",
+    "747",
+    "419",
+    "1363",
+    "329"
+   ]
+  },
+  {
+   "Cheese": "gorgonzola",
+   "Table": "ciqual",
+   "Code": "12524",
+   "Name": "Gorgonzola cheese, from cow's milk",
+   "Holds": [
+    "51.1",
+    "26.9",
+    "16.4",
+    "19.5",
+    "trace",
+    "1.89",
+    "710",
+    "390",
+    "1320",
+    "318"
+   ]
+  },
+  {
+   "Cheese": "gorgonzola",
+   "Table": "matvaretabellen",
+   "Code": "01.261",
+   "Name": "Cheese, blue mold, Gorgonzola",
+   "Holds": [
+    "49.0",
+    "31.2",
+    "20.3",
+    "19.4",
+    "0.1",
+    "3.6",
+    "1450.0",
+    "612.0",
+    "1485.9",
+    "359"
+   ]
+  },
+  {
+   "Cheese": "gorgonzola",
+   "Table": "swiss",
+   "Code": "483",
+   "Name": "Gorgonzola",
+   "Holds": [
+    "42.4",
+    "31.2",
+    "18.7",
+    "19",
+    "0.1",
+    "3.6",
+    "1450",
+    "610",
+    "1480",
+    "357"
+   ]
+  },
+  {
+   "Cheese": "gouda",
+   "Table": "bls",
+   "Code": "M402400",
+   "Name": "Gouda cheese min. 30 % fat in dry matter",
+   "Holds": [
+    "51",
+    "16",
+    "8.4",
+    "29.587",
+    "0",
+    "2.325",
+    "930",
+    "958.42",
+    "1109",
+    "266"
+   ]
+  },
+  {
+   "Cheese": "gouda",
+   "Table": "bls",
+   "Code": "M402500",
+   "Name": "Gouda cheese min. 40 % fat in dry matter",
+   "Holds": [
+    "48",
+    "23.4",
+    "11.7",
+    "24.7",
+    "0",
+    "2.325",
+    "930",
+    "958.42",
+    "1300",
+    "313"
+   ]
+  },
+  {
+   "Cheese": "gouda",
+   "Table": "bls",
+   "Code": "M402600",
+   "Name": "Gouda cheese 48 % fat in dry matter",
+   "Holds": [
+    "40.2",
+    "31.58",
+    "22.53",
+    "22.47",
+    "0",
+    "2.17",
+    "868",
+    "862.7",
+    "1570",
+    "379"
+   ]
+  },
+  {
+   "Cheese": "gouda",
+   "Table": "cnf",
+   "Code": "109",
+   "Name": "Cheese, gouda",
+   "Holds": [
+    "38.330000000",
+    "33.220000000",
+    "21.760000000",
+    "23.360000000",
+    "0.320000000",
+    "",
+    "773.000000000",
+    "745.000000000",
+    "1644.000000000",
+    "393.000000000"
+   ]
+  },
+  {
+   "Cheese": "gouda",
+   "Table": "ciqual",
+   "Code": "12736",
+   "Name": "Gouda cheese, from cow's milk",
+   "Holds": [
+    "38.4",
+    "30.2",
+    "20.1",
+    "24.7",
+    "trace",
+    "1.95",
+    "810",
+    "774",
+    "1530",
+    "369"
+   ]
+  },
+  {
+   "Cheese": "gouda",
+   "Table": "cofid",
+   "Code": "12-358",
+   "Name": "Cheese, Gouda",
+   "Holds": [
+    "40.4",
+    "30.6",
+    "20.33",
+    "25.3",
+    "trace",
+    "",
+    "925",
+    "773",
+    "1562",
+    "377"
+   ]
+  },
+  {
+   "Cheese": "gouda",
+   "Table": "matvaretabellen",
+   "Code": "01.302",
+   "Name": "Cheese, gouda",
+   "Holds": [
+    "44.0",
+    "30.6",
+    "20.3",
+    "25.3",
+    "0.0",
+    "2.3",
+    "925.0",
+    "773.0",
+    "1562.3",
+    "377"
+   ]
+  },
+  {
+   "Cheese": "gouda",
+   "Table": "sr-legacy",
+   "Code": "171241",
+   "Name": "Cheese, gouda",
+   "Holds": [
+    "41.46",
+    "27.44",
+    "17.614",
+    "24.94",
+    "2.22",
+    "",
+    "819",
+    "700",
+    "1491",
+    "356"
+   ]
+  },
+  {
+   "Cheese": "grana-padano",
+   "Table": "ciqual",
+   "Code": "12123",
+   "Name": "Grana Padano cheese, from cow's milk",
+   "Holds": [
+    "30.4",
+    "28.5",
+    "17",
+    "33.9",
+    "1.17",
+    "1.35",
+    "538",
+    "1050",
+    "1660",
+    "399"
+   ]
+  },
+  {
+   "Cheese": "grana-padano",
+   "Table": "livsmedelsverket",
+   "Code": "7142",
+   "Name": "Cheese hard parmesan 29% fat e.g. Grana Padano",
+   "Holds": [
+    "33.2",
+    "26.9",
+    "17.4",
+    "31.8",
+    "3.8",
+    "1.3",
+    "530",
+    "970",
+    "1600",
+    "382"
+   ]
+  },
+  {
+   "Cheese": "grana-padano",
+   "Table": "matvaretabellen",
+   "Code": "01.336",
+   "Name": "Cheese, hard, Grana padano",
+   "Holds": [
+    "41.0",
+    "26.9",
+    "17.4",
+    "31.8",
+    "0.0",
+    "1.3",
+    "530.0",
+    "970.0",
+    "1535.9",
+    "369"
+   ]
+  },
+  {
+   "Cheese": "gruyere",
+   "Table": "swiss",
+   "Code": "530",
+   "Name": "Greyerzer, at least 45% fidm",
+   "Holds": [
+    "36",
+    "32",
+    "19.2",
+    "26.4",
+    "0",
+    "1.5",
+    "590",
+    "900",
+    "1630",
+    "394"
+   ]
+  },
+  {
+   "Cheese": "gruyere",
+   "Table": "bls",
+   "Code": "M305700",
+   "Name": "Gruyère cheese min. 50 % fat in dry matter",
+   "Holds": [
+    "35.57",
+    "32.1",
+    "17.12",
+    "26.9",
+    "0",
+    "1.475",
+    "590",
+    "880",
+    "1654",
+    "399"
+   ]
+  },
+  {
+   "Cheese": "gruyere",
+   "Table": "ciqual",
+   "Code": "12114",
+   "Name": "Gruyere cheese, from cow's milk",
+   "Holds": [
+    "32.5",
+    "33.5",
+    "22",
+    "26.3",
+    "0.78",
+    "1.3",
+    "320",
+    "800",
+    "1690",
+    "408"
+   ]
+  },
+  {
+   "Cheese": "gruyere",
+   "Table": "cofid",
+   "Code": "12-164",
+   "Name": "Cheese, Gruyere",
+   "Holds": [
+    "35.0",
+    "33.3",
+    "20.80",
+    "27.2",
+    "trace",
+    "",
+    "670",
+    "950",
+    "1695",
+    "409"
+   ]
+  },
+  {
+   "Cheese": "gruyere",
+   "Table": "frida",
+   "Code": "341",
+   "Name": "Cheese, hard, Gruyere, 45 % fidm.",
+   "Holds": [
+    "35.4",
+    "30.1",
+    "19.483082278481",
+    "29.90306",
+    "1.39694",
+    "",
+    "613",
+    "990",
+    "1645.8",
+    "396.1"
+   ]
+  },
+  {
+   "Cheese": "gruyere",
+   "Table": "matvaretabellen",
+   "Code": "01.262",
+   "Name": "Cheese, gruyere",
+   "Holds": [
+    "38.0",
+    "32.3",
+    "18.9",
+    "29.8",
+    "0.4",
+    "1.8",
+    "714.0",
+    "1011.0",
+    "1710.15",
+    "412"
+   ]
+  },
+  {
+   "Cheese": "gruyere",
+   "Table": "sr-legacy",
+   "Code": "171242",
+   "Name": "Cheese, gruyere",
+   "Holds": [
+    "33.19",
+    "32.34",
+    "18.913",
+    "29.81",
+    "0.36",
+    "",
+    "714",
+    "1011",
+    "1728",
+    "413"
+   ]
+  },
+  {
+   "Cheese": "halloumi",
+   "Table": "afcd",
+   "Code": "F002466",
+   "Name": "Cheese, haloumi (halloumi)",
+   "Holds": [
+    "47",
+    "24.6",
+    "17.16",
+    "20.5",
+    "1",
+    "",
+    "1100",
+    "700",
+    "1277",
+    ""
+   ]
+  },
+  {
+   "Cheese": "halloumi",
+   "Table": "bls",
+   "Code": "M524500",
+   "Name": "Halloumi cheese",
+   "Holds": [
+    "47.2",
+    "25.06",
+    "14.79",
+    "21.46",
+    "0.1",
+    "1.5662",
+    "626.5",
+    "659.5",
+    "1308",
+    "315"
+   ]
+  },
+  {
+   "Cheese": "halloumi",
+   "Table": "cofid",
+   "Code": "12-496",
+   "Name": "Cheese, Halloumi",
+   "Holds": [
+    "50.9",
+    "23.5",
+    "16.58",
+    "23.9",
+    "1.7",
+    "",
+    "1200",
+    "794",
+    "1303",
+    "313"
+   ]
+  },
+  {
+   "Cheese": "halloumi",
+   "Table": "livsmedelsverket",
+   "Code": "100",
+   "Name": "Halloumi cheese 22% fat",
+   "Holds": [
+    "48.5",
+    "21.9",
+    "14.9",
+    "22.3",
+    "1.9",
+    "4.2",
+    "1680",
+    "633",
+    "1221",
+    "292"
+   ]
+  },
+  {
+   "Cheese": "halloumi",
+   "Table": "matvaretabellen",
+   "Code": "01.270",
+   "Name": "Cheese, Halloumi",
+   "Holds": [
+    "55.0",
+    "21.9",
+    "14.9",
+    "22.3",
+    "0.9",
+    "4.2",
+    "1680.0",
+    "633.0",
+    "1204.19",
+    "290"
+   ]
+  },
+  {
+   "Cheese": "havarti",
+   "Table": "frida",
+   "Code": "108",
+   "Name": "Cheese, semihard, Havarti, 30 % fidm.",
+   "Holds": [
+    "45.6",
+    "18.5",
+    "11.9817133867277",
+    "30.10084",
+    "0.08916",
+    "",
+    "689",
+    "788",
+    "1214.76",
+    "291.19"
+   ]
+  },
+  {
+   "Cheese": "havarti",
+   "Table": "frida",
+   "Code": "161",
+   "Name": "Cheese, semihard, Havarti, 45 % fidm.",
+   "Holds": [
+    "43.4",
+    "26.8",
+    "17.3541113744076",
+    "24.4992",
+    "0.0108",
+    "",
+    "755",
+    "607",
+    "1423.74",
+    "342.81"
+   ]
+  },
+  {
+   "Cheese": "havarti",
+   "Table": "frida",
+   "Code": "291",
+   "Name": "Cheese, semihard, Havarti, 60 % fidm.",
+   "Holds": [
+    "37.5975",
+    "37.93",
+    "24.5655686736959",
+    "19.49728",
+    "0.485219999999996",
+    "",
+    "676",
+    "498",
+    "1755.9825",
+    "424.27"
+   ]
+  },
+  {
+   "Cheese": "havarti",
+   "Table": "bls",
+   "Code": "M508600",
+   "Name": "Havarti cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "43.4",
+    "26.8",
+    "17.354",
+    "24",
+    "0.074",
+    "1.888",
+    "755",
+    "678",
+    "1418",
+    "342"
+   ]
+  },
+  {
+   "Cheese": "havarti",
+   "Table": "cnf",
+   "Code": "7757",
+   "Name": "Cheese, havarti",
+   "Holds": [
+    "38.350000000",
+    "33.246000000",
+    "21.537000000",
+    "22.050000000",
+    "2.580000000",
+    "",
+    "713.000000000",
+    "687.000000000",
+    "1656.000000000",
+    "396.000000000"
+   ]
+  },
+  {
+   "Cheese": "jarlsberg",
+   "Table": "matvaretabellen",
+   "Code": "01.035",
+   "Name": "Cheese, hard, Jarlsberg",
+   "Holds": [
+    "46.0",
+    "27.0",
+    "17.1",
+    "27.0",
+    "0.0",
+    "1.1",
+    "440.0",
+    "770.0",
+    "1458.0",
+    "351"
+   ]
+  },
+  {
+   "Cheese": "jarlsberg",
+   "Table": "bls",
+   "Code": "M309600",
+   "Name": "Jarlsberg cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "42",
+    "26.9",
+    "14",
+    "26.7",
+    "0",
+    "1.5",
+    "600",
+    "800",
+    "1465",
+    "352"
+   ]
+  },
+  {
+   "Cheese": "lancashire",
+   "Table": "cofid",
+   "Code": "12-488",
+   "Name": "Cheese, Lancashire",
+   "Holds": [
+    "41.1",
+    "31.7",
+    "21.04",
+    "24.1",
+    "0.1",
+    "",
+    "575",
+    "572",
+    "1584",
+    "382"
+   ]
+  },
+  {
+   "Cheese": "langres",
+   "Table": "ciqual",
+   "Code": "12040",
+   "Name": "Langres cheese, from cow's milk",
+   "Holds": [
+    "56.2",
+    "23.8",
+    "16.9",
+    "16.7",
+    "1.13",
+    "0.99",
+    "397",
+    "160",
+    "1180",
+    "286"
+   ]
+  },
+  {
+   "Cheese": "livarot",
+   "Table": "ciqual",
+   "Code": "12037",
+   "Name": "Livarot cheese, from cow's milk",
+   "Holds": [
+    "48.9",
+    "22.6",
+    "15.3",
+    "24.6",
+    "trace",
+    "1.5",
+    "601",
+    "730",
+    "1250",
+    "301"
+   ]
+  },
+  {
+   "Cheese": "maasdam",
+   "Table": "ciqual",
+   "Code": "12741",
+   "Name": "Firm cheese, Maasdam-type, from cow's milk",
+   "Holds": [
+    "41.1",
+    "28.4",
+    "19.5",
+    "25.5",
+    "trace",
+    "1.29",
+    "517",
+    "708",
+    "1490",
+    "359"
+   ]
+  },
+  {
+   "Cheese": "manchego",
+   "Table": "matvaretabellen",
+   "Code": "01.300",
+   "Name": "Cheese, Manchego",
+   "Holds": [
+    "40.0",
+    "30.4",
+    "18.9",
+    "28.8",
+    "0.5",
+    "1.7",
+    "670.0",
+    "765.0",
+    "1622.39",
+    "391"
+   ]
+  },
+  {
+   "Cheese": "maribo",
+   "Table": "frida",
+   "Code": "1288",
+   "Name": "Cheese, firm, Maribo, 30 % fidm.",
+   "Holds": [
+    "49.8",
+    "16.4",
+    "10.6186296774194",
+    "29.09918",
+    "1.00082",
+    "",
+    "872",
+    "930",
+    "1118.5",
+    "268"
+   ]
+  },
+  {
+   "Cheese": "maribo",
+   "Table": "frida",
+   "Code": "203",
+   "Name": "Cheese, firm, Maribo, 45 % fidm.",
+   "Holds": [
+    "41.3",
+    "28",
+    "18.12",
+    "26.36",
+    "0",
+    "",
+    "684",
+    "870",
+    "1500.24",
+    "361.16"
+   ]
+  },
+  {
+   "Cheese": "maroilles",
+   "Table": "ciqual",
+   "Code": "12029",
+   "Name": "Maroilles \"laitier\" (milk collected in many farms) cheese, from cow's milk",
+   "Holds": [
+    "45.9",
+    "27.8",
+    "17.5",
+    "22.3",
+    "trace",
+    "1.87",
+    "766",
+    "",
+    "1400",
+    "338"
+   ]
+  },
+  {
+   "Cheese": "maroilles",
+   "Table": "ciqual",
+   "Code": "12030",
+   "Name": "Maroilles \"fermier\" (milk collected in an unique farm) cheese, from cow's milk",
+   "Holds": [
+    "45.6",
+    "29.5",
+    "17.3",
+    "21.2",
+    "0",
+    "2.07",
+    "821",
+    "",
+    "1450",
+    "349"
+   ]
+  },
+  {
+   "Cheese": "maroilles",
+   "Table": "ciqual",
+   "Code": "12036",
+   "Name": "Maroilles cheese, from cow's milk",
+   "Holds": [
+    "48.3",
+    "26.4",
+    "18.1",
+    "21.9",
+    "trace",
+    "2.09",
+    "834",
+    "580",
+    "1350",
+    "325"
+   ]
+  },
+  {
+   "Cheese": "mascarpone",
+   "Table": "ciqual",
+   "Code": "19584",
+   "Name": "Mascarpone cheese, from cow's milk",
+   "Holds": [
+    "51.5",
+    "37",
+    "25.9",
+    "6",
+    "3.1",
+    "0.13",
+    "32.2",
+    "130",
+    "1520",
+    "369"
+   ]
+  },
+  {
+   "Cheese": "mascarpone",
+   "Table": "cofid",
+   "Code": "12-490",
+   "Name": "Cheese, Mascarpone",
+   "Holds": [
+    "46.2",
+    "44.5",
+    "29.48",
+    "4.6",
+    "4.3",
+    "",
+    "70",
+    "161",
+    "1794",
+    "435"
+   ]
+  },
+  {
+   "Cheese": "mascarpone",
+   "Table": "matvaretabellen",
+   "Code": "01.263",
+   "Name": "Cheese, Mascarpone",
+   "Holds": [
+    "47.0",
+    "44.5",
+    "29.5",
+    "4.6",
+    "4.3",
+    "0.2",
+    "70.0",
+    "161.0",
+    "1797.8",
+    "436"
+   ]
+  },
+  {
+   "Cheese": "mascarpone",
+   "Table": "swiss",
+   "Code": "485",
+   "Name": "Soft cheese, Mascarpone",
+   "Holds": [
+    "46.2",
+    "44.5",
+    "29.5",
+    "4.5",
+    "4.1",
+    "0.2",
+    "86",
+    "68",
+    "1790",
+    "435"
+   ]
+  },
+  {
+   "Cheese": "mimolette",
+   "Table": "ciqual",
+   "Code": "12735",
+   "Name": "Mimolette cheese, young, from cow's milk (cured less than 6 months)",
+   "Holds": [
+    "40.1",
+    "24.2",
+    "16.1",
+    "28.9",
+    "trace",
+    "2.44",
+    "",
+    "844",
+    "1380",
+    "331"
+   ]
+  },
+  {
+   "Cheese": "mimolette",
+   "Table": "ciqual",
+   "Code": "12737",
+   "Name": "Mimolette cheese, half-old, from cow's milk (cured 6 months minimum)",
+   "Holds": [
+    "34.3",
+    "27.5",
+    "17.9",
+    "30.6",
+    "0.75",
+    "3",
+    "",
+    "",
+    "1540",
+    "371"
+   ]
+  },
+  {
+   "Cheese": "mimolette",
+   "Table": "ciqual",
+   "Code": "12738",
+   "Name": "Mimolette cheese, old, from cow's milk (cured 12 months minimum)",
+   "Holds": [
+    "30",
+    "28.8",
+    "19",
+    "34",
+    "trace",
+    "3.68",
+    "1470",
+    "910",
+    "1650",
+    "397"
+   ]
+  },
+  {
+   "Cheese": "mimolette",
+   "Table": "ciqual",
+   "Code": "12740",
+   "Name": "Mimolette cheese, from cow's milk",
+   "Holds": [
+    "45.5",
+    "24.2",
+    "16.6",
+    "25.8",
+    "trace",
+    "2.17",
+    "880",
+    "825",
+    "1320",
+    "319"
+   ]
+  },
+  {
+   "Cheese": "mimolette",
+   "Table": "ciqual",
+   "Code": "12742",
+   "Name": "Mimolette cheese, extra old, from cow's milk (cured 18 months minimum)",
+   "Holds": [
+    "31",
+    "29.5",
+    "19.6",
+    "33.7",
+    "1",
+    "3.33",
+    "",
+    "",
+    "1670",
+    "402"
+   ]
+  },
+  {
+   "Cheese": "monterey-jack",
+   "Table": "foundation",
+   "Code": "2647438",
+   "Name": "Cheese, monterey jack, solid",
+   "Holds": [
+    "39.2",
+    "32.6",
+    "19.2",
+    "22.6",
+    "1.9",
+    "",
+    "662",
+    "715",
+    "",
+    ""
+   ]
+  },
+  {
+   "Cheese": "monterey-jack",
+   "Table": "sr-legacy",
+   "Code": "170844",
+   "Name": "Cheese, monterey",
+   "Holds": [
+    "41.01",
+    "30.28",
+    "19.066",
+    "24.48",
+    "0.68",
+    "",
+    "600",
+    "746",
+    "1562",
+    "373"
+   ]
+  },
+  {
+   "Cheese": "monterey-jack",
+   "Table": "cnf",
+   "Code": "34",
+   "Name": "Cheese, monterey jack",
+   "Holds": [
+    "38.010000000",
+    "33.429000000",
+    "21.466000000",
+    "24.390000000",
+    "0.440000000",
+    "",
+    "710.000000000",
+    "738.000000000",
+    "1673.000000000",
+    "400.000000000"
+   ]
+  },
+  {
+   "Cheese": "morbier",
+   "Table": "ciqual",
+   "Code": "12743",
+   "Name": "Morbier cheese, from cow's milk",
+   "Holds": [
+    "43.6",
+    "29.2",
+    "19.2",
+    "22.8",
+    "trace",
+    "1.41",
+    "562",
+    "600",
+    "1470",
+    "355"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "afcd",
+   "Code": "F002472",
+   "Name": "Cheese, mozzarella",
+   "Holds": [
+    "47.5",
+    "22.1",
+    "14.35",
+    "22.2",
+    "0",
+    "",
+    "522",
+    "685",
+    "1212",
+    ""
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "bls",
+   "Code": "M032100",
+   "Name": "Mozzarella min. 45 % fat in dry matter",
+   "Holds": [
+    "58.2",
+    "20.99",
+    "14.259",
+    "17.12",
+    "0",
+    "0.468",
+    "187",
+    "378",
+    "1073",
+    "259"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "bls",
+   "Code": "M0A1000",
+   "Name": "Mozzarella min. 20 % fat in dry matter",
+   "Holds": [
+    "67.691",
+    "8.5",
+    "5.7",
+    "19.912",
+    "0",
+    "0.542",
+    "217",
+    "440",
+    "659",
+    "158"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "cnf",
+   "Code": "111",
+   "Name": "Cheese, mozzarella, partly skimmed (17% M.F.)",
+   "Holds": [
+    "49.080000000",
+    "17.265000000",
+    "11.305000000",
+    "28.850000000",
+    "0.730000000",
+    "",
+    "744.000000000",
+    "837.000000000",
+    "1163.000000000",
+    "278.000000000"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "ciqual",
+   "Code": "19590",
+   "Name": "Mozzarella cheese, from cow's milk",
+   "Holds": [
+    "62.7",
+    "17.7",
+    "11.7",
+    "16.5",
+    "0.7",
+    "0.6",
+    "240",
+    "598",
+    "942",
+    "227"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "ciqual",
+   "Code": "19591",
+   "Name": "Mozzarella cheese, from buffala's milk",
+   "Holds": [
+    "61.3",
+    "22.3",
+    "15",
+    "14.5",
+    "0.18",
+    "0.49",
+    "197",
+    "260",
+    "1080",
+    "260"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "cofid",
+   "Code": "12-360",
+   "Name": "Cheese, Mozzarella, fresh",
+   "Holds": [
+    "57.4",
+    "20.3",
+    "13.75",
+    "18.6",
+    "trace",
+    "",
+    "395",
+    "362",
+    "1067",
+    "257"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "frida",
+   "Code": "1299",
+   "Name": "Cheese, semihard, Mozzarella, 30 % fidm.",
+   "Holds": [
+    "49.7",
+    "17.7",
+    "11.4644551435407",
+    "28.9014",
+    "0.9986",
+    "",
+    "601",
+    "740",
+    "1163.2",
+    "278.9"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "frida",
+   "Code": "97",
+   "Name": "Cheese, semihard, Mozzarella, 45 % fidm.",
+   "Holds": [
+    "47.3",
+    "25.1",
+    "16.2496574620573",
+    "24.09726",
+    "1.00274",
+    "",
+    "558",
+    "720",
+    "1355.4",
+    "326.3"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "livsmedelsverket",
+   "Code": "2255",
+   "Name": "Mozzarella cheese 18% fat",
+   "Holds": [
+    "65.5",
+    "16.6",
+    "10.6",
+    "15.6",
+    "0.8",
+    "0.5",
+    "198",
+    "306",
+    "894",
+    "214"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "matvaretabellen",
+   "Code": "01.297",
+   "Name": "Cheese, Mozzarella, in brine, imported",
+   "Holds": [
+    "67.0",
+    "16.6",
+    "10.6",
+    "15.6",
+    "0.4",
+    "0.5",
+    "198.0",
+    "306.0",
+    "886.0",
+    "213"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "swiss",
+   "Code": "82",
+   "Name": "Mozzarella",
+   "Holds": [
+    "58.8",
+    "19.5",
+    "11.4",
+    "19.5",
+    "0.7",
+    "0.4",
+    "140",
+    "340",
+    "1060",
+    "256"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "foundation",
+   "Code": "329370",
+   "Name": "Cheese, mozzarella, low moisture, part-skim",
+   "Holds": [
+    "47.7",
+    "20.4",
+    "11.7",
+    "23.7",
+    "4.44",
+    "",
+    "699",
+    "693",
+    "1240.0",
+    "298"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "sr-legacy",
+   "Code": "170845",
+   "Name": "Cheese, mozzarella, whole milk",
+   "Holds": [
+    "50.01",
+    "22.14",
+    "13.9",
+    "22.17",
+    "2.4",
+    "",
+    "486",
+    "505",
+    "1249",
+    "299"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "sr-legacy",
+   "Code": "170846",
+   "Name": "Cheese, mozzarella, whole milk, low moisture",
+   "Holds": [
+    "48.38",
+    "24.64",
+    "15.561",
+    "21.6",
+    "2.47",
+    "",
+    "710",
+    "575",
+    "1332",
+    "318"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "sr-legacy",
+   "Code": "170847",
+   "Name": "Cheese, mozzarella, part skim milk",
+   "Holds": [
+    "53.78",
+    "15.92",
+    "10.114",
+    "24.26",
+    "2.77",
+    "",
+    "619",
+    "782",
+    "1064",
+    "254"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "sr-legacy",
+   "Code": "170900",
+   "Name": "Cheese, mozzarella, low moisture, part-skim, shredded",
+   "Holds": [
+    "44.81",
+    "19.72",
+    "11.472",
+    "23.63",
+    "8.06",
+    "",
+    "682",
+    "716",
+    "1273",
+    "304"
+   ]
+  },
+  {
+   "Cheese": "mozzarella",
+   "Table": "sr-legacy",
+   "Code": "171244",
+   "Name": "Cheese, mozzarella, low moisture, part-skim",
+   "Holds": [
+    "47.07",
+    "19.78",
+    "11.295",
+    "23.75",
+    "5.58",
+    "",
+    "666",
+    "697",
+    "1236",
+    "295"
+   ]
+  },
+  {
+   "Cheese": "muenster",
+   "Table": "sr-legacy",
+   "Code": "171245",
+   "Name": "Cheese, muenster",
+   "Holds": [
+    "41.77",
+    "30.04",
+    "19.113",
+    "23.41",
+    "1.12",
+    "",
+    "628",
+    "717",
+    "1541",
+    "368"
+   ]
+  },
+  {
+   "Cheese": "munster",
+   "Table": "ciqual",
+   "Code": "12039",
+   "Name": "Munster cheese, from cow's milk",
+   "Holds": [
+    "49.2",
+    "26.8",
+    "18.9",
+    "20.4",
+    "0.7",
+    "2",
+    "750",
+    "350",
+    "1350",
+    "324"
+   ]
+  },
+  {
+   "Cheese": "munster",
+   "Table": "bls",
+   "Code": "M604600",
+   "Name": "Muenster cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "52.1",
+    "22.6",
+    "13.95",
+    "21.6",
+    "0.01",
+    "2.55",
+    "1020",
+    "310",
+    "1211",
+    "292"
+   ]
+  },
+  {
+   "Cheese": "munster",
+   "Table": "bls",
+   "Code": "M604700",
+   "Name": "Muenster cheese min. 50 % fat in dry matter",
+   "Holds": [
+    "49.1",
+    "26.3",
+    "16.23",
+    "20.9",
+    "0.01",
+    "2.25",
+    "900",
+    "230",
+    "1336",
+    "322"
+   ]
+  },
+  {
+   "Cheese": "neufchatel",
+   "Table": "ciqual",
+   "Code": "12031",
+   "Name": "Neufchâtel cheese, from cow's milk",
+   "Holds": [
+    "54.8",
+    "25.5",
+    "18.1",
+    "18.1",
+    "trace",
+    "1.71",
+    "748",
+    "74.5",
+    "1240",
+    "300"
+   ]
+  },
+  {
+   "Cheese": "nokkelost",
+   "Table": "matvaretabellen",
+   "Code": "01.043",
+   "Name": "Cheese, hard, caraway spiced, Nøkkelost",
+   "Holds": [
+    "46.0",
+    "27.0",
+    "17.1",
+    "27.0",
+    "0.0",
+    "1.5",
+    "600.0",
+    "800.0",
+    "1458.0",
+    "351"
+   ]
+  },
+  {
+   "Cheese": "oaxaca",
+   "Table": "foundation",
+   "Code": "2647441",
+   "Name": "Cheese, oaxaca, solid",
+   "Holds": [
+    "49.8",
+    "22.1",
+    "12.7",
+    "22.1",
+    "2.4",
+    "",
+    "734",
+    "532",
+    "",
+    ""
+   ]
+  },
+  {
+   "Cheese": "oka",
+   "Table": "cnf",
+   "Code": "7762",
+   "Name": "Cheese, oka, with rind",
+   "Holds": [
+    "36.310000000",
+    "30.788000000",
+    "20.312000000",
+    "23.180000000",
+    "5.850000000",
+    "",
+    "674.000000000",
+    "742.000000000",
+    "1639.000000000",
+    "392.000000000"
+   ]
+  },
+  {
+   "Cheese": "ossau-iraty",
+   "Table": "ciqual",
+   "Code": "12119",
+   "Name": "Ossau-Iraty cheese, from ewe's milk",
+   "Holds": [
+    "33.8",
+    "36",
+    "24.3",
+    "24.2",
+    "1",
+    "1.76",
+    "677",
+    "764",
+    "1750",
+    "423"
+   ]
+  },
+  {
+   "Cheese": "paneer",
+   "Table": "cofid",
+   "Code": "12-495",
+   "Name": "Cheese, Paneer",
+   "Holds": [
+    "46.8",
+    "24.5",
+    "15.43",
+    "26.0",
+    "0.9",
+    "",
+    "19",
+    "537",
+    "1363",
+    "328"
+   ]
+  },
+  {
+   "Cheese": "paneer",
+   "Table": "matvaretabellen",
+   "Code": "01.301",
+   "Name": "Cheese, paneer",
+   "Holds": [
+    "50.0",
+    "24.5",
+    "15.4",
+    "26.0",
+    "0.0",
+    "0.0",
+    "19.0",
+    "537.0",
+    "1348.5",
+    "325"
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "afcd",
+   "Code": "F002478",
+   "Name": "Cheese, parmesan, dried, finely grated",
+   "Holds": [
+    "16.9",
+    "33.3",
+    "21.06",
+    "40.6",
+    "0",
+    "",
+    "1300",
+    "970",
+    "1949",
+    ""
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "afcd",
+   "Code": "F002479",
+   "Name": "Cheese, parmesan, fresh, regular fat",
+   "Holds": [
+    "33.6",
+    "27",
+    "18.73",
+    "32",
+    "0",
+    "",
+    "1000",
+    "948",
+    "1565",
+    ""
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "bls",
+   "Code": "M306400",
+   "Name": "Parmesan cheese min. 30 % fat in dry matter",
+   "Holds": [
+    "30.544",
+    "27.43",
+    "17.826",
+    "35.6",
+    "0.056",
+    "1.668",
+    "667",
+    "1176.13",
+    "1630",
+    "391"
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "cnf",
+   "Code": "39",
+   "Name": "Cheese, parmesan, shelf stable",
+   "Holds": [
+    "18.160000000",
+    "23.346000000",
+    "14.953000000",
+    "36.460000000",
+    "16.400000000",
+    "",
+    "1558.000000000",
+    "1182.000000000",
+    "1773.000000000",
+    "424.000000000"
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "cnf",
+   "Code": "7764",
+   "Name": "Cheese, parmesan, refrigerated",
+   "Holds": [
+    "27.320000000",
+    "28.103000000",
+    "18.043000000",
+    "33.070000000",
+    "4.300000000",
+    "",
+    "1719.000000000",
+    "1050.000000000",
+    "1694.000000000",
+    "405.000000000"
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "ciqual",
+   "Code": "12120",
+   "Name": "Parmesan cheese, from cow's milk",
+   "Holds": [
+    "30.4",
+    "31",
+    "20.6",
+    "31.1",
+    "1.14",
+    "1.57",
+    "628",
+    "980",
+    "1710",
+    "411"
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "cofid",
+   "Code": "12-526",
+   "Name": "Cheese, Parmesan, fresh",
+   "Holds": [
+    "27.6",
+    "29.7",
+    "19.25",
+    "36.2",
+    "0.9",
+    "",
+    "660",
+    "1025",
+    "1729",
+    "415"
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "frida",
+   "Code": "309",
+   "Name": "Cheese, hard, Parmesan, 32 % fidm.",
+   "Holds": [
+    "36.4462962962963",
+    "24.3775925925926",
+    "15.7865539230769",
+    "33.59708",
+    "1.47903111111111",
+    "",
+    "998",
+    "1180",
+    "1498.26481481482",
+    "359.702777777778"
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "frida",
+   "Code": "721",
+   "Name": "Cheese, hard, Parmesan, grated",
+   "Holds": [
+    "20.84",
+    "28.61",
+    "18.5202066666667",
+    "38.45864",
+    "4.06136",
+    "",
+    "1529",
+    "1109",
+    "1781.41",
+    "427.57"
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "livsmedelsverket",
+   "Code": "103",
+   "Name": "Cheese hard parmesan 30% fat e.g. Parmiggiano Reggiano",
+   "Holds": [
+    "28.2",
+    "32.2",
+    "20.7",
+    "31.1",
+    "4.2",
+    "1.3",
+    "510",
+    "840",
+    "1791",
+    "428"
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "matvaretabellen",
+   "Code": "01.200",
+   "Name": "Cheese, hard, Parmesan, Parmigiano Reggiano",
+   "Holds": [
+    "37.0",
+    "32.2",
+    "20.7",
+    "31.1",
+    "0.0",
+    "1.3",
+    "510.0",
+    "840.0",
+    "1720.1",
+    "414"
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "swiss",
+   "Code": "482",
+   "Name": "Parmesan cheese",
+   "Holds": [
+    "31.4",
+    "31",
+    "20.6",
+    "30.5",
+    "trace",
+    "1.6",
+    "650",
+    "1340",
+    "1670",
+    "401"
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "foundation",
+   "Code": "2259795",
+   "Name": "Cheese, parmesan, grated, refrigerated",
+   "Holds": [
+    "30.8",
+    "29.5",
+    "17.2",
+    "30.1",
+    "4.33",
+    "",
+    "1050.0",
+    "950",
+    "",
+    ""
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "foundation",
+   "Code": "325036",
+   "Name": "Cheese, parmesan, grated",
+   "Holds": [
+    "22.8",
+    "28.0",
+    "15.5",
+    "29.6",
+    "12.4",
+    "",
+    "1750.0",
+    "884",
+    "1760.0",
+    "421"
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "sr-legacy",
+   "Code": "170848",
+   "Name": "Cheese, parmesan, hard",
+   "Holds": [
+    "30",
+    "25",
+    "14.85",
+    "35.75",
+    "3.22",
+    "",
+    "1175",
+    "1184",
+    "1641",
+    "392"
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "sr-legacy",
+   "Code": "171247",
+   "Name": "Cheese, parmesan, grated",
+   "Holds": [
+    "22.65",
+    "27.84",
+    "15.371",
+    "28.42",
+    "13.91",
+    "",
+    "1804",
+    "853",
+    "1757",
+    "420"
+   ]
+  },
+  {
+   "Cheese": "parmigiano-reggiano",
+   "Table": "sr-legacy",
+   "Code": "173431",
+   "Name": "Cheese, parmesan, shredded",
+   "Holds": [
+    "25",
+    "27.34",
+    "17.37",
+    "37.86",
+    "3.41",
+    "",
+    "1696",
+    "1253",
+    "1737",
+    "415"
+   ]
+  },
+  {
+   "Cheese": "pelardon",
+   "Table": "ciqual",
+   "Code": "12831",
+   "Name": "Pélardon cheese, from goat's milk",
+   "Holds": [
+    "43.6",
+    "27.8",
+    "18.6",
+    "23.8",
+    "0",
+    "1.43",
+    "572",
+    "147",
+    "1420",
+    "343"
+   ]
+  },
+  {
+   "Cheese": "petit-suisse",
+   "Table": "ciqual",
+   "Code": "19663",
+   "Name": "Fresh cream cheese, petit-suisse type, plain, 0% fat",
+   "Holds": [
+    "84.3",
+    "0.1",
+    "<0.1",
+    "9.9",
+    "4.2",
+    "0.14",
+    "44.8",
+    "127",
+    "240",
+    "56.5"
+   ]
+  },
+  {
+   "Cheese": "petit-suisse",
+   "Table": "ciqual",
+   "Code": "19664",
+   "Name": "Fresh cream cheese, petit-suisse type, plain, around 4% fat",
+   "Holds": [
+    "81.6",
+    "3.9",
+    "2.66",
+    "9.71",
+    "3.11",
+    "0.095",
+    "33",
+    "103",
+    "369",
+    "88"
+   ]
+  },
+  {
+   "Cheese": "petit-suisse",
+   "Table": "ciqual",
+   "Code": "19666",
+   "Name": "Fresh cream cheese, petit-suisse type, plain, around 10% fat",
+   "Holds": [
+    "76.2",
+    "9.89",
+    "6.55",
+    "9.19",
+    "2.61",
+    "0.075",
+    "30",
+    "105",
+    "572",
+    "137"
+   ]
+  },
+  {
+   "Cheese": "picodon",
+   "Table": "ciqual",
+   "Code": "12836",
+   "Name": "Picodon cheese, from goat's milk",
+   "Holds": [
+    "49.4",
+    "25.6",
+    "19",
+    "19.9",
+    "1",
+    "1.27",
+    "530",
+    "126",
+    "1300",
+    "313"
+   ]
+  },
+  {
+   "Cheese": "pont-leveque",
+   "Table": "ciqual",
+   "Code": "12042",
+   "Name": "Pont l'Evêque cheese, from cow's milk",
+   "Holds": [
+    "47.9",
+    "26.2",
+    "18.2",
+    "22.7",
+    "trace",
+    "1.3",
+    "520",
+    "660",
+    "1350",
+    "326"
+   ]
+  },
+  {
+   "Cheese": "port-salut",
+   "Table": "cofid",
+   "Code": "12-492",
+   "Name": "Cheese, Port Salut, St Paulin type",
+   "Holds": [
+    "46.7",
+    "25.7",
+    "18.06",
+    "25.5",
+    "trace",
+    "",
+    "699",
+    "609",
+    "1384",
+    "333"
+   ]
+  },
+  {
+   "Cheese": "port-salut",
+   "Table": "matvaretabellen",
+   "Code": "01.046",
+   "Name": "Cheese, semi-hard, Port Salut",
+   "Holds": [
+    "51.0",
+    "25.0",
+    "15.8",
+    "24.0",
+    "0.0",
+    "1.5",
+    "600.0",
+    "720.0",
+    "1333.0",
+    "321"
+   ]
+  },
+  {
+   "Cheese": "port-salut",
+   "Table": "sr-legacy",
+   "Code": "170849",
+   "Name": "Cheese, port de salut",
+   "Holds": [
+    "45.45",
+    "28.2",
+    "16.691",
+    "23.78",
+    "0.57",
+    "",
+    "534",
+    "650",
+    "1471",
+    "352"
+   ]
+  },
+  {
+   "Cheese": "pouligny-saint-pierre",
+   "Table": "ciqual",
+   "Code": "12839",
+   "Name": "Pouligny Saint-Pierre cheese, from goat's milk",
+   "Holds": [
+    "52.7",
+    "23.5",
+    "16.7",
+    "17.6",
+    "1.38",
+    "1.43",
+    "432",
+    "100",
+    "1190",
+    "286"
+   ]
+  },
+  {
+   "Cheese": "provolone",
+   "Table": "bls",
+   "Code": "M313600",
+   "Name": "Provolone cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "34.9",
+    "31.98",
+    "21.109",
+    "26.08",
+    "0",
+    "2.075",
+    "830",
+    "811",
+    "1651",
+    "398"
+   ]
+  },
+  {
+   "Cheese": "provolone",
+   "Table": "cnf",
+   "Code": "42",
+   "Name": "Cheese, provolone",
+   "Holds": [
+    "43.850000000",
+    "23.711000000",
+    "15.472000000",
+    "24.680000000",
+    "4.090000000",
+    "",
+    "623.000000000",
+    "766.000000000",
+    "1380.000000000",
+    "330.000000000"
+   ]
+  },
+  {
+   "Cheese": "provolone",
+   "Table": "ciqual",
+   "Code": "12716",
+   "Name": "Provolone cheese, from cow's milk",
+   "Holds": [
+    "41",
+    "26.6",
+    "17.1",
+    "25.6",
+    "0",
+    "2.19",
+    "876",
+    "756",
+    "1410",
+    "340"
+   ]
+  },
+  {
+   "Cheese": "provolone",
+   "Table": "foundation",
+   "Code": "2647440",
+   "Name": "Cheese, provolone, sliced",
+   "Holds": [
+    "42.3",
+    "28.1",
+    "16.2",
+    "23.5",
+    "2.45",
+    "",
+    "601",
+    "749",
+    "",
+    ""
+   ]
+  },
+  {
+   "Cheese": "provolone",
+   "Table": "sr-legacy",
+   "Code": "170850",
+   "Name": "Cheese, provolone",
+   "Holds": [
+    "40.95",
+    "26.62",
+    "17.078",
+    "25.58",
+    "2.14",
+    "",
+    "727",
+    "756",
+    "1471",
+    "351"
+   ]
+  },
+  {
+   "Cheese": "pultost",
+   "Table": "matvaretabellen",
+   "Code": "01.047",
+   "Name": "Cheese, fermented skimmed milk, granular, caraway spiced, Pultost, Løiten",
+   "Holds": [
+    "69.0",
+    "0.7",
+    "0.4",
+    "30.0",
+    "0.0",
+    "2.0",
+    "800.0",
+    "110.0",
+    "536.0",
+    "126"
+   ]
+  },
+  {
+   "Cheese": "pultost",
+   "Table": "matvaretabellen",
+   "Code": "01.250",
+   "Name": "Cheese, fermented skimmed milk, granular, caraway spiced, Pultost, Hedemark",
+   "Holds": [
+    "59.0",
+    "1.0",
+    "0.6",
+    "40.0",
+    "0.0",
+    "2.3",
+    "900.0",
+    "180.0",
+    "717.0",
+    "169"
+   ]
+  },
+  {
+   "Cheese": "quark",
+   "Table": "bls",
+   "Code": "M713100",
+   "Name": "Quark < 10 % fat in dry matter",
+   "Holds": [
+    "81.6",
+    "0.18",
+    "0.114",
+    "11.85",
+    "3.68",
+    "0.084",
+    "33.6",
+    "132",
+    "282",
+    "66"
+   ]
+  },
+  {
+   "Cheese": "quark",
+   "Table": "bls",
+   "Code": "M713200",
+   "Name": "Quark 10 % fat in dry matter",
+   "Holds": [
+    "80.5",
+    "2",
+    "1.04",
+    "11.6",
+    "4.1",
+    "0.1",
+    "40",
+    "120",
+    "353",
+    "84"
+   ]
+  },
+  {
+   "Cheese": "quark",
+   "Table": "bls",
+   "Code": "M713300",
+   "Name": "Quark 20 % fat in dry matter",
+   "Holds": [
+    "78",
+    "5.1",
+    "2.762",
+    "12.245",
+    "3.04",
+    "0.088",
+    "35",
+    "85",
+    "460",
+    "110"
+   ]
+  },
+  {
+   "Cheese": "quark",
+   "Table": "bls",
+   "Code": "M713500",
+   "Name": "Quark 40 % fat in dry matter",
+   "Holds": [
+    "73.5",
+    "11.4",
+    "6.173",
+    "10.874",
+    "2.6",
+    "0.085",
+    "34",
+    "95",
+    "662",
+    "159"
+   ]
+  },
+  {
+   "Cheese": "quark",
+   "Table": "bls",
+   "Code": "M713700",
+   "Name": "Quark 50 % fat in dry matter",
+   "Holds": [
+    "72",
+    "14.5",
+    "7.5",
+    "8.3",
+    "2.9",
+    "0.1",
+    "40",
+    "110",
+    "739",
+    "178"
+   ]
+  },
+  {
+   "Cheese": "quark",
+   "Table": "cofid",
+   "Code": "12-174",
+   "Name": "Cheese, Quark",
+   "Holds": [
+    "80.4",
+    "trace",
+    "trace",
+    "14.6",
+    "4.0",
+    "",
+    "45",
+    "120",
+    "313",
+    "74"
+   ]
+  },
+  {
+   "Cheese": "quark",
+   "Table": "frida",
+   "Code": "307",
+   "Name": "Cheese, Quark, 5 % fidm.",
+   "Holds": [
+    "85",
+    "0.3",
+    "0.1935",
+    "9.14466666666667",
+    "3.942",
+    "",
+    "33.6666666666667",
+    "121",
+    "244.623333333333",
+    "57.5966666666667"
+   ]
+  },
+  {
+   "Cheese": "quark",
+   "Table": "matvaretabellen",
+   "Code": "01.036",
+   "Name": "Quark, 1 % fat",
+   "Holds": [
+    "85.0",
+    "1.0",
+    "0.6",
+    "10.0",
+    "4.3",
+    "0.1",
+    "34.0",
+    "125.0",
+    "280.0",
+    "66"
+   ]
+  },
+  {
+   "Cheese": "quark",
+   "Table": "matvaretabellen",
+   "Code": "01.226",
+   "Name": "Quark, 7 % fat",
+   "Holds": [
+    "82.0",
+    "7.1",
+    "4.5",
+    "7.0",
+    "4.0",
+    "0.1",
+    "34.0",
+    "133.0",
+    "450.0",
+    "108"
+   ]
+  },
+  {
+   "Cheese": "queso-blanco",
+   "Table": "sr-legacy",
+   "Code": "172224",
+   "Name": "Cheese, white, queso blanco",
+   "Holds": [
+    "48.7",
+    "24.31",
+    "13.661",
+    "20.38",
+    "2.53",
+    "",
+    "704",
+    "690",
+    "1299",
+    "310"
+   ]
+  },
+  {
+   "Cheese": "raclette-du-valais",
+   "Table": "swiss",
+   "Code": "532",
+   "Name": "Raclette cheese",
+   "Holds": [
+    "41.4",
+    "27.9",
+    "16.7",
+    "25.9",
+    "0",
+    "1.8",
+    "730",
+    "670",
+    "1470",
+    "355"
+   ]
+  },
+  {
+   "Cheese": "raclette-du-valais",
+   "Table": "bls",
+   "Code": "M307700",
+   "Name": "Raclette cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "45",
+    "27.5",
+    "17.9",
+    "22.8",
+    "0",
+    "1.595",
+    "638",
+    "690",
+    "1421",
+    "342"
+   ]
+  },
+  {
+   "Cheese": "raclette-du-valais",
+   "Table": "ciqual",
+   "Code": "12749",
+   "Name": "Raclette cheese, from cow's milk",
+   "Holds": [
+    "44.7",
+    "27.5",
+    "18.5",
+    "23.4",
+    "trace",
+    "1.69",
+    "676",
+    "658",
+    "1420",
+    "342"
+   ]
+  },
+  {
+   "Cheese": "raclette-du-valais",
+   "Table": "matvaretabellen",
+   "Code": "01.267",
+   "Name": "Cheese, Raclette",
+   "Holds": [
+    "46.0",
+    "27.9",
+    "16.7",
+    "26.4",
+    "0.0",
+    "1.8",
+    "728.0",
+    "671.0",
+    "1481.1",
+    "357"
+   ]
+  },
+  {
+   "Cheese": "reblochon",
+   "Table": "ciqual",
+   "Code": "12045",
+   "Name": "Reblochon cheese, from cow's milk",
+   "Holds": [
+    "49.1",
+    "26.9",
+    "19",
+    "20.3",
+    "trace",
+    "1.38",
+    "509",
+    "471",
+    "1330",
+    "322"
+   ]
+  },
+  {
+   "Cheese": "reblochon",
+   "Table": "swiss",
+   "Code": "533",
+   "Name": "Reblochon cheese",
+   "Holds": [
+    "51.7",
+    "25.2",
+    "15.1",
+    "19.9",
+    "0",
+    "2",
+    "800",
+    "390",
+    "1270",
+    "307"
+   ]
+  },
+  {
+   "Cheese": "red-leicester",
+   "Table": "cofid",
+   "Code": "12-485",
+   "Name": "Cheese, Red Leicester",
+   "Holds": [
+    "37.5",
+    "33.6",
+    "21.10",
+    "25.0",
+    "0.1",
+    "",
+    "665",
+    "723",
+    "1670",
+    "403"
+   ]
+  },
+  {
+   "Cheese": "red-windsor",
+   "Table": "cofid",
+   "Code": "12-175",
+   "Name": "Cheese, Red Windsor",
+   "Holds": [
+    "37.3",
+    "33.7",
+    "21.10",
+    "24.4",
+    "trace",
+    "",
+    "690",
+    "690",
+    "1662",
+    "401"
+   ]
+  },
+  {
+   "Cheese": "ricotta",
+   "Table": "afcd",
+   "Code": "F002488",
+   "Name": "Cheese, ricotta",
+   "Holds": [
+    "75.2",
+    "11",
+    "7.2",
+    "10.4",
+    "2.7",
+    "",
+    "170",
+    "170",
+    "636",
+    ""
+   ]
+  },
+  {
+   "Cheese": "ricotta",
+   "Table": "bls",
+   "Code": "M741600",
+   "Name": "Ricotta min. 45 % fat in dry matter",
+   "Holds": [
+    "73.2",
+    "12.3",
+    "8.159",
+    "8.58",
+    "3.43",
+    "0.462",
+    "185",
+    "216",
+    "662",
+    "159"
+   ]
+  },
+  {
+   "Cheese": "ricotta",
+   "Table": "cnf",
+   "Code": "43",
+   "Name": "Cheese, ricotta",
+   "Holds": [
+    "68.210000000",
+    "14.407000000",
+    "9.506000000",
+    "9.830000000",
+    "6.370000000",
+    "",
+    "145.000000000",
+    "243.000000000",
+    "807.000000000",
+    "193.000000000"
+   ]
+  },
+  {
+   "Cheese": "ricotta",
+   "Table": "ciqual",
+   "Code": "19585",
+   "Name": "Ricotta cheese, from cow's milk",
+   "Holds": [
+    "71.7",
+    "10.7",
+    "7.38",
+    "8.13",
+    "4.09",
+    "0.27",
+    "82",
+    "314",
+    "",
+    ""
+   ]
+  },
+  {
+   "Cheese": "ricotta",
+   "Table": "cofid",
+   "Code": "12-176",
+   "Name": "Cheese, Ricotta",
+   "Holds": [
+    "72.1",
+    "11.0",
+    "6.90",
+    "9.4",
+    "2.0",
+    "",
+    "100",
+    "240",
+    "599",
+    "144"
+   ]
+  },
+  {
+   "Cheese": "ricotta",
+   "Table": "livsmedelsverket",
+   "Code": "7022",
+   "Name": "Ricotta cheese approx. 10% fat",
+   "Holds": [
+    "75.7",
+    "10.9",
+    "6.5",
+    "10.2",
+    "2.0",
+    "0.2",
+    "78",
+    "295",
+    "611",
+    "146"
+   ]
+  },
+  {
+   "Cheese": "ricotta",
+   "Table": "matvaretabellen",
+   "Code": "01.266",
+   "Name": "Cheese, Ricotta",
+   "Holds": [
+    "82.0",
+    "10.2",
+    "6.4",
+    "7.5",
+    "0.8",
+    "0.3",
+    "110.0",
+    "206.0",
+    "519.0",
+    "125"
+   ]
+  },
+  {
+   "Cheese": "ricotta",
+   "Table": "foundation",
+   "Code": "746766",
+   "Name": "Cheese, ricotta, whole milk",
+   "Holds": [
+    "72.9",
+    "11.0",
+    "6.97",
+    "7.81",
+    "6.86",
+    "",
+    "105",
+    "224",
+    "657",
+    "157"
+   ]
+  },
+  {
+   "Cheese": "ricotta",
+   "Table": "sr-legacy",
+   "Code": "170851",
+   "Name": "Cheese, ricotta, whole milk",
+   "Holds": [
+    "73.69",
+    "10.18",
+    "6.42",
+    "7.54",
+    "7.27",
+    "",
+    "110",
+    "206",
+    "627",
+    "150"
+   ]
+  },
+  {
+   "Cheese": "ricotta",
+   "Table": "sr-legacy",
+   "Code": "171248",
+   "Name": "Cheese, ricotta, part skim milk",
+   "Holds": [
+    "74.41",
+    "7.91",
+    "4.927",
+    "11.39",
+    "5.14",
+    "",
+    "99",
+    "272",
+    "578",
+    "138"
+   ]
+  },
+  {
+   "Cheese": "rocamadour",
+   "Table": "ciqual",
+   "Code": "12847",
+   "Name": "Rocamadour cheese, from goat's milk",
+   "Holds": [
+    "57.2",
+    "22.2",
+    "17",
+    "18.1",
+    "0.93",
+    "1.14",
+    "373",
+    "102",
+    "1140",
+    "274"
+   ]
+  },
+  {
+   "Cheese": "roquefort",
+   "Table": "ciqual",
+   "Code": "12500",
+   "Name": "Roquefort cheese, from ewe's milk",
+   "Holds": [
+    "41.9",
+    "33.9",
+    "24.9",
+    "19.5",
+    "trace",
+    "3.22",
+    "1290",
+    "660",
+    "1590",
+    "384"
+   ]
+  },
+  {
+   "Cheese": "roquefort",
+   "Table": "cofid",
+   "Code": "12-177",
+   "Name": "Cheese, Roquefort",
+   "Holds": [
+    "41.3",
+    "32.9",
+    "20.70",
+    "19.7",
+    "trace",
+    "",
+    "1670",
+    "530",
+    "1552",
+    "375"
+   ]
+  },
+  {
+   "Cheese": "roquefort",
+   "Table": "matvaretabellen",
+   "Code": "01.264",
+   "Name": "Cheese, blue mold, Roquefort",
+   "Holds": [
+    "50.0",
+    "31.0",
+    "20.2",
+    "19.0",
+    "0.0",
+    "4.0",
+    "1600.0",
+    "608.0",
+    "1470.0",
+    "355"
+   ]
+  },
+  {
+   "Cheese": "roquefort",
+   "Table": "swiss",
+   "Code": "484",
+   "Name": "Roquefort cheese",
+   "Holds": [
+    "41.9",
+    "33.9",
+    "24.9",
+    "19.2",
+    "0",
+    "3.2",
+    "1290",
+    "660",
+    "1580",
+    "382"
+   ]
+  },
+  {
+   "Cheese": "roquefort",
+   "Table": "sr-legacy",
+   "Code": "171250",
+   "Name": "Cheese, roquefort",
+   "Holds": [
+    "39.38",
+    "30.64",
+    "19.263",
+    "21.54",
+    "2",
+    "",
+    "1809",
+    "662",
+    "1544",
+    "369"
+   ]
+  },
+  {
+   "Cheese": "sage-derby",
+   "Table": "cofid",
+   "Code": "12-178",
+   "Name": "Cheese, Sage Derby",
+   "Holds": [
+    "38.0",
+    "33.9",
+    "21.20",
+    "24.2",
+    "0.1",
+    "",
+    "600",
+    "610",
+    "1667",
+    "402"
+   ]
+  },
+  {
+   "Cheese": "saint-felicien",
+   "Table": "ciqual",
+   "Code": "12052",
+   "Name": "Saint-Felicien cheese, from cow's milk",
+   "Holds": [
+    "58.6",
+    "25.2",
+    "18",
+    "13.4",
+    "trace",
+    "1.28",
+    "511",
+    "110",
+    "1160",
+    "281"
+   ]
+  },
+  {
+   "Cheese": "saint-marcellin",
+   "Table": "ciqual",
+   "Code": "12049",
+   "Name": "Saint-Marcellin cheese, from cow's milk",
+   "Holds": [
+    "58.3",
+    "24.3",
+    "18.1",
+    "15.1",
+    "trace",
+    "1.08",
+    "433",
+    "140",
+    "1160",
+    "280"
+   ]
+  },
+  {
+   "Cheese": "saint-nectaire",
+   "Table": "ciqual",
+   "Code": "12752",
+   "Name": "Saint-Nectaire cheese, from cow's milk",
+   "Holds": [
+    "44.6",
+    "27.5",
+    "18",
+    "23.5",
+    "0.5",
+    "1.8",
+    "620",
+    "540",
+    "1420",
+    "342"
+   ]
+  },
+  {
+   "Cheese": "saint-paulin",
+   "Table": "ciqual",
+   "Code": "12755",
+   "Name": "Saint-Paulin, firm cheese, from cow's milk (semi-hard cheese)",
+   "Holds": [
+    "47.5",
+    "26.4",
+    "17.9",
+    "22.3",
+    "trace",
+    "1.61",
+    "642",
+    "600",
+    "1360",
+    "327"
+   ]
+  },
+  {
+   "Cheese": "saint-paulin",
+   "Table": "swiss",
+   "Code": "570",
+   "Name": "St. Paulin cheese",
+   "Holds": [
+    "47.5",
+    "26.4",
+    "17.9",
+    "21.8",
+    "0",
+    "1.6",
+    "640",
+    "600",
+    "1350",
+    "325"
+   ]
+  },
+  {
+   "Cheese": "salers",
+   "Table": "ciqual",
+   "Code": "12725",
+   "Name": "Salers cheese, from cow's milk",
+   "Holds": [
+    "38.6",
+    "31.4",
+    "20",
+    "25.9",
+    "0",
+    "2.19",
+    "875",
+    "680",
+    "1610",
+    "388"
+   ]
+  },
+  {
+   "Cheese": "samso",
+   "Table": "frida",
+   "Code": "1318",
+   "Name": "Cheese, firm, Samsoe, 30 % fidm.",
+   "Holds": [
+    "48.4422608695652",
+    "17.1828695652174",
+    "11.1247984485801",
+    "30.10084",
+    "0.974029565217392",
+    "",
+    "617",
+    "1050",
+    "1164.03895652174",
+    "278.945304347826"
+   ]
+  },
+  {
+   "Cheese": "samso",
+   "Table": "frida",
+   "Code": "209",
+   "Name": "Cheese, firm, Samsoe, 45 % fidm.",
+   "Holds": [
+    "41.2",
+    "27.9",
+    "18.050073161486",
+    "26.79",
+    "0",
+    "",
+    "556",
+    "970",
+    "1503.46",
+    "361.89"
+   ]
+  },
+  {
+   "Cheese": "sbrinz",
+   "Table": "swiss",
+   "Code": "552",
+   "Name": "Sbrinz",
+   "Holds": [
+    "31.9",
+    "33.2",
+    "19.9",
+    "28",
+    "0",
+    "1.8",
+    "710",
+    "1030",
+    "1700",
+    "411"
+   ]
+  },
+  {
+   "Cheese": "schabziger",
+   "Table": "swiss",
+   "Code": "507",
+   "Name": "Schabziger (Swiss green cheese)",
+   "Holds": [
+    "58.3",
+    "0.5",
+    "0.3",
+    "31.6",
+    "trace",
+    "4.3",
+    "1740",
+    "860",
+    "557",
+    "131"
+   ]
+  },
+  {
+   "Cheese": "selles-sur-cher",
+   "Table": "ciqual",
+   "Code": "12845",
+   "Name": "Selles-sur-Cher cheese, from goat's milk",
+   "Holds": [
+    "53.1",
+    "23.5",
+    "17.5",
+    "18.8",
+    "1.17",
+    "1.47",
+    "562",
+    "161",
+    "1200",
+    "289"
+   ]
+  },
+  {
+   "Cheese": "stilton",
+   "Table": "cofid",
+   "Code": "12-181",
+   "Name": "Cheese, Stilton, white",
+   "Holds": [
+    "45.8",
+    "31.3",
+    "19.60",
+    "19.9",
+    "0.1",
+    "",
+    "770",
+    "250",
+    "1498",
+    "362"
+   ]
+  },
+  {
+   "Cheese": "stilton",
+   "Table": "cofid",
+   "Code": "12-367",
+   "Name": "Cheese, Stilton, blue",
+   "Holds": [
+    "38.0",
+    "35.0",
+    "23.02",
+    "23.7",
+    "0.1",
+    "",
+    "788",
+    "326",
+    "1698",
+    "410"
+   ]
+  },
+  {
+   "Cheese": "stilton",
+   "Table": "matvaretabellen",
+   "Code": "01.265",
+   "Name": "Cheese, Stilton, blue",
+   "Holds": [
+    "41.0",
+    "35.0",
+    "23.0",
+    "23.7",
+    "0.1",
+    "2.0",
+    "788.0",
+    "326.0",
+    "1699.6",
+    "410"
+   ]
+  },
+  {
+   "Cheese": "swiss-cheese-north-america",
+   "Table": "foundation",
+   "Code": "746767",
+   "Name": "Cheese, swiss",
+   "Holds": [
+    "37.6",
+    "31.0",
+    "18.2",
+    "27.0",
+    "1.44",
+    "",
+    "185",
+    "890",
+    "1640.0",
+    "393"
+   ]
+  },
+  {
+   "Cheese": "swiss-cheese-north-america",
+   "Table": "sr-legacy",
+   "Code": "171251",
+   "Name": "Cheese, swiss",
+   "Holds": [
+    "37.63",
+    "30.99",
+    "18.227",
+    "26.96",
+    "1.44",
+    "",
+    "187",
+    "890",
+    "1645",
+    "393"
+   ]
+  },
+  {
+   "Cheese": "tete-de-moine",
+   "Table": "swiss",
+   "Code": "495",
+   "Name": "Tête de Moine",
+   "Holds": [
+    "35.2",
+    "35.5",
+    "21.3",
+    "24.2",
+    "0",
+    "2.3",
+    "930",
+    "700",
+    "1720",
+    "416"
+   ]
+  },
+  {
+   "Cheese": "tilsit",
+   "Table": "bls",
+   "Code": "M403400",
+   "Name": "Tilsit cheese min. 30 % fat in dry matter",
+   "Holds": [
+    "46.2",
+    "17.2",
+    "10.606",
+    "28.7",
+    "0.049",
+    "1.432",
+    "573",
+    "990",
+    "1137",
+    "273"
+   ]
+  },
+  {
+   "Cheese": "tilsit",
+   "Table": "bls",
+   "Code": "M403500",
+   "Name": "Tilsit cheese min. 40 % fat in dry matter",
+   "Holds": [
+    "48",
+    "22.3",
+    "11.7",
+    "24.8",
+    "0",
+    "1.5",
+    "600",
+    "800",
+    "1258",
+    "303"
+   ]
+  },
+  {
+   "Cheese": "tilsit",
+   "Table": "bls",
+   "Code": "M403600",
+   "Name": "Tilsit cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "38.02",
+    "27.7",
+    "17.1",
+    "25.764",
+    "0.025",
+    "1.74",
+    "696",
+    "840",
+    "1475",
+    "355"
+   ]
+  },
+  {
+   "Cheese": "tilsit",
+   "Table": "bls",
+   "Code": "M403700",
+   "Name": "Tilsit cheese min. 50 % fat in dry matter",
+   "Holds": [
+    "44",
+    "29.6",
+    "15.5",
+    "22.3",
+    "0",
+    "1.5",
+    "600",
+    "700",
+    "1487",
+    "359"
+   ]
+  },
+  {
+   "Cheese": "tilsit",
+   "Table": "bls",
+   "Code": "M403800",
+   "Name": "Tilsit cheese min. 60 % fat in dry matter",
+   "Holds": [
+    "40",
+    "37.8",
+    "19.7",
+    "19",
+    "0",
+    "1.5",
+    "600",
+    "600",
+    "1735",
+    "419"
+   ]
+  },
+  {
+   "Cheese": "tilsit",
+   "Table": "swiss",
+   "Code": "556",
+   "Name": "Tilsiter, pasteurized milk, at least 45% fidm",
+   "Holds": [
+    "42",
+    "28",
+    "16.8",
+    "24.1",
+    "0",
+    "1.4",
+    "550",
+    "840",
+    "1450",
+    "348"
+   ]
+  },
+  {
+   "Cheese": "tilsit",
+   "Table": "swiss",
+   "Code": "557",
+   "Name": "Tilsiter, raw milk, at least 45% fidm",
+   "Holds": [
+    "39.6",
+    "30.2",
+    "18.1",
+    "25.6",
+    "0",
+    "1.7",
+    "690",
+    "900",
+    "1550",
+    "374"
+   ]
+  },
+  {
+   "Cheese": "tilsit",
+   "Table": "sr-legacy",
+   "Code": "170852",
+   "Name": "Cheese, tilsit",
+   "Holds": [
+    "42.86",
+    "25.98",
+    "16.775",
+    "24.41",
+    "1.88",
+    "",
+    "753",
+    "700",
+    "1422",
+    "340"
+   ]
+  },
+  {
+   "Cheese": "tomme",
+   "Table": "ciqual",
+   "Code": "12758",
+   "Name": "Tomme cheese, from cow's milk",
+   "Holds": [
+    "42.3",
+    "29.4",
+    "19.4",
+    "21.6",
+    "3.37",
+    "1.28",
+    "510",
+    "953",
+    "1510",
+    "364"
+   ]
+  },
+  {
+   "Cheese": "tomme",
+   "Table": "ciqual",
+   "Code": "12763",
+   "Name": "Tomme cheese (PDO) from the French Bauges mountains, from cow's milk",
+   "Holds": [
+    "39.5",
+    "30.8",
+    "19",
+    "26.6",
+    "0",
+    "1.15",
+    "459",
+    "",
+    "1580",
+    "381"
+   ]
+  },
+  {
+   "Cheese": "tomme",
+   "Table": "ciqual",
+   "Code": "12771",
+   "Name": "Tomme cheese, from cow's milk, from Savoy",
+   "Holds": [
+    "42.5",
+    "29.2",
+    "20.8",
+    "23.5",
+    "0.97",
+    "1.31",
+    "547",
+    "600",
+    "1500",
+    "361"
+   ]
+  },
+  {
+   "Cheese": "tomme",
+   "Table": "swiss",
+   "Code": "615",
+   "Name": "Tomme cheese",
+   "Holds": [
+    "55",
+    "22.5",
+    "13.5",
+    "20.3",
+    "0",
+    "1.8",
+    "720",
+    "290",
+    "1180",
+    "284"
+   ]
+  },
+  {
+   "Cheese": "trappista",
+   "Table": "bls",
+   "Code": "M505600",
+   "Name": "Trappista cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "44",
+    "26.8",
+    "14",
+    "25.1",
+    "0.01",
+    "1.5",
+    "600",
+    "750",
+    "1434",
+    "345"
+   ]
+  },
+  {
+   "Cheese": "trappista",
+   "Table": "bls",
+   "Code": "M505700",
+   "Name": "Trappista cheese min. 50 % fat in dry matter",
+   "Holds": [
+    "42",
+    "30.7",
+    "16.1",
+    "23.5",
+    "0.01",
+    "1.5",
+    "600",
+    "700",
+    "1551",
+    "374"
+   ]
+  },
+  {
+   "Cheese": "vacherin-fribourgeois",
+   "Table": "swiss",
+   "Code": "536",
+   "Name": "Vacherin Fribourgeois",
+   "Holds": [
+    "42.3",
+    "30.4",
+    "18.2",
+    "23.5",
+    "0",
+    "1.5",
+    "600",
+    "640",
+    "1520",
+    "368"
+   ]
+  },
+  {
+   "Cheese": "vacherin-mont-dor",
+   "Table": "ciqual",
+   "Code": "12051",
+   "Name": "Vacherin cheese or Mont d'or cheese, from cow's milk",
+   "Holds": [
+    "52.9",
+    "24.6",
+    "17",
+    "17.9",
+    "0.54",
+    "1.43",
+    "486",
+    "491",
+    "1210",
+    "293"
+   ]
+  },
+  {
+   "Cheese": "vacherin-mont-dor",
+   "Table": "swiss",
+   "Code": "534",
+   "Name": "Vacherin Mont d'or",
+   "Holds": [
+    "56.8",
+    "23.2",
+    "13.9",
+    "17.2",
+    "0",
+    "1.7",
+    "690",
+    "430",
+    "1150",
+    "278"
+   ]
+  },
+  {
+   "Cheese": "valencay",
+   "Table": "ciqual",
+   "Code": "12848",
+   "Name": "Valençay cheese, from goat's milk",
+   "Holds": [
+    "51.8",
+    "24.3",
+    "17.7",
+    "18.9",
+    "0.64",
+    "1.42",
+    "509",
+    "120",
+    "1220",
+    "295"
+   ]
+  },
+  {
+   "Cheese": "weisslacker",
+   "Table": "bls",
+   "Code": "M504500",
+   "Name": "Weisslacker cheese min. 40 % fat in dry matter",
+   "Holds": [
+    "52",
+    "19.7",
+    "10.4",
+    "21.8",
+    "0.01",
+    "3.5",
+    "1400",
+    "400",
+    "1115",
+    "268"
+   ]
+  },
+  {
+   "Cheese": "weisslacker",
+   "Table": "bls",
+   "Code": "M504600",
+   "Name": "Weisslacker cheese min. 45 % fat in dry matter",
+   "Holds": [
+    "50",
+    "23",
+    "12",
+    "20.8",
+    "0.01",
+    "3.5",
+    "1400",
+    "400",
+    "1220",
+    "294"
+   ]
+  },
+  {
+   "Cheese": "weisslacker",
+   "Table": "bls",
+   "Code": "M504700",
+   "Name": "Weisslacker cheese min. 50 % fat in dry matter",
+   "Holds": [
+    "48",
+    "27",
+    "14.1",
+    "20",
+    "0.01",
+    "3.5",
+    "1400",
+    "400",
+    "1355",
+    "327"
+   ]
+  },
+  {
+   "Cheese": "wensleydale",
+   "Table": "cofid",
+   "Code": "12-489",
+   "Name": "Cheese, Wensleydale",
+   "Holds": [
+    "41.6",
+    "31.8",
+    "19.70",
+    "23.7",
+    "0.1",
+    "",
+    "440",
+    "560",
+    "1581",
+    "381"
+   ]
+  }
+ ]
+}

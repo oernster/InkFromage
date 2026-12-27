@@ -12,6 +12,7 @@ import (
 type scale struct {
 	from, to, step float64
 	powers, logged bool // logged is for values that are themselves the powers
+	cold           bool // that there may be less than nought
 }
 
 // inPowers starts the unit of values that are themselves powers of ten.
@@ -50,7 +51,7 @@ func round(step float64) float64 {
 
 // scaleOf is the one that the values of lines go by with what they may be out by.
 func scaleOf(lines []making.Line, nought bool) scale {
-	s := scale{powers: countsMicrobes(lines[0].Unit), logged: strings.HasPrefix(lines[0].Unit, inPowers)}
+	s := scale{powers: countsMicrobes(lines[0].Unit), logged: strings.HasPrefix(lines[0].Unit, inPowers), cold: lines[0].Unit == degrees}
 	low, high := math.Inf(1), math.Inf(-1)
 	for _, l := range lines {
 		for _, p := range l.Points {
@@ -75,10 +76,21 @@ func (s scale) count(v float64) float64 {
 	return v
 }
 
-// reach is what a value lies between by what its paper gives after ±.
+// degrees is the unit of what may be less than nought.
+const degrees = "°C"
+
+// reach is what a value lies between by what its paper gives after ± or as the least and the
+// most. There is never less than none of a thing, however much its amounts differ.
 func (s scale) reach(p making.Point) (low, high float64) {
-	_, by, _ := p.Give()
-	return s.count(p.Value - by), s.count(p.Value + by)
+	low, high, ranges := p.Between()
+	if !ranges {
+		_, by, _ := p.Give()
+		low, high = p.Value-by, p.Value+by
+	}
+	if !s.cold {
+		low = max(low, min(p.Value, 0))
+	}
+	return s.count(low), s.count(high)
 }
 
 // part is how far along the scale a value is, from 0 to 1.

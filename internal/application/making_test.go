@@ -128,6 +128,14 @@ func TestTheChartOfTheEyes(t *testing.T) {
 	same(t, "the end of the other", g.Across[len(g.Across)-1].Label, "50 days")
 }
 
+// FR-093: a mean stands with the least and the most its paper prints beside it.
+func TestAMeanWithItsRange(t *testing.T) {
+	t.Parallel()
+	milk := at("stretching").TheStep().Graph.Lines[0].Points[0]
+	same(t, "the milk", milk.Digits+", "+milk.Range, "69.3, 60.0 to 73.0")
+	same(t, "it lies between them", milk.Low < milk.Value && milk.Value < milk.High, true)
+}
+
 // FR-053: every value drawn is one a paper prints for the step, on its scale; what is held is
 // all drawn. A step with no chart shows none and says one kind.
 func TestEveryPointHasItsSource(t *testing.T) {
@@ -286,4 +294,16 @@ func TestAStepOfAnotherShape(t *testing.T) {
 		d.NextChart()
 	}
 	same(t, "the scales", strings.Join(scales, "; "), "5.0 to 6.0; 7.0 to 8.0; -30 to 0; 1 to 1M; 0.0004 to 0.0009")
+}
+
+// A step with no chart shows its words alone and credits them alone.
+func TestAStepWithNoChart(t *testing.T) {
+	t.Parallel()
+	bare := testkit.Sources().Path.Steps()[0]
+	bare.Charts = nil
+	d := along(bare)
+	d.Show(Making)
+	d.OpenStep(0)
+	same(t, "its charts", d.TheStep().Charts, 0)
+	same(t, "its credit", strings.Contains(d.Head().Credit, "Chart"), false)
 }

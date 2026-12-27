@@ -1,6 +1,7 @@
 package application
 
 import (
+	"fmt"
 	"slices"
 	"strings"
 
@@ -272,7 +273,7 @@ func (d *Desk) aroundCompared() (Around, bool) {
 	case PickCheese:
 		return Around{"Choose a cheese", "Names: " + wiki + ".", "Choose a cheese to compare"}, true
 	case RankedCheeses:
-		return Around{"Ranked", rankedFrom, "Ranked by " + strings.ToLower(at.By.String())}, true
+		return Around{sortedName, rankedFrom, fmt.Sprintf(sortedForm, lower(at.By.String()))}, true
 	}
-	return Around{}, false
+	return d.aroundInside()
 }

@@ -102,9 +102,17 @@ cheeses are theirs, each with the phrase that states it.
 	papersHead = `
 ## Papers
 
-From PubMed Central: measured values and whole sentences.
+Measured values and whole sentences, each read where the paper is linked.
 
 | Paper | Licence |
+|---|---|
+`
+	tablesHead = `
+## Tables of foods
+
+What 100 g of a cheese holds is as each country's own table gives it.
+
+| Table | Licence |
 |---|---|
 `
 	// pageForm is the address of an article at a revision.
@@ -143,6 +151,10 @@ func Credits(all packed.All) string {
 	slices.SortFunc(documents, func(a, b *Document) int { return cmp.Compare(a.Address, b.Address) })
 	for _, d := range documents {
 		fmt.Fprintf(&out, "| [%s](%s) | %s |\n", freepicture.Cell(d.Title), d.Address, d.Sum)
+	}
+	out.WriteString(tablesHead)
+	for _, t := range all.Foods.Tables() {
+		fmt.Fprintf(&out, "| [%s](%s) | [%s](%s) |\n", freepicture.Cell(t.Name), t.Address, freepicture.Cell(t.Licence), t.LicenceAddress)
 	}
 	out.WriteString(registersHead)
 	out.WriteString(papersHead)

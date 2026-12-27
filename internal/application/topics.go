@@ -31,7 +31,6 @@ type plainTopic struct {
 
 func (t plainTopic) Heading() string { return t.of.String() }
 func (t plainTopic) Reading() string { return "" }
-func (t plainTopic) Called() string  { return t.of.String() }
 
 func (t plainTopic) Matter() (atlas.Thing, bool)     { return atlas.Thing{}, false }
 func (t plainTopic) Entries() []atlas.Findable[Page] { return nil }

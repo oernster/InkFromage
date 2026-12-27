@@ -35,6 +35,32 @@ About these figures lists them all.
 - **United Kingdom:** contains public sector information licensed under the
   [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
+## Tables of foods
+
+`foods.json` holds what 100 g of a cheese contains, from the tables of foods of ten countries.
+[SOURCES.md](SOURCES.md) names each table with its address.
+
+- **France** (Anses, Ciqual 2025), **Germany** (Max Rubner-Institut, German Nutrient Database 4.0),
+  **Denmark** (National Food Institute, Technical University of Denmark, Frida 6.1), **Norway**
+  (Norwegian Food Safety Authority, Matvaretabellen, 2026), **Sweden** (Swedish Food Agency, food
+  composition database, 2026) and **Australia** (Food Standards Australia New Zealand, Australian
+  Food Composition Database, Release 3): under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **United Kingdom** (McCance and Widdowson's Composition of Foods Integrated Dataset, 2021):
+  contains public sector information licensed under the
+  [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+- **Canada** (Health Canada, Canadian Nutrient File, 2026): contains information licensed under the
+  [Open Government Licence, Canada](https://open.canada.ca/en/open-government-licence-canada).
+- **Switzerland** (Federal Food Safety and Veterinary Office, Swiss Food Composition Database 7.1):
+  under [its own terms](https://naehrwertdaten.ch/en/downloads/), which allow free use, commercial
+  use among it, with the source named.
+- **United States** (U.S. Department of Agriculture, FoodData Central: Foundation Foods and SR
+  Legacy): dedicated to the public domain under
+  [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- **Changed here:** only the entries of these cheeses and some of their values are kept; the names
+  of the foods are in English. The digits are the tables' own; the app rounds some where it shows
+  them.
+
 ## Photographs
 
 The folder `photographs` holds pictures from

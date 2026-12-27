@@ -18,6 +18,10 @@ func tastingsShots(add adds, p *paint.Painter, d *application.Desk) {
 		add("tasting", atlas.Drawn{Frame: Pad(p, d).Frame})
 		d.LeaveTasting()
 	}
+	d.SeePassport()
+	add("passport", p.Passport(d.Head(), d.ThePassport(p.Geometry().Passport.Map.Size()), 0))
+	d.CopyTastings()
+	add("copied", p.Copied(d.Head(), d.TheCopied()))
 }
 
 // Pad draws the tasting showing with what is written of it.

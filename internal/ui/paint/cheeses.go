@@ -56,7 +56,7 @@ func (p *Painter) Cheeses(h worded.Head, of application.CheesesPage, page int) a
 	}
 	turn := atlas.PlaceIn(len(of.Of), len(cards), page, of.First)
 	p.carded(s, of.Of[turn.From:turn.To], cards, OpenCheese)
-	s.Turning(turn, atlas.Button{Label: chooseLabel, Act: ToChoose}, atlas.Button{Label: "Rank", Act: ToRank}, atlas.Button{Label: "Countries", Act: ToCountries})
+	s.Turning(turn, atlas.Button{Label: chooseLabel, Act: ToChoose}, atlas.Button{Label: "Sort", Act: ToRank}, atlas.Button{Label: "Countries", Act: ToCountries})
 	return s.Finish(h)
 }
 

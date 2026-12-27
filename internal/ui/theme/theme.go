@@ -3,7 +3,11 @@
 // (NFR-COLOUR-001). Each thing coloured is named or keyed beside its colour.
 package theme
 
-import shared "remarkablepro-common/ui/theme"
+import (
+	"image/color"
+
+	shared "remarkablepro-common/ui/theme"
+)
 
 // The page's ground and its ink.
 var (
@@ -17,6 +21,17 @@ var Rated = shared.Orange
 
 // Ranked fills the bar of a cheese in a ranking.
 var Ranked = shared.Orange
+
+// A country tasted is filled with Tasted and a milk with Drunk; Stamps are the edges of the stamps in
+// turn.
+var (
+	Tasted = shared.Orange
+	Drunk  = shared.Yellow
+	Stamps = [...]color.RGBA{shared.Red, shared.Blue, shared.Purple, shared.Orange, shared.Green}
+)
+
+// Layers fill the shares of 100 g of a cheese: water, fat, protein and what is left.
+var Layers = [...]color.RGBA{shared.Cyan, shared.Yellow, shared.Red, White}
 
 // How many cheeses are from a country: a few, some or many.
 var (

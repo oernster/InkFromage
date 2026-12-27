@@ -67,7 +67,7 @@ func bench(t *testing.T, plant ...string) packer {
 "Picture": {"File": "Brie.jpg", "Maker": "Somebody", "Licence": "Public domain", "Copy": "` + aPicture + `", "Sum": "SHOT"}}]`)
 	steps := strings.NewReplacer(append(plant, "", "")...).Replace(`[{"ID": "salt", "Words": [{"Sentences": ["Salt is stirred in."], "From": {"Name": "A paper", "Address": "` + aPaper + `"}}]}]`)
 	in := t.TempDir()
-	for name, body := range map[string]string{packed.CheesesFile: list, packed.MakingFile: steps, packed.PlacesFile: "[]", packed.MicrobesFile: "[]", packed.PastFile: "[]"} {
+	for name, body := range map[string]string{packed.CheesesFile: list, packed.MakingFile: steps, packed.PlacesFile: "[]", packed.MicrobesFile: "[]", packed.PastFile: "[]", packed.FoodsFile: "{}"} {
 		if err := os.WriteFile(filepath.Join(in, name), []byte(body), readable); err != nil {
 			t.Fatal(err)
 		}

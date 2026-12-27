@@ -15,6 +15,7 @@ import (
 	"remarkablepro-common/infrastructure/photographs"
 
 	"inkfromage/internal/domain/cheeses"
+	"inkfromage/internal/domain/foods"
 	"inkfromage/internal/domain/making"
 	"inkfromage/internal/domain/microbes"
 	"inkfromage/internal/domain/past"
@@ -28,6 +29,7 @@ const (
 	MakingFile   = "making.json"
 	MicrobesFile = "microbes.json"
 	PastFile     = "past.json"
+	FoodsFile    = "foods.json"
 	Photographs  = "photographs"
 
 	under = "data"
@@ -46,6 +48,7 @@ type All struct {
 	Path     *making.Path
 	Microbes *microbes.All
 	Past     *past.Line
+	Foods    *foods.All
 	Outlines *places.Outlines
 }
 
@@ -66,10 +69,14 @@ func Read(in fs.FS) (All, error) {
 	var ss []making.Step
 	var bs []microbes.Microbe
 	var ms []past.Moment
-	if err := errors.Join(read(in, CheesesFile, &cs), read(in, PlacesFile, &ls), read(in, MakingFile, &ss), read(in, MicrobesFile, &bs), read(in, PastFile, &ms)); err != nil {
+	var fs struct {
+		Tables  []foods.Table
+		Entries []foods.Entry
+	}
+	if err := errors.Join(read(in, CheesesFile, &cs), read(in, PlacesFile, &ls), read(in, MakingFile, &ss), read(in, MicrobesFile, &bs), read(in, PastFile, &ms), read(in, FoodsFile, &fs)); err != nil {
 		return All{}, err
 	}
-	all := All{Cheeses: cheeses.New(cs), Places: places.New(ls), Path: making.New(ss), Microbes: microbes.New(bs), Past: past.New(ms)}
+	all := All{Cheeses: cheeses.New(cs), Places: places.New(ls), Path: making.New(ss), Microbes: microbes.New(bs), Past: past.New(ms), Foods: foods.New(fs.Tables, fs.Entries)}
 	return all, all.check()
 }
 
@@ -118,6 +125,10 @@ func (a All) check() error {
 	}
 	for _, m := range a.Past.Moments() {
 		held(m.ID, m.Cheese, m.Cheese == "" || a.Cheeses.Cheese(m.Cheese) != nil)
+	}
+	for _, e := range a.Foods.Entries() {
+		held(e.Table+" "+e.Code, e.Cheese, a.Cheeses.Cheese(e.Cheese) != nil)
+		held(e.Table+" "+e.Code, e.Table, a.Foods.Table(e.Table) != nil)
 	}
 	return errors.Join(wrong...)
 }

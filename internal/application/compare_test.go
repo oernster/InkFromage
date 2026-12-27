@@ -171,7 +171,7 @@ func TestKeepingThem(t *testing.T) {
 	for _, r := range rows {
 		names = append(names, r.Name)
 	}
-	same(t, "their names", strings.Join(names, "; "), "Side by side: Feta; Cheeses; Ranked by weight; Choose a cheese to compare")
+	same(t, "their names", strings.Join(names, "; "), "Side by side: Feta; Cheeses; Sorted by weight; Choose a cheese to compare")
 	d.Return(0)
 	same(t, "those left", besides(d.Desk), "Feta")
 	same(t, "nothing asked", d.TheCompare().Asks, "")

@@ -172,6 +172,8 @@ func TestTheChoicesStay(t *testing.T) {
 		Page{Subject: Cheeses, Cheeses: CheesesAt{View: OneCheese, Cheese: "feta"}},
 		Page{Subject: Cheeses, Cheeses: CheesesAt{View: SideBySide, Beside: [MostBeside]string{"feta", "brie"}, Place: 1}},
 		Page{Subject: Cheeses, Cheeses: CheesesAt{View: RankedCheeses, By: cheeses.Weight, Most: true}},
+		Page{Subject: Cheeses, Cheeses: CheesesAt{View: InsideCheese, Cheese: "roquefort", Foods: 3}},
+		Page{Subject: Cheeses, Cheeses: CheesesAt{View: RankedInside, Part: 3, Table: "bls"}},
 		Page{Subject: Cheeses, Cheeses: CheesesAt{View: AllCheeses}},
 	)
 	d.Show(Cheeses)
@@ -184,6 +186,8 @@ func TestTheChoicesStay(t *testing.T) {
 		func() { want.View, want.Cheese = OneCheese, "feta" },
 		func() { want.View, want.Beside, want.Place = SideBySide, [MostBeside]string{"feta", "brie"}, 1 },
 		func() { want.View, want.By, want.Most = RankedCheeses, cheeses.Weight, true },
+		func() { want.View, want.Cheese, want.Foods = InsideCheese, "roquefort", 3 },
+		func() { want.View, want.Part, want.Table, want.Most = RankedInside, 3, "bls", false },
 		func() { want.View, want.Choice = AllCheeses, Choice{} },
 	} {
 		change()

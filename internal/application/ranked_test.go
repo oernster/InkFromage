@@ -20,9 +20,9 @@ func TestTheRankingOpens(t *testing.T) {
 	d := opened()
 	d.StartRanked()
 	of := d.TheRanked()
-	same(t, "the title", d.Head().Title, "Ranked")
+	same(t, "the title", d.Head().Title, "Sorted")
 	same(t, "the source", d.Head().Credit, "Figures: European Union, CC BY 4.0. Photographs: on each cheese's page.")
-	same(t, "how they stand", of.Heading, "The least time each cheese has to age")
+	same(t, "how they stand", of.Heading, "Longest first: the least time each has to age")
 	same(t, "the other end", of.Turn, "Shortest first")
 	first := of.Rows[0]
 	same(t, "the first", fmt.Sprint(first.Name, " ", first.Value, " ", first.Part), "Parmigiano Reggiano at least 12 months 1")
@@ -35,7 +35,7 @@ func TestTheRankingOpens(t *testing.T) {
 		}
 	}
 	same(t, "all told", len(of.Rows)+left, len(d.Cheeses.All()))
-	same(t, "the count", of.Left, fmt.Sprintf("Not shown: %d with no such figure of the whole cheese and %d with only an upper limit.", left-limited, limited))
+	same(t, "the count", of.Left, fmt.Sprintf("Not a score for quality. Not shown: %d with no such figure and %d with only a maximum.", left-limited, limited))
 	same(t, "Grana Padano", slices.ContainsFunc(of.Rows, func(r RankedRow) bool { return r.ID == "grana-padano" }), false)
 }
 
@@ -48,7 +48,7 @@ func TestEachRankingFromEitherEnd(t *testing.T) {
 	var labels []string
 	for _, c := range d.TheRanked().Choices {
 		labels = append(labels, c.Label)
-		d.RankBy(c.By)
+		d.RankBy(cheeses.Field(c.At))
 		down := d.TheRanked()
 		d.TurnRanked()
 		up := d.TheRanked()
@@ -80,12 +80,12 @@ func TestWhatIsNotRanked(t *testing.T) {
 	}
 	none, some := &cheeses.Amount{Unit: cheeses.Days}, &cheeses.Amount{Number: figures.Decimal{Digits: 9}, Unit: cheeses.Days}
 	for want, c := range map[string]cheeses.Cheese{
-		"": of(none, nil), "Not shown: 1 with only an upper limit.": of(nil, some), "Not shown: 1 with no such figure of the whole cheese.": {ID: "a", Name: "A"},
+		"": of(none, nil), " Not shown: 1 with only a maximum.": of(nil, some), " Not shown: 1 with no such figure.": {ID: "a", Name: "A"},
 	} {
 		d := over(testkit.NewOwn(), c)
 		d.StartRanked()
 		page := d.TheRanked()
-		same(t, "what is said", page.Left, want)
+		same(t, "what is said", page.Left, "Not a score for quality."+want)
 		for _, r := range page.Rows {
 			same(t, "a bar of nought", r.Part, 0)
 		}

@@ -46,17 +46,20 @@ passed.
 ## What each suite proves
 
 `internal/domain`: figures keep their digits, their units and what they are a share of; a part's
-or a kind's figure and an upper limit never rank a cheese; every place that is marked lies in a
+or a kind's figure and an upper limit never sort a cheese; a value of a table of foods keeps the
+table's digits; every place that is marked lies in a
 country of its cheese; a moment stands on the line of time where its date puts it.
 
 `internal/application`: every page's words for every subject; the choices of the list with how
-many each leaves; the comparison and the rankings from either end; every point of every chart
+many each leaves; the comparison and the sorted lists from either end; every point of every chart
 with its source; the cheese of the day, each of them once before any comes again; the
-tastings through every change, kept or refused; bookmarks from an older or a damaged file.
+tastings through every change, kept or refused; the passport counted from them; the copy, written or
+not; bookmarks from an older or a damaged file.
 
 `internal/infrastructure`: what is built in reads back whole, holds no scraps of its sources'
 markup and points at nothing the atlas has not; damaged data is refused. Tastings, their ink and
-the cheeses to try come back after a restart.
+the cheeses to try come back after a restart. The copy of the tastings asks for nothing outside
+itself and gives the same tastings when read back.
 
 `internal/ui/layout`: the front page's tiles stand where the drawings have them, apart from each
 other; reaches on the line of time never lie on one another.
@@ -75,7 +78,7 @@ reMarkablePro-common.
 both layouts, with a tasting of each cheese: nothing may be cut or lie on anything else, the font
 must hold every letter and every button must be large enough for a finger.
 
-`cmd/screenshot` compares 27 screens in both layouts with their golden images. Plain
+`cmd/screenshot` compares 32 screens in both layouts with their golden images. Plain
 shapes stand in for the photographs.
 
 `tests/structural` runs the shared guards over this tree. The guards' own tests

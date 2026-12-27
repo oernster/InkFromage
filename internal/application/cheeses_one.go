@@ -267,9 +267,9 @@ type way struct {
 }
 
 // mostWays is how many a cheese's page has room for.
-const mostWays = 3
+const mostWays = 4
 
-// ways are the pages a cheese leads to: a country, a step, a microbe and a moment, then more of
+// ways are the pages a cheese leads to: what is in it where a table of foods has it, a country, a step, a microbe and a moment, then more of
 // each, as many as have room.
 func (d *Desk) ways(c *cheeses.Cheese) (out []way) {
 	var lands, steps, germs, moments []way
@@ -292,6 +292,9 @@ func (d *Desk) ways(c *cheeses.Cheese) (out []way) {
 		if m.Cheese == c.ID {
 			moments = append(moments, way{Way{"History: " + m.Label, m.Label}, func() { d.SeeMoment(m.ID) }})
 		}
+	}
+	if len(d.Foods.Of(c.ID)) > 0 {
+		out = append(out, way{Way{insideName, insideName}, func() { d.SeeInside(c.ID) }})
 	}
 	for i := 0; len(out) < mostWays; i++ {
 		before := len(out)

@@ -16,10 +16,17 @@ import (
 func (p *Painter) Ranked(h worded.Head, of application.RankedPage) atlas.Drawn {
 	const inside, countPx = 4, 36
 	s, at := p.head(h), p.g.Ranked
-	for i, c := range of.Choices {
-		s.Choice(at.Choices[i], c.Label, c.On, RankBy, int(c.By))
+	choices, act := at.Choices, RankBy
+	if of.InTable {
+		choices, act = at.Parts, RankByPart
 	}
-	s.Label(of.Heading, image.Pt(at.Heading.X, at.Heading.TitleY), at.Heading.Room, atlas.FigurePx, canvas.SansBold, canvas.Start)
+	for i, c := range of.Choices {
+		s.Choice(choices[i], c.Label, c.On, act, c.At)
+	}
+	if of.Other != "" {
+		s.Choice(at.Other, of.Other, false, OtherRanking, 0)
+	}
+	s.Shrunk(of.Heading, image.Pt(at.Heading.X, at.Heading.TitleY), at.Heading.Room, canvas.SansBold, canvas.Start, atlas.FigurePx, atlas.LeastPx)
 	turn := atlas.PlaceIn(len(of.Rows), len(at.Rows), of.Page, of.Chosen)
 	rows := of.Rows[turn.From:turn.To]
 	shown := make([]atlas.Shown, len(rows))
