@@ -134,7 +134,8 @@ func (t worldTopic) Behind() (heading string, words []string) {
 		"The countries of a cheese are those its Wikipedia article gives, CC BY-SA 4.0. One of several countries counts in each of them. " +
 			fmt.Sprintf("%d of the %d have no country there and stand on no map.", stateless, len(all)),
 		MapWords,
-		"The places are Wikidata's, CC0 1.0. " + fmt.Sprintf("It names one for %d of the %d cheeses; the rest are listed with no mark.", placed, len(all)) +
+		"A cheese's place is the one that its article, its protected name or Wikidata gives; where that lies is Wikidata's, CC0 1.0. " +
+			fmt.Sprintf("%d of the %d cheeses have one. The rest are listed with no mark: they are made in many places, come from a wide area or have none that was found.", placed, len(all)) +
 			" A mark shows the region or the town a cheese is named for or made in. It is not the address of a maker. The mark of a region stands near its middle. A place outside the country showing has no mark on its map.",
 		"The outlines are Natural Earth 5.1.2 at 1:50 million, in the public domain. They show who holds a border and not who claims it. Antarctica is left out.",
 	}

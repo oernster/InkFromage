@@ -155,7 +155,15 @@
    []
   ],
   "Article": "Abertam cheese",
-  "Revision": 1207741676
+  "Revision": 1207741676,
+  "Spots": [
+   {
+    "Lat": 50.2,
+    "Lon": 12.7,
+    "Of": "Karlovy Vary Region",
+    "Source": "Wikidata Q191091"
+   }
+  ]
  },
  {
   "ID": "abkhazian-cheese",
@@ -623,6 +631,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/afuegal-pitu"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 43.3614,
+    "Lon": -5.8478,
+    "Of": "Asturias",
+    "Source": "Wikidata Q3934"
+   }
+  ],
   "Picture": {
    "File": "Afuega'l pitu pasteurizada.JPG",
    "Address": "https://commons.wikimedia.org/wiki/File:Afuega%27l_pitu_pasteurizada.JPG",
@@ -878,6 +894,14 @@
   ],
   "Article": "Añejo cheese",
   "Revision": 1341747307,
+  "Spots": [
+   {
+    "Lat": 23.2928,
+    "Lon": -102.7006,
+    "Of": "Zacatecas",
+    "Source": "Wikidata Q80269"
+   }
+  ],
   "Picture": {
    "File": "Queso añejo.JPG",
    "Address": "https://commons.wikimedia.org/wiki/File:Queso_a%C3%B1ejo.JPG",
@@ -982,6 +1006,14 @@
   ],
   "Article": "Appenzeller cheese",
   "Revision": 1388556755,
+  "Spots": [
+   {
+    "Lat": 47.3461,
+    "Lon": 9.3419,
+    "Of": "Appenzell",
+    "Source": "Wikidata Q688257"
+   }
+  ],
   "Picture": {
    "File": "Appenzeller (cheese).jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Appenzeller_(cheese).jpg",
@@ -1037,6 +1069,14 @@
   ],
   "Article": "Ardrahan Farmhouse Cheese",
   "Revision": 1188151939,
+  "Spots": [
+   {
+    "Lat": 52,
+    "Lon": -8.75,
+    "Of": "County Cork",
+    "Source": "Wikidata Q162475"
+   }
+  ],
   "Picture": {
    "File": "Ardrahan.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Ardrahan.jpg",
@@ -1419,7 +1459,15 @@
    []
   ],
   "Article": "Asadero cheese",
-  "Revision": 1301269071
+  "Revision": 1301269071,
+  "Spots": [
+   {
+    "Lat": 28.6392,
+    "Lon": -106.0733,
+    "Of": "Chihuahua",
+    "Source": "Wikidata Q655"
+   }
+  ]
  },
  {
   "ID": "asiago",
@@ -1796,6 +1844,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/asiago"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 45.8667,
+    "Lon": 11.5167,
+    "Of": "Asiago",
+    "Source": "Wikidata Q47066"
+   }
+  ],
   "Picture": {
    "File": "Asiago cheese 1.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Asiago_cheese_1.jpg",
@@ -1849,6 +1905,14 @@
   ],
   "Article": "Aura cheese",
   "Revision": 1380645425,
+  "Spots": [
+   {
+    "Lat": 62.6,
+    "Lon": 25.725,
+    "Of": "Äänekoski",
+    "Source": "Wikidata Q258447"
+   }
+  ],
   "Picture": {
    "File": "Aura juusto.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Aura_juusto.jpg",
@@ -1942,6 +2006,14 @@
   ],
   "Article": "Bagòss",
   "Revision": 1383747626,
+  "Spots": [
+   {
+    "Lat": 45.8231,
+    "Lon": 10.464,
+    "Of": "Bagolino",
+    "Source": "Wikidata Q103465"
+   }
+  ],
   "Picture": {
    "File": "Bagoss.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Bagoss.jpg",
@@ -1993,7 +2065,15 @@
    ]
   ],
   "Article": "Baguette laonnaise",
-  "Revision": 1379778853
+  "Revision": 1379778853,
+  "Spots": [
+   {
+    "Lat": 49.5644,
+    "Lon": 3.6206,
+    "Of": "Laon",
+    "Source": "Wikidata Q167141"
+   }
+  ]
  },
  {
   "ID": "baladi",
@@ -2079,7 +2159,15 @@
    []
   ],
   "Article": "Banbury cheese",
-  "Revision": 1347293307
+  "Revision": 1347293307,
+  "Spots": [
+   {
+    "Lat": 52.0614,
+    "Lon": -1.3392,
+    "Of": "Banbury",
+    "Source": "Wikidata Q806160"
+   }
+  ]
  },
  {
   "ID": "bandel",
@@ -2358,6 +2446,20 @@
   ],
   "Article": "Basa (cheese)",
   "Revision": 1379988124,
+  "Spots": [
+   {
+    "Lat": 44.747,
+    "Lon": 15.242,
+    "Of": "Lika",
+    "Source": "Wikidata Q142894"
+   },
+   {
+    "Lat": 44.7667,
+    "Lon": 17.1833,
+    "Of": "Bosanska Krajina",
+    "Source": "Wikidata Q1779054"
+   }
+  ],
   "Picture": {
    "File": "Basa1.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Basa1.jpg",
@@ -2410,7 +2512,15 @@
    []
   ],
   "Article": "Basket cheese",
-  "Revision": 1288993452
+  "Revision": 1288993452,
+  "Spots": [
+   {
+    "Lat": 38,
+    "Lon": 29,
+    "Of": "Aegean Region",
+    "Source": "Wikidata Q155564"
+   }
+  ]
  },
  {
   "ID": "batzos",
@@ -2767,6 +2877,14 @@
   ],
   "Article": "Belper Knolle",
   "Revision": 1389865367,
+  "Spots": [
+   {
+    "Lat": 46.8914,
+    "Lon": 7.4972,
+    "Of": "Belp",
+    "Source": "Wikidata Q69678"
+   }
+  ],
   "Picture": {
    "File": "Belper Knoll Gold-009b.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Belper_Knoll_Gold-009b.jpg",
@@ -2966,6 +3084,14 @@
   ],
   "Article": "Berkswell Cheese",
   "Revision": 1348595700,
+  "Spots": [
+   {
+    "Lat": 52.409,
+    "Lon": -1.642,
+    "Of": "Berkswell",
+    "Source": "Wikidata Q734313"
+   }
+  ],
   "Picture": {
    "File": "Berkswell cheese.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Berkswell_cheese.jpg",
@@ -3145,6 +3271,14 @@
   ],
   "Article": "Bleu Bénédictin",
   "Revision": 1388737479,
+  "Spots": [
+   {
+    "Lat": 45.1667,
+    "Lon": -72.2667,
+    "Of": "Saint-Benoît-du-Lac",
+    "Source": "Wikidata Q3461873"
+   }
+  ],
   "Picture": {
    "File": "Bleu bénédictin 02.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Bleu_b%C3%A9n%C3%A9dictin_02.jpg",
@@ -4246,6 +4380,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/bra"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 44.7,
+    "Lon": 7.85,
+    "Of": "Bra",
+    "Source": "Wikidata Q18382"
+   }
+  ],
   "Picture": {
    "File": "Bra Duro cheese.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Bra_Duro_cheese.jpg",
@@ -4387,6 +4529,14 @@
   ],
   "Article": "Brânză de coșuleț",
   "Revision": 1280692010,
+  "Spots": [
+   {
+    "Lat": 46.7667,
+    "Lon": 23.5833,
+    "Of": "Transylvania",
+    "Source": "Wikidata Q39473"
+   }
+  ],
   "Picture": {
    "File": "VS cheese wrapped in fir bark.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:VS_cheese_wrapped_in_fir_bark.jpg",
@@ -4473,7 +4623,15 @@
    []
   ],
   "Article": "Brick cheese",
-  "Revision": 1324841720
+  "Revision": 1324841720,
+  "Spots": [
+   {
+    "Lat": 44.5,
+    "Lon": -89.5,
+    "Of": "Wisconsin",
+    "Source": "Wikidata Q1537"
+   }
+  ]
  },
  {
   "ID": "brie",
@@ -4870,6 +5028,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/brillat-savarin"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 49.6125,
+    "Lon": 1.5447,
+    "Of": "Forges-les-Eaux",
+    "Source": "Wikidata Q28464516"
    }
   ],
   "Picture": {
@@ -5458,6 +5624,14 @@
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/bryndza-podhalanska"
    }
+  ],
+  "Spots": [
+   {
+    "Lat": 49.4793,
+    "Lon": 20.0291,
+    "Of": "Podhale",
+    "Source": "Wikidata Q115155"
+   }
   ]
  },
  {
@@ -5636,6 +5810,18 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/mozzarella-di-bufala-campana"
    }
   ],
+  "Native": "Mozzarella di Bufala Campana",
+  "Also": [
+   "Mozzarella di Bufala Campana"
+  ],
+  "Spots": [
+   {
+    "Lat": 40.75,
+    "Lon": 14.95,
+    "Of": "Campania",
+    "Source": "Wikidata Q1438"
+   }
+  ],
   "Picture": {
    "File": "Mozzarella di bufala3.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Mozzarella_di_bufala3.jpg",
@@ -5644,11 +5830,7 @@
    "LicenceAddress": "https://creativecommons.org/licenses/by-sa/3.0/",
    "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mozzarella_di_bufala3.jpg/960px-Mozzarella_di_bufala3.jpg",
    "Sum": "19ec72949692ae5bc336d62fc0ba6e1d75050cebf2994b652286901e36e2abb8"
-  },
-  "Native": "Mozzarella di Bufala Campana",
-  "Also": [
-   "Mozzarella di Bufala Campana"
-  ]
+  }
  },
  {
   "ID": "bundz",
@@ -6015,7 +6197,15 @@
    ]
   ],
   "Article": "Cabécou",
-  "Revision": 1370152215
+  "Revision": 1370152215,
+  "Spots": [
+   {
+    "Lat": 43.5,
+    "Lon": 1.3333,
+    "Of": "Midi-Pyrénées",
+    "Source": "Wikidata Q16393"
+   }
+  ]
  },
  {
   "ID": "caboc",
@@ -6053,7 +6243,15 @@
    []
   ],
   "Article": "Caboc",
-  "Revision": 1328503101
+  "Revision": 1328503101,
+  "Spots": [
+   {
+    "Lat": 57,
+    "Lon": -5,
+    "Of": "Scotland",
+    "Source": "Wikidata Q22"
+   }
+  ]
  },
  {
   "ID": "cabrales",
@@ -6811,6 +7009,14 @@
   ],
   "Article": "Canastra cheese",
   "Revision": 1268230565,
+  "Spots": [
+   {
+    "Lat": -20.25,
+    "Lon": -46.5,
+    "Of": "Serra da Canastra National Park",
+    "Source": "Wikidata Q7455211"
+   }
+  ],
   "Picture": {
    "File": "Queijo canastra, Minas Gerais.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Queijo_canastra,_Minas_Gerais.jpg",
@@ -6860,6 +7066,14 @@
   ],
   "Article": "Cancoillotte",
   "Revision": 1364420610,
+  "Spots": [
+   {
+    "Lat": 47.5328,
+    "Lon": 5.5636,
+    "Of": "Oyrières",
+    "Source": "Wikidata Q902162"
+   }
+  ],
   "Picture": {
    "File": "Cancoillotte.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Cancoillotte.jpg",
@@ -7159,6 +7373,14 @@
   ],
   "Also": [
    "Queso nata de Cantabria"
+  ],
+  "Spots": [
+   {
+    "Lat": 43.3333,
+    "Lon": -4,
+    "Of": "Cantabria",
+    "Source": "Wikidata Q3946"
+   }
   ]
  },
  {
@@ -7714,6 +7936,14 @@
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/casciotta-durbino"
    }
+  ],
+  "Spots": [
+   {
+    "Lat": 43.9102,
+    "Lon": 12.9133,
+    "Of": "Province of Pesaro and Urbino",
+    "Source": "Wikidata Q16241"
+   }
   ]
  },
  {
@@ -7755,6 +7985,14 @@
   ],
   "Article": "J&L Grubb",
   "Revision": 1325866261,
+  "Spots": [
+   {
+    "Lat": 52.52,
+    "Lon": -7.89,
+    "Of": "Rock of Cashel",
+    "Source": "Wikidata Q1255597"
+   }
+  ],
   "Picture": {
    "File": "CashelBlue.JPG",
    "Address": "https://commons.wikimedia.org/wiki/File:CashelBlue.JPG",
@@ -7861,6 +8099,18 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/queso-casin"
    }
   ],
+  "Also": [
+   "Queso Casín",
+   "Quesu Casín"
+  ],
+  "Spots": [
+   {
+    "Lat": 43.1772,
+    "Lon": -5.3334,
+    "Of": "Casu",
+    "Source": "Wikidata Q56177"
+   }
+  ],
   "Picture": {
    "File": "Queso Casín.JPG",
    "Address": "https://commons.wikimedia.org/wiki/File:Queso_Cas%C3%ADn.JPG",
@@ -7869,11 +8119,7 @@
    "LicenceAddress": "https://creativecommons.org/licenses/by-sa/3.0/",
    "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Queso_Cas%C3%ADn.JPG/960px-Queso_Cas%C3%ADn.JPG",
    "Sum": "b5dc4fa8a6e9a92866508d6bdb721a3dc2c2470f3766648d5977f1120d9fec45"
-  },
-  "Also": [
-   "Queso Casín",
-   "Quesu Casín"
-  ]
+  }
  },
  {
   "ID": "castelmagno",
@@ -8150,6 +8396,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/queijos-da-beira-baixa-queijo-de-castelo-branco-queijo-amarelo-da-beira-baixa-queijo-picante-da-beira-baixa"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 39.8228,
+    "Lon": -7.4931,
+    "Of": "Castelo Branco",
+    "Source": "Wikidata Q373720"
+   }
+  ],
   "Picture": {
    "File": "Queijo de Castelo Branco.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Queijo_de_Castelo_Branco.jpg",
@@ -8259,6 +8513,14 @@
   ],
   "Article": "Catupiry",
   "Revision": 1321463064,
+  "Spots": [
+   {
+    "Lat": -19.7822,
+    "Lon": -43.9514,
+    "Of": "Minas Gerais",
+    "Source": "Wikidata Q39109"
+   }
+  ],
   "Picture": {
    "File": "Catupiry.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Catupiry.jpg",
@@ -8372,6 +8634,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/chabichou-du-poitou"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 46.6486,
+    "Lon": -0.2478,
+    "Of": "Poitou",
+    "Source": "Wikidata Q954076"
    }
   ],
   "Picture": {
@@ -8808,6 +9078,15 @@
   ],
   "Article": "Chechil",
   "Revision": 1384857601,
+  "Region": "Shirak (Armenia); Meskheti and Achara (Georgia); Erzurum (Turkey)",
+  "Spots": [
+   {
+    "Lat": 40.8333,
+    "Lon": 43.9167,
+    "Of": "Shirak Province",
+    "Source": "Wikidata Q201063"
+   }
+  ],
   "Picture": {
    "File": "Çîçal 2.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:%C3%87%C3%AE%C3%A7al_2.jpg",
@@ -8816,8 +9095,7 @@
    "LicenceAddress": "https://creativecommons.org/licenses/by-sa/4.0/",
    "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/%C3%87%C3%AE%C3%A7al_2.jpg/960px-%C3%87%C3%AE%C3%A7al_2.jpg",
    "Sum": "102c299a3161a2587c155525915edc74ecfed5e3a7be50cd252574123c8e9209"
-  },
-  "Region": "Shirak (Armenia); Meskheti and Achara (Georgia); Erzurum (Turkey)"
+  }
  },
  {
   "ID": "cheddar",
@@ -9155,7 +9433,15 @@
    []
   ],
   "Article": "Cherni Vit cheese",
-  "Revision": 1382611522
+  "Revision": 1382611522,
+  "Spots": [
+   {
+    "Lat": 42.8796,
+    "Lon": 24.1938,
+    "Of": "Cherni Vit",
+    "Source": "Wikidata Q1085271"
+   }
+  ]
  },
  {
   "ID": "cheshire",
@@ -9251,7 +9537,15 @@
    []
   ],
   "Article": "Chevington cheese",
-  "Revision": 1280698478
+  "Revision": 1280698478,
+  "Spots": [
+   {
+    "Lat": 55.1667,
+    "Lon": -2,
+    "Of": "Northumberland",
+    "Source": "Wikidata Q23079"
+   }
+  ]
  },
  {
   "ID": "chevrotin",
@@ -9560,7 +9854,15 @@
    []
   ],
   "Article": "List of cheeses",
-  "Revision": 1393230440
+  "Revision": 1393230440,
+  "Spots": [
+   {
+    "Lat": 16.53,
+    "Lon": -92.45,
+    "Of": "Chiapas",
+    "Source": "Wikidata Q60123"
+   }
+  ]
  },
  {
   "ID": "chihuahua",
@@ -9602,7 +9904,15 @@
    ]
   ],
   "Article": "Chihuahua cheese",
-  "Revision": 1386361430
+  "Revision": 1386361430,
+  "Spots": [
+   {
+    "Lat": 28.6392,
+    "Lon": -106.0733,
+    "Of": "Chihuahua",
+    "Source": "Wikidata Q655"
+   }
+  ]
  },
  {
   "ID": "chkinti",
@@ -10044,6 +10354,15 @@
   ],
   "Article": "Çömlek cheese",
   "Revision": 1180524368,
+  "Native": "Çömlek peyniri",
+  "Spots": [
+   {
+    "Lat": 39,
+    "Lon": 33,
+    "Of": "Central Anatolia Region",
+    "Source": "Wikidata Q155526"
+   }
+  ],
   "Picture": {
    "File": "Çömlek peyniri or Turkish pot cheese.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:%C3%87%C3%B6mlek_peyniri_or_Turkish_pot_cheese.jpg",
@@ -10052,8 +10371,7 @@
    "LicenceAddress": "https://creativecommons.org/licenses/by-sa/4.0/",
    "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/%C3%87%C3%B6mlek_peyniri_or_Turkish_pot_cheese.jpg/960px-%C3%87%C3%B6mlek_peyniri_or_Turkish_pot_cheese.jpg",
    "Sum": "cce65dc7dc2a117f08c114698f8c8a6bf61c1456b746b3fc8a72396acbbcd66a"
-  },
-  "Native": "Çömlek peyniri"
+  }
  },
  {
   "ID": "comte",
@@ -10299,6 +10617,14 @@
   ],
   "Article": "Coolea Cheese",
   "Revision": 1107119592,
+  "Spots": [
+   {
+    "Lat": 51.9167,
+    "Lon": -9.2167,
+    "Of": "Cúil Aodha",
+    "Source": "Wikidata Q1016273"
+   }
+  ],
   "Picture": {
    "File": "Coolea.JPG",
    "Address": "https://commons.wikimedia.org/wiki/File:Coolea.JPG",
@@ -10344,6 +10670,14 @@
   ],
   "Article": "Cornish Blue",
   "Revision": 1149170053,
+  "Spots": [
+   {
+    "Lat": 50.3,
+    "Lon": -4.9,
+    "Of": "Cornwall",
+    "Source": "Wikidata Q23148"
+   }
+  ],
   "Picture": {
    "File": "Cornish blue cheese.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Cornish_blue_cheese.jpg",
@@ -10455,7 +10789,15 @@
    []
   ],
   "Article": "Costeño cheese",
-  "Revision": 1324362260
+  "Revision": 1324362260,
+  "Spots": [
+   {
+    "Lat": 10.45,
+    "Lon": -74.35,
+    "Of": "Caribbean region of Colombia",
+    "Source": "Wikidata Q130185"
+   }
+  ]
  },
  {
   "ID": "cotija",
@@ -10503,6 +10845,14 @@
   ],
   "Article": "Cotija cheese",
   "Revision": 1392217612,
+  "Spots": [
+   {
+    "Lat": 19.81,
+    "Lon": -102.7047,
+    "Of": "Cotija de la Paz",
+    "Source": "Wikidata Q2411306"
+   }
+  ],
   "Picture": {
    "File": "NuestroMercadoQuesos41.JPG",
    "Address": "https://commons.wikimedia.org/wiki/File:NuestroMercadoQuesos41.JPG",
@@ -10703,6 +11053,14 @@
   ],
   "Article": "Couronne lochoise",
   "Revision": 1370042335,
+  "Spots": [
+   {
+    "Lat": 47.1286,
+    "Lon": 0.9953,
+    "Of": "Loches",
+    "Source": "Wikidata Q213349"
+   }
+  ],
   "Picture": {
    "File": "Couronne lochoise.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Couronne_lochoise.jpg",
@@ -11064,7 +11422,15 @@
    []
   ],
   "Article": "Crowdie",
-  "Revision": 1323725463
+  "Revision": 1323725463,
+  "Spots": [
+   {
+    "Lat": 57,
+    "Lon": -5,
+    "Of": "Scotland",
+    "Source": "Wikidata Q22"
+   }
+  ]
  },
  {
   "ID": "cuajada",
@@ -11216,6 +11582,15 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/dambalxacho-slash-dambalkhacho"
    }
   ],
+  "Native": "დამბალხაჭო",
+  "Spots": [
+   {
+    "Lat": 42.1097,
+    "Lon": 44.9681,
+    "Of": "Tianeti",
+    "Source": "Wikidata Q2090524"
+   }
+  ],
   "Picture": {
    "File": "დამბალხაჭო.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:%E1%83%93%E1%83%90%E1%83%9B%E1%83%91%E1%83%90%E1%83%9A%E1%83%AE%E1%83%90%E1%83%AD%E1%83%9D.jpg",
@@ -11224,8 +11599,7 @@
    "LicenceAddress": "https://creativecommons.org/licenses/by-sa/4.0/",
    "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/%E1%83%93%E1%83%90%E1%83%9B%E1%83%91%E1%83%90%E1%83%9A%E1%83%AE%E1%83%90%E1%83%AD%E1%83%9D.jpg/960px-%E1%83%93%E1%83%90%E1%83%9B%E1%83%91%E1%83%90%E1%83%9A%E1%83%AE%E1%83%90%E1%83%AD%E1%83%9D.jpg",
    "Sum": "60156b0ce2facaa4c29c7fd9faeae4cee4a941dbd166433155581a0dcaf2d43c"
-  },
-  "Native": "დამბალხაჭო"
+  }
  },
  {
   "ID": "danbo",
@@ -11416,6 +11790,14 @@
   ],
   "Article": "Dangke",
   "Revision": 1282281749,
+  "Spots": [
+   {
+    "Lat": -3.5,
+    "Lon": 119.8667,
+    "Of": "Enrekang",
+    "Source": "Wikidata Q14599"
+   }
+  ],
   "Picture": {
    "File": "Dangke (dairy product).jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Dangke_(dairy_product).jpg",
@@ -11715,6 +12097,14 @@
   ],
   "Article": "Délice de Bourgogne",
   "Revision": 1390302100,
+  "Spots": [
+   {
+    "Lat": 47,
+    "Lon": 4.5,
+    "Of": "Burgundy",
+    "Source": "Wikidata Q1173"
+   }
+  ],
   "Picture": {
    "File": "DELICE DE BOURGOGNE 2KG LINCET.png",
    "Address": "https://commons.wikimedia.org/wiki/File:DELICE_DE_BOURGOGNE_2KG_LINCET.png",
@@ -11763,7 +12153,15 @@
    []
   ],
   "Article": "Derby cheese",
-  "Revision": 1339450949
+  "Revision": 1339450949,
+  "Spots": [
+   {
+    "Lat": 53.18,
+    "Lon": -1.61,
+    "Of": "Derbyshire",
+    "Source": "Wikidata Q23098"
+   }
+  ]
  },
  {
   "ID": "dolaz",
@@ -11803,7 +12201,15 @@
    []
   ],
   "Article": "Dolaz cheese",
-  "Revision": 1305477785
+  "Revision": 1305477785,
+  "Spots": [
+   {
+    "Lat": 38.0478,
+    "Lon": 30.9867,
+    "Of": "Turkish Lakes Region",
+    "Source": "Wikidata Q7855285"
+   }
+  ]
  },
  {
   "ID": "domiati",
@@ -13104,7 +13510,15 @@
    []
   ],
   "Article": "Ermite",
-  "Revision": 1307804157
+  "Revision": 1307804157,
+  "Spots": [
+   {
+    "Lat": 45.1667,
+    "Lon": -72.2667,
+    "Of": "Saint-Benoît-du-Lac",
+    "Source": "Wikidata Q3461873"
+   }
+  ]
  },
  {
   "ID": "esrom",
@@ -14052,6 +14466,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/fontina"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 45.7167,
+    "Lon": 7.3667,
+    "Of": "Aosta Valley",
+    "Source": "Wikidata Q1222"
+   }
+  ],
   "Picture": {
    "File": "Fontina DOP.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Fontina_DOP.jpg",
@@ -14128,6 +14550,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/phormaella-araxobas-parnassou-slash-formaella-arachovas-parnassou"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 38.4789,
+    "Lon": 22.5867,
+    "Of": "Arachova",
+    "Source": "Wikidata Q624641"
    }
   ]
  },
@@ -14212,6 +14642,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/formaggio-di-fossa-di-sogliano"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 44,
+    "Lon": 12.3,
+    "Of": "Sogliano al Rubicone",
+    "Source": "Wikidata Q99958"
    }
   ],
   "Picture": {
@@ -14385,6 +14823,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/formai-de-mut-dellalta-valle-brembana"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 45.8725,
+    "Lon": 9.6519,
+    "Of": "Val Brembana",
+    "Source": "Wikidata Q2249002"
    }
   ],
   "Picture": {
@@ -14770,6 +15216,14 @@
   ],
   "Article": "Friesian Clove",
   "Revision": 1384643777,
+  "Spots": [
+   {
+    "Lat": 53.2014,
+    "Lon": 5.8,
+    "Of": "Friesland",
+    "Source": "Wikidata Q770"
+   }
+  ],
   "Picture": {
    "File": "Frisian clove cheese AvL.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Frisian_clove_cheese_AvL.jpg",
@@ -16634,6 +17088,14 @@
   ],
   "Article": "Grevé",
   "Revision": 1387161180,
+  "Spots": [
+   {
+    "Lat": 63.2655,
+    "Lon": 18.6762,
+    "Of": "Örnsköldsvik",
+    "Source": "Wikidata Q28327"
+   }
+  ],
   "Picture": {
    "File": "Greve3.JPG",
    "Address": "https://commons.wikimedia.org/wiki/File:Wedge_of_Swedish_Grev%C3%A9_cheese.jpg",
@@ -16870,7 +17332,15 @@
    []
   ],
   "Article": "Guayanés cheese",
-  "Revision": 1337088324
+  "Revision": 1337088324,
+  "Spots": [
+   {
+    "Lat": 7.269,
+    "Lon": -62.8077,
+    "Of": "Guayana Region",
+    "Source": "Wikidata Q2540504"
+   }
+  ]
  },
  {
   "ID": "gubbeen",
@@ -16919,6 +17389,14 @@
   ],
   "Article": "Gubbeen Farmhouse Cheese",
   "Revision": 1305762457,
+  "Spots": [
+   {
+    "Lat": 52,
+    "Lon": -8.75,
+    "Of": "County Cork",
+    "Source": "Wikidata Q162475"
+   }
+  ],
   "Picture": {
    "File": "Gubbeen mature.JPG",
    "Address": "https://commons.wikimedia.org/wiki/File:Gubbeen_mature.JPG",
@@ -16984,6 +17462,15 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/tushuri-guda-slash-tushuri-guda"
    }
   ],
+  "Native": "თუშური გუდა",
+  "Spots": [
+   {
+    "Lat": 42.406,
+    "Lon": 45.6134,
+    "Of": "Tusheti",
+    "Source": "Wikidata Q1142561"
+   }
+  ],
   "Picture": {
    "File": "Tushetian Guda.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Tushetian_Guda.jpg",
@@ -16992,8 +17479,7 @@
    "LicenceAddress": "https://creativecommons.org/licenses/by-sa/4.0/",
    "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Tushetian_Guda.jpg/960px-Tushetian_Guda.jpg",
    "Sum": "1b1c5d88e68ee998940f0b61142809a900dd04c2f2b3d37dc0eeefa336533f60"
-  },
-  "Native": "თუშური გუდა"
+  }
  },
  {
   "ID": "gvina-levana",
@@ -17310,6 +17796,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/hessischer-handkase-slash-hessischer-handkas"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 50.608,
+    "Lon": 9.0285,
+    "Of": "Hesse",
+    "Source": "Wikidata Q1199"
+   }
+  ],
   "Picture": {
    "File": "Junger Handkäse 03 WikiCheese Lokal K.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Junger_Handk%C3%A4se_03_WikiCheese_Lokal_K.jpg",
@@ -17574,7 +18068,15 @@
    ]
   ],
   "Article": "Heidal cheese",
-  "Revision": 1314433489
+  "Revision": 1314433489,
+  "Spots": [
+   {
+    "Lat": 61.7179,
+    "Lon": 9.4512,
+    "Of": "Heidal",
+    "Source": "Wikidata Q5698617"
+   }
+  ]
  },
  {
   "ID": "hereford-hop",
@@ -17613,7 +18115,15 @@
    []
   ],
   "Article": "Hereford Hop",
-  "Revision": 1268200730
+  "Revision": 1268200730,
+  "Spots": [
+   {
+    "Lat": 52.0833,
+    "Lon": -2.75,
+    "Of": "Herefordshire",
+    "Source": "Wikidata Q23129"
+   }
+  ]
  },
  {
   "ID": "hermelin",
@@ -17772,6 +18282,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/fromage-de-herve"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 50.6333,
+    "Lon": 5.8,
+    "Of": "Herve",
+    "Source": "Wikidata Q683465"
+   }
+  ],
   "Picture": {
    "File": "Fromage de Herve.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Fromage_de_Herve.jpg",
@@ -17819,7 +18337,15 @@
    ]
   ],
   "Article": "Hirtenkäse",
-  "Revision": 1355185337
+  "Revision": 1355185337,
+  "Spots": [
+   {
+    "Lat": 47.5395,
+    "Lon": 10.1926,
+    "Of": "Allgäu",
+    "Source": "Wikidata Q169276"
+   }
+  ]
  },
  {
   "ID": "hoop-cheese",
@@ -18527,6 +19053,14 @@
   ],
   "Article": "List of cheeses",
   "Revision": 1393230440,
+  "Spots": [
+   {
+    "Lat": 35.6131,
+    "Lon": 127.2794,
+    "Of": "Imsil County",
+    "Source": "Wikidata Q50319"
+   }
+  ],
   "Picture": {
    "File": "Imsilgun County 12 (16577832127).jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Imsilgun_County_12_(16577832127).jpg",
@@ -18720,6 +19254,14 @@
   ],
   "Article": "Jarlsberg cheese",
   "Revision": 1388897917,
+  "Spots": [
+   {
+    "Lat": 59.29,
+    "Lon": 10.3858,
+    "Of": "Jarlsberg Manor",
+    "Source": "Wikidata Q1135675"
+   }
+  ],
   "Picture": {
    "File": "Jarlsberg cheese.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Jarlsberg_cheese.jpg",
@@ -18851,6 +19393,14 @@
   ],
   "Article": "Kalari cheese",
   "Revision": 1359452060,
+  "Spots": [
+   {
+    "Lat": 32.7333,
+    "Lon": 74.85,
+    "Of": "Jammu",
+    "Source": "Wikidata Q255455"
+   }
+  ],
   "Picture": {
    "File": "Famous Kalaadi of Ramnagar.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Famous_Kalaadi_of_Ramnagar.jpg",
@@ -18898,7 +19448,15 @@
    []
   ],
   "Article": "Kalimpong cheese",
-  "Revision": 1376784583
+  "Revision": 1376784583,
+  "Spots": [
+   {
+    "Lat": 27.06,
+    "Lon": 88.47,
+    "Of": "Kalimpong",
+    "Source": "Wikidata Q500877"
+   }
+  ]
  },
  {
   "ID": "kanach-panir",
@@ -19008,6 +19566,14 @@
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/kanterkaas-slash-kanternagelkaas-slash-kanterkomijnekaas"
    }
+  ],
+  "Spots": [
+   {
+    "Lat": 53.2014,
+    "Lon": 5.8,
+    "Of": "Friesland",
+    "Source": "Wikidata Q770"
+   }
   ]
  },
  {
@@ -19054,6 +19620,14 @@
   ],
   "Article": "Kars gravyer cheese",
   "Revision": 1280692820,
+  "Spots": [
+   {
+    "Lat": 40.4547,
+    "Lon": 43.0603,
+    "Of": "Kars Province",
+    "Source": "Wikidata Q83077"
+   }
+  ],
   "Picture": {
    "File": "Atatürk caddesi kars 9 2011.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk_caddesi_kars_9_2011.jpg",
@@ -19922,6 +20496,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/kopanisti-slash-kopanisti"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 37,
+    "Lon": 25.1667,
+    "Of": "Cyclades",
+    "Source": "Wikidata Q171132"
+   }
+  ],
   "Picture": {
    "File": "Κοπανιστή 2844.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%BF%CF%80%CE%B1%CE%BD%CE%B9%CF%83%CF%84%CE%AE_2844.jpg",
@@ -20404,6 +20986,14 @@
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/ser-korycinski-swojski"
    }
+  ],
+  "Spots": [
+   {
+    "Lat": 53.4451,
+    "Lon": 23.0907,
+    "Of": "Korycin",
+    "Source": "Wikidata Q2020899"
+   }
   ]
  },
  {
@@ -20733,6 +21323,14 @@
   ],
   "Article": "Laban rayeb",
   "Revision": 1384382129,
+  "Spots": [
+   {
+    "Lat": 30.9,
+    "Lon": 31.1167,
+    "Of": "Nile Delta",
+    "Source": "Wikidata Q179528"
+   }
+  ],
   "Picture": {
    "File": "A cup of laban rayeb.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:A_cup_of_laban_rayeb.jpg",
@@ -20839,6 +21437,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/ladoturi-mutilinis-slash-ladotyri-mytilinis"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 39.1047,
+    "Lon": 26.5536,
+    "Of": "Mytilene",
+    "Source": "Wikidata Q189059"
    }
   ],
   "Picture": {
@@ -21434,7 +22040,15 @@
    []
   ],
   "Article": "Lavaş cheese",
-  "Revision": 1360701872
+  "Revision": 1360701872,
+  "Spots": [
+   {
+    "Lat": 37.9108,
+    "Lon": 40.2367,
+    "Of": "Diyarbakır",
+    "Source": "Wikidata Q83387"
+   }
+  ]
  },
  {
   "ID": "le-riopelle-de-lisle",
@@ -21671,7 +22285,15 @@
    []
   ],
   "Article": "Liederkranz cheese",
-  "Revision": 1376905994
+  "Revision": 1376905994,
+  "Spots": [
+   {
+    "Lat": 41.3242,
+    "Lon": -74.1869,
+    "Of": "Monroe",
+    "Source": "Wikidata Q930299"
+   }
+  ]
  },
  {
   "ID": "lighvan",
@@ -21764,6 +22386,14 @@
   ],
   "Article": "Limburger",
   "Revision": 1378469107,
+  "Spots": [
+   {
+    "Lat": 50.6333,
+    "Lon": 5.8,
+    "Of": "Herve",
+    "Source": "Wikidata Q683465"
+   }
+  ],
   "Picture": {
    "File": "Cheese 27 bg 051806.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Cheese_27_bg_051806.jpg",
@@ -21873,6 +22503,14 @@
   ],
   "Article": "Liptauer",
   "Revision": 1391738874,
+  "Spots": [
+   {
+    "Lat": 49.0806,
+    "Lon": 19.6222,
+    "Of": "Liptov",
+    "Source": "Wikidata Q1521564"
+   }
+  ],
   "Picture": {
    "File": "Quark liptauer cheese.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Quark_liptauer_cheese.jpg",
@@ -22377,6 +23015,14 @@
      }
     ]
    }
+  ],
+  "Spots": [
+   {
+    "Lat": 43.8269,
+    "Lon": 17.0081,
+    "Of": "Livno",
+    "Source": "Wikidata Q746073"
+   }
   ]
  },
  {
@@ -22416,6 +23062,14 @@
   ],
   "Article": "List of cheeses",
   "Revision": 1393230440,
+  "Spots": [
+   {
+    "Lat": 40.9167,
+    "Lon": 44.5,
+    "Of": "Lori Province",
+    "Source": "Wikidata Q200350"
+   }
+  ],
   "Picture": {
    "File": "Cheese (Պանիր) 2740-2.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Cheese_(%D5%8A%D5%A1%D5%B6%D5%AB%D6%80)_2740-2.jpg",
@@ -22460,7 +23114,15 @@
    []
   ],
   "Article": "Lüneberg cheese",
-  "Revision": 1331281880
+  "Revision": 1331281880,
+  "Spots": [
+   {
+    "Lat": 47.3,
+    "Lon": 9.9,
+    "Of": "Vorarlberg",
+    "Source": "Wikidata Q38981"
+   }
+  ]
  },
  {
   "ID": "maasdam",
@@ -22815,6 +23477,18 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/mahon-menorca"
    }
   ],
+  "Also": [
+   "Queso Mahón-Menorca",
+   "formatge de Maó"
+  ],
+  "Spots": [
+   {
+    "Lat": 39.8894,
+    "Lon": 4.2642,
+    "Of": "Maó",
+    "Source": "Wikidata Q49550"
+   }
+  ],
   "Picture": {
    "File": "Mahon Cheese.JPG",
    "Address": "https://commons.wikimedia.org/wiki/File:Mahon_Cheese.JPG",
@@ -22823,11 +23497,7 @@
    "LicenceAddress": "https://creativecommons.org/licenses/by-sa/3.0/",
    "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mahon_Cheese.JPG/960px-Mahon_Cheese.JPG",
    "Sum": "cc0f7caaceda86cb2b75c0415c91c3bd4fa06ba12af56a0ee8fdbb8c505015fb"
-  },
-  "Also": [
-   "Queso Mahón-Menorca",
-   "formatge de Maó"
-  ]
+  }
  },
  {
   "ID": "majorero",
@@ -23012,6 +23682,14 @@
   ],
   "Article": "Mallorca cheese",
   "Revision": 1309973945,
+  "Spots": [
+   {
+    "Lat": 39.6167,
+    "Lon": 2.9833,
+    "Of": "Mallorca",
+    "Source": "Wikidata Q8828"
+   }
+  ],
   "Picture": {
    "File": "Formatge tendre i curat de Mallorca.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Formatge_tendre_i_curat_de_Mallorca.jpg",
@@ -23459,7 +24137,15 @@
    ]
   ],
   "Article": "Maribo cheese",
-  "Revision": 1292638090
+  "Revision": 1292638090,
+  "Spots": [
+   {
+    "Lat": 54.7753,
+    "Lon": 11.5035,
+    "Of": "Maribo",
+    "Source": "Wikidata Q386402"
+   }
+  ]
  },
  {
   "ID": "maroilles",
@@ -23697,6 +24383,14 @@
   ],
   "Article": "Mató",
   "Revision": 1337937710,
+  "Spots": [
+   {
+    "Lat": 41.85,
+    "Lon": 1.5667,
+    "Of": "Catalonia",
+    "Source": "Wikidata Q5705"
+   }
+  ],
   "Picture": {
    "File": "Mató.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Mat%C3%B3.jpg",
@@ -23746,6 +24440,14 @@
   ],
   "Article": "Maytag Blue cheese",
   "Revision": 1362075876,
+  "Spots": [
+   {
+    "Lat": 41.6986,
+    "Lon": -93.0469,
+    "Of": "Newton",
+    "Source": "Wikidata Q1657507"
+   }
+  ],
   "Picture": {
    "File": "Maytag blue cheese.JPG",
    "Address": "https://commons.wikimedia.org/wiki/File:Maytag_blue_cheese.JPG",
@@ -23895,6 +24597,14 @@
   ],
   "Article": "Metton",
   "Revision": 1358663214,
+  "Spots": [
+   {
+    "Lat": 47,
+    "Lon": 6,
+    "Of": "Franche-Comté",
+    "Source": "Wikidata Q16394"
+   }
+  ],
   "Picture": {
    "File": "Cancoillotte.JPG",
    "Address": "https://commons.wikimedia.org/wiki/File:Cancoillotte.JPG",
@@ -24043,7 +24753,15 @@
    []
   ],
   "Article": "Milleens",
-  "Revision": 1384389302
+  "Revision": 1384389302,
+  "Spots": [
+   {
+    "Lat": 51.6833,
+    "Lon": -9.95,
+    "Of": "Eyeries",
+    "Source": "Wikidata Q2084172"
+   }
+  ]
  },
  {
   "ID": "mimolette",
@@ -24269,7 +24987,15 @@
    ]
   ],
   "Article": "Mishavin",
-  "Revision": 1367454180
+  "Revision": 1367454180,
+  "Spots": [
+   {
+    "Lat": 42.4667,
+    "Lon": 19.5667,
+    "Of": "Kelmend region",
+    "Source": "Wikidata Q3300981"
+   }
+  ]
  },
  {
   "ID": "mizithra",
@@ -24660,6 +25386,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/montasio"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 46.4378,
+    "Lon": 13.4333,
+    "Of": "Jôf di Montasio",
+    "Source": "Wikidata Q1759191"
+   }
+  ],
   "Picture": {
    "File": "Montasio 01.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Montasio_01.jpg",
@@ -24792,7 +25526,15 @@
    []
   ],
   "Article": "Monterey Jack",
-  "Revision": 1371519667
+  "Revision": 1371519667,
+  "Spots": [
+   {
+    "Lat": 36.6002,
+    "Lon": -121.8947,
+    "Of": "Monterey",
+    "Source": "Wikidata Q487315"
+   }
+  ]
  },
  {
   "ID": "moose-cheese",
@@ -24829,7 +25571,15 @@
    []
   ],
   "Article": "Moose cheese",
-  "Revision": 1357609709
+  "Revision": 1357609709,
+  "Spots": [
+   {
+    "Lat": 63.9167,
+    "Lon": 19.2167,
+    "Of": "Bjurholm Municipality",
+    "Source": "Wikidata Q376003"
+   }
+  ]
  },
  {
   "ID": "morbier",
@@ -25048,7 +25798,15 @@
    []
   ],
   "Article": "Motal (cheese)",
-  "Revision": 1367461143
+  "Revision": 1367461143,
+  "Spots": [
+   {
+    "Lat": 39.25,
+    "Lon": 46.25,
+    "Of": "Syunik Province",
+    "Source": "Wikidata Q2523428"
+   }
+  ]
  },
  {
   "ID": "mozzarella",
@@ -25855,6 +26613,14 @@
   ],
   "Also": [
    "Queso de Murcia"
+  ],
+  "Spots": [
+   {
+    "Lat": 38,
+    "Lon": -1.8333,
+    "Of": "Region of Murcia",
+    "Source": "Wikidata Q5772"
+   }
   ]
  },
  {
@@ -26053,7 +26819,15 @@
    []
   ],
   "Article": "Nabulsi cheese",
-  "Revision": 1389028781
+  "Revision": 1389028781,
+  "Spots": [
+   {
+    "Lat": 32.2208,
+    "Lon": 35.2628,
+    "Of": "Nablus",
+    "Source": "Wikidata Q214178"
+   }
+  ]
  },
  {
   "ID": "nadugi",
@@ -26571,6 +27345,14 @@
   ],
   "Article": "Oka cheese",
   "Revision": 1381502274,
+  "Spots": [
+   {
+    "Lat": 45.4667,
+    "Lon": -74.0833,
+    "Of": "Oka",
+    "Source": "Wikidata Q729382"
+   }
+  ],
   "Picture": {
    "File": "Oka cheese 2.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Oka_cheese_2.jpg",
@@ -26930,6 +27712,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/oscypek"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 49.2006,
+    "Lon": 19.9739,
+    "Of": "Tatra Mountains",
+    "Source": "Wikidata Q194263"
+   }
+  ],
   "Picture": {
    "File": "CB oscypek.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:CB_oscypek.jpg",
@@ -27222,6 +28012,14 @@
   ],
   "Article": "Ossetian cheese",
   "Revision": 1285540672,
+  "Spots": [
+   {
+    "Lat": 43.1833,
+    "Lon": 44.2333,
+    "Of": "North Ossetia–Alania",
+    "Source": "Wikidata Q5237"
+   }
+  ],
   "Picture": {
    "File": "Осетинский сыр.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%81%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D1%8B%D1%80.jpg",
@@ -27693,6 +28491,14 @@
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/queso-paipa"
    }
+  ],
+  "Spots": [
+   {
+    "Lat": 5.78,
+    "Lon": -73.1175,
+    "Of": "Paipa",
+    "Source": "Wikidata Q1391867"
+   }
   ]
  },
  {
@@ -27736,6 +28542,14 @@
   ],
   "Article": "Pallone di Gravina",
   "Revision": 1360853575,
+  "Spots": [
+   {
+    "Lat": 40.8206,
+    "Lon": 16.4233,
+    "Of": "Gravina in Puglia",
+    "Source": "Wikidata Q51829"
+   }
+  ],
   "Picture": {
    "File": "Pallone di Gravina.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Pallone_di_Gravina.jpg",
@@ -27916,6 +28730,14 @@
   ],
   "Article": "Palmito cheese",
   "Revision": 1319498604,
+  "Spots": [
+   {
+    "Lat": 10.6942,
+    "Lon": -84.3624,
+    "Of": "Cutris",
+    "Source": "Wikidata Q3699797"
+   }
+  ],
   "Picture": {
    "File": "Palmito cheese.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Palmito_cheese.jpg",
@@ -28118,7 +28940,15 @@
    []
   ],
   "Article": "Panquehue cheese",
-  "Revision": 1372546407
+  "Revision": 1372546407,
+  "Spots": [
+   {
+    "Lat": -32.8,
+    "Lon": -70.8333,
+    "Of": "Panquehue",
+    "Source": "Wikidata Q51078"
+   }
+  ]
  },
  {
   "ID": "paraguay-cheese",
@@ -28584,6 +29414,14 @@
   ],
   "Article": "Pata de mulo cheese",
   "Revision": 1338523847,
+  "Spots": [
+   {
+    "Lat": 42.0144,
+    "Lon": -5.1159,
+    "Of": "Tierra de Campos",
+    "Source": "Wikidata Q2328124"
+   }
+  ],
   "Picture": {
    "File": "Queso pata de mulo 05.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Queso_pata_de_mulo_05.jpg",
@@ -28690,6 +29528,17 @@
   ],
   "Article": "Payoyo cheese",
   "Revision": 1357936418,
+  "Also": [
+   "queso payoyo"
+  ],
+  "Spots": [
+   {
+    "Lat": 36.6969,
+    "Lon": -5.3836,
+    "Of": "Villaluenga del Rosario",
+    "Source": "Wikidata Q650598"
+   }
+  ],
   "Picture": {
    "File": "Payoyo de Cabra - Club del Queso Mumumío - Septiembre 2012.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Payoyo_de_Cabra_-_Club_del_Queso_Mumum%C3%ADo_-_Septiembre_2012.jpg",
@@ -28698,10 +29547,7 @@
    "LicenceAddress": "https://creativecommons.org/licenses/by/2.0/",
    "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Payoyo_de_Cabra_-_Club_del_Queso_Mumum%C3%ADo_-_Septiembre_2012.jpg/960px-Payoyo_de_Cabra_-_Club_del_Queso_Mumum%C3%ADo_-_Septiembre_2012.jpg",
    "Sum": "d8ab1002f2293e5e8a1431f83060b21e09f66b04309dcd4cca5b8dfea94e8cd4"
-  },
-  "Also": [
-   "queso payoyo"
-  ]
+  }
  },
  {
   "ID": "pecorino-di-carmasciano",
@@ -28901,6 +29747,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/pecorino-di-filiano"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 40.8167,
+    "Lon": 15.7,
+    "Of": "Filiano",
+    "Source": "Wikidata Q52569"
    }
   ]
  },
@@ -29350,6 +30204,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/pecorino-sardo"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 40,
+    "Lon": 9,
+    "Of": "Sardinia",
+    "Source": "Wikidata Q1462"
+   }
+  ],
   "Picture": {
    "File": "Pecorino Sardo Cheese.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Pecorino_Sardo_Cheese.jpg",
@@ -29659,6 +30521,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/pecorino-siciliano"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 37.6,
+    "Lon": 14.0167,
+    "Of": "Sicily",
+    "Source": "Wikidata Q1460"
+   }
+  ],
   "Picture": {
    "File": "Pecorino siciliano DOP 6.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Pecorino_siciliano_DOP_6.jpg",
@@ -29866,6 +30736,14 @@
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/pecorino-toscano"
    }
+  ],
+  "Spots": [
+   {
+    "Lat": 43.45,
+    "Lon": 11.2,
+    "Of": "Tuscany",
+    "Source": "Wikidata Q1273"
+   }
   ]
  },
  {
@@ -30050,7 +30928,15 @@
    []
   ],
   "Article": "Penteleu",
-  "Revision": 1261248655
+  "Revision": 1261248655,
+  "Spots": [
+   {
+    "Lat": 45.651,
+    "Lon": 26.3365,
+    "Of": "Buzău Mountains",
+    "Source": "Wikidata Q5003616"
+   }
+  ]
  },
  {
   "ID": "pepato",
@@ -30265,6 +31151,14 @@
     ]
    }
   ],
+  "Spots": [
+   {
+    "Lat": 44.25,
+    "Lon": 2.7,
+    "Of": "Aveyron",
+    "Source": "Wikidata Q3216"
+   }
+  ],
   "Picture": {
    "File": "Cheese Pérail.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Cheese_P%C3%A9rail.jpg",
@@ -30312,6 +31206,14 @@
   ],
   "Article": "Petit suisse",
   "Revision": 1300027748,
+  "Spots": [
+   {
+    "Lat": 49.7594,
+    "Lon": 1.5761,
+    "Of": "Auvilliers",
+    "Source": "Wikidata Q1112304"
+   }
+  ],
   "Picture": {
    "File": "Petit-suisse assiette.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Petit-suisse_assiette.jpg",
@@ -30725,6 +31627,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/piave-cheese"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 45.7333,
+    "Lon": 11.85,
+    "Of": "Veneto",
+    "Source": "Wikidata Q1243"
+   }
+  ],
   "Picture": {
    "File": "Piave vecchio selezione oro.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Piave_vecchio_selezione_oro.jpg",
@@ -31013,6 +31923,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/picon-bejes-tresviso"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 43.2583,
+    "Lon": -4.6667,
+    "Of": "Tresviso",
+    "Source": "Wikidata Q1623031"
+   }
+  ],
   "Picture": {
    "File": "Picón Bejes-Tresviso cheese.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Pic%C3%B3n_Bejes-Tresviso_cheese.jpg",
@@ -31059,6 +31977,14 @@
   ],
   "Article": "Pied-De-Vent",
   "Revision": 1307803739,
+  "Spots": [
+   {
+    "Lat": 47.4483,
+    "Lon": -61.7522,
+    "Of": "Magdalen Islands",
+    "Source": "Wikidata Q1348763"
+   }
+  ],
   "Picture": {
    "File": "Fromage Pied-De-Vent.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Fromage_Pied-De-Vent.jpg",
@@ -31112,6 +32038,14 @@
   ],
   "Article": "Pikauba (cheese)",
   "Revision": 1368125632,
+  "Spots": [
+   {
+    "Lat": 49.8667,
+    "Lon": -71.75,
+    "Of": "Saguenay–Lac-Saint-Jean",
+    "Source": "Wikidata Q615914"
+   }
+  ],
   "Picture": {
    "File": "Pikauba (fromage) 03.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Pikauba_(fromage)_03.jpg",
@@ -31158,7 +32092,15 @@
    []
   ],
   "Article": "Pinconning cheese",
-  "Revision": 1380727543
+  "Revision": 1380727543,
+  "Spots": [
+   {
+    "Lat": 43.8536,
+    "Lon": -83.965,
+    "Of": "Pinconning",
+    "Source": "Wikidata Q2988028"
+   }
+  ]
  },
  {
   "ID": "pont-leveque",
@@ -31458,6 +32400,14 @@
   ],
   "Article": "Port Salut",
   "Revision": 1306541194,
+  "Spots": [
+   {
+    "Lat": 47.9958,
+    "Lon": -0.7139,
+    "Of": "Entrammes",
+    "Source": "Wikidata Q1003637"
+   }
+  ],
   "Picture": {
    "File": "Port Salut cheese.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Port_Salut_cheese.jpg",
@@ -31679,7 +32629,15 @@
    ]
   ],
   "Article": "Prescinsêua",
-  "Revision": 1367011710
+  "Revision": 1367011710,
+  "Spots": [
+   {
+    "Lat": 44.4112,
+    "Lon": 8.9327,
+    "Of": "Province of Genoa",
+    "Source": "Wikidata Q16183"
+   }
+  ]
  },
  {
   "ID": "provel",
@@ -31982,6 +32940,14 @@
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/provola-dei-nebrodi"
    }
+  ],
+  "Spots": [
+   {
+    "Lat": 40.75,
+    "Lon": 14.95,
+    "Of": "Campania",
+    "Source": "Wikidata Q1438"
+   }
   ]
  },
  {
@@ -32023,6 +32989,14 @@
   ],
   "Article": "Provoleta",
   "Revision": 1364196675,
+  "Spots": [
+   {
+    "Lat": -31.4167,
+    "Lon": -64.1833,
+    "Of": "Córdoba",
+    "Source": "Wikidata Q44210"
+   }
+  ],
   "Picture": {
    "File": "Provoleta argentina.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Provoleta_argentina.jpg",
@@ -32773,6 +33747,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/quartirolo-lombardo"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 45.65,
+    "Lon": 9.95,
+    "Of": "Lombardy",
+    "Source": "Wikidata Q1210"
+   }
+  ],
   "Picture": {
    "File": "Quartirolo lombardo 2.JPG",
    "Address": "https://commons.wikimedia.org/wiki/File:Quartirolo_lombardo_2.JPG",
@@ -33032,6 +34014,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/queijo-de-azeitao"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 38.5194,
+    "Lon": -9.0138,
+    "Of": "Azeitão (São Lourenço e São Simão)",
+    "Source": "Wikidata Q793641"
    }
   ],
   "Picture": {
@@ -33324,6 +34314,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/queijo-de-cabra-transmontano-slash-queijo-de-cabra-transmontano-velho"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 41.5833,
+    "Lon": -7.1667,
+    "Of": "Alto Trás-os-Montes Subregion",
+    "Source": "Wikidata Q443584"
+   }
+  ],
   "Picture": {
    "File": "Queijo de cabra transmontano.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Queijo_de_cabra_transmontano.jpg",
@@ -33372,7 +34370,15 @@
    ]
   ],
   "Article": "Queijo de colônia",
-  "Revision": 1364105741
+  "Revision": 1364105741,
+  "Spots": [
+   {
+    "Lat": -29.75,
+    "Lon": -53.15,
+    "Of": "Rio Grande do Sul",
+    "Source": "Wikidata Q40030"
+   }
+  ]
  },
  {
   "ID": "queijo-de-nisa",
@@ -33584,7 +34590,15 @@
    []
   ],
   "Article": "Queijo prato",
-  "Revision": 1354152365
+  "Revision": 1354152365,
+  "Spots": [
+   {
+    "Lat": -21.9758,
+    "Lon": -44.6028,
+    "Of": "Aiuruoca",
+    "Source": "Wikidata Q1749739"
+   }
+  ]
  },
  {
   "ID": "quesillo",
@@ -33623,7 +34637,15 @@
    []
   ],
   "Article": "Quesillo",
-  "Revision": 1391510502
+  "Revision": 1391510502,
+  "Spots": [
+   {
+    "Lat": 4.0281,
+    "Lon": -74.97,
+    "Of": "Guamo",
+    "Source": "Wikidata Q664349"
+   }
+  ]
  },
  {
   "ID": "queso-blanco",
@@ -33772,6 +34794,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/raclette-du-valais-slash-walliser-raclette"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 46.275,
+    "Lon": 7.5,
+    "Of": "Canton of Valais",
+    "Source": "Wikidata Q834"
    }
   ]
  },
@@ -33931,6 +34961,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/ragusano"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 36.925,
+    "Lon": 14.7306,
+    "Of": "Ragusa",
+    "Source": "Wikidata Q13674"
    }
   ],
   "Picture": {
@@ -34138,6 +35176,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/raschera"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 44.3833,
+    "Lon": 7.55,
+    "Of": "Province of Cuneo",
+    "Source": "Wikidata Q15091"
    }
   ],
   "Picture": {
@@ -34698,6 +35744,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/redykolka"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 49.4793,
+    "Lon": 20.0291,
+    "Of": "Podhale",
+    "Source": "Wikidata Q115155"
+   }
+  ],
   "Picture": {
    "File": "Redykołka i żurawina, Poznań.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Redyko%C5%82ka_i_%C5%BCurawina,_Pozna%C5%84.jpg",
@@ -34826,7 +35880,15 @@
    ]
   ],
   "Article": "Remoudou",
-  "Revision": 1331282742
+  "Revision": 1331282742,
+  "Spots": [
+   {
+    "Lat": 50.6333,
+    "Lon": 5.8,
+    "Of": "Herve",
+    "Source": "Wikidata Q683465"
+   }
+  ]
  },
  {
   "ID": "requeijao",
@@ -35180,7 +36242,15 @@
    []
   ],
   "Article": "Rigouta",
-  "Revision": 1345336377
+  "Revision": 1345336377,
+  "Spots": [
+   {
+    "Lat": 36.7256,
+    "Lon": 9.1817,
+    "Of": "Béja",
+    "Source": "Wikidata Q814982"
+   }
+  ]
  },
  {
   "ID": "robiola",
@@ -35819,6 +36889,14 @@
   ],
   "Article": "Rubing",
   "Revision": 1377372232,
+  "Spots": [
+   {
+    "Lat": 25.0494,
+    "Lon": 102.7089,
+    "Of": "Yunnan",
+    "Source": "Wikidata Q43194"
+   }
+  ],
   "Picture": {
    "File": "大理乳饼.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%90%86%E4%B9%B3%E9%A5%BC.jpg",
@@ -36773,7 +37851,15 @@
    []
   ],
   "Article": "Salcë shakulli",
-  "Revision": 1384382111
+  "Revision": 1384382111,
+  "Spots": [
+   {
+    "Lat": 40.2333,
+    "Lon": 20.35,
+    "Of": "Përmet",
+    "Source": "Wikidata Q642856"
+   }
+  ]
  },
  {
   "ID": "salers",
@@ -37110,6 +38196,14 @@
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/salva-cremasco"
    }
+  ],
+  "Spots": [
+   {
+    "Lat": 45.3667,
+    "Lon": 9.6833,
+    "Of": "Crema",
+    "Source": "Wikidata Q42793"
+   }
   ]
  },
  {
@@ -37421,7 +38515,15 @@
    []
   ],
   "Article": "Santarém cheese",
-  "Revision": 1381239763
+  "Revision": 1381239763,
+  "Spots": [
+   {
+    "Lat": 39.2392,
+    "Lon": -8.6869,
+    "Of": "Santarém",
+    "Source": "Wikidata Q273877"
+   }
+  ]
  },
  {
   "ID": "sao-jorge",
@@ -37611,6 +38713,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/sbrinz"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 47,
+    "Lon": 8.5,
+    "Of": "Central Switzerland",
+    "Source": "Wikidata Q30978"
    }
   ]
  },
@@ -37825,6 +38935,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/selles-sur-cher"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 47.2756,
+    "Lon": 1.5547,
+    "Of": "Selles-sur-Cher",
+    "Source": "Wikidata Q832386"
    }
   ],
   "Picture": {
@@ -38044,6 +39162,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/queijo-serpa"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 37.9333,
+    "Lon": -7.5833,
+    "Of": "Serpa",
+    "Source": "Wikidata Q550963"
    }
   ]
  },
@@ -38451,6 +39577,14 @@
   ],
   "Article": "Sharr (cheese)",
   "Revision": 1367470041,
+  "Spots": [
+   {
+    "Lat": 42.0836,
+    "Lon": 20.8333,
+    "Of": "Šar Mountains",
+    "Source": "Wikidata Q391195"
+   }
+  ],
   "Picture": {
    "File": "Sharri Cheese with Dil on Top.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Sharri_Cheese_with_Dil_on_Top.jpg",
@@ -38708,6 +39842,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/silter"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 46.0075,
+    "Lon": 10.3475,
+    "Of": "Val Camonica",
+    "Source": "Wikidata Q734317"
    }
   ],
   "Picture": {
@@ -39056,6 +40198,14 @@
      }
     ]
    }
+  ],
+  "Spots": [
+   {
+    "Lat": 44.747,
+    "Lon": 15.242,
+    "Of": "Lika",
+    "Source": "Wikidata Q142894"
+   }
   ]
  },
  {
@@ -39257,6 +40407,14 @@
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/spressa-delle-giudicarie"
    }
+  ],
+  "Spots": [
+   {
+    "Lat": 46.03,
+    "Lon": 10.73,
+    "Of": "Giudicarie",
+    "Source": "Wikidata Q465159"
+   }
   ]
  },
  {
@@ -39387,6 +40545,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/squacquerone-di-romagna"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 44.1774,
+    "Lon": 12.1248,
+    "Of": "Romagna",
+    "Source": "Wikidata Q244482"
+   }
+  ],
   "Picture": {
    "File": "Squacquerone Romagnolo 1.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Squacquerone_Romagnolo_1.jpg",
@@ -39437,6 +40603,14 @@
   ],
   "Article": "Stichelton",
   "Revision": 1380947480,
+  "Spots": [
+   {
+    "Lat": 53.2621,
+    "Lon": -1.156,
+    "Of": "Welbeck Abbey",
+    "Source": "Wikidata Q2390615"
+   }
+  ],
   "Picture": {
    "File": "Wikicheese - Stichelton - 20160520 - 010.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Wikicheese_-_Stichelton_-_20160520_-_010.jpg",
@@ -39580,6 +40754,14 @@
   ],
   "Article": "Stinking Bishop",
   "Revision": 1364609751,
+  "Spots": [
+   {
+    "Lat": 51.9786,
+    "Lon": -2.4377,
+    "Of": "Dymock",
+    "Source": "Wikidata Q5318857"
+   }
+  ],
   "Picture": {
    "File": "A slice of Stinking Bishop cheese.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:A_slice_of_Stinking_Bishop_cheese.jpg",
@@ -39674,7 +40856,15 @@
    ]
   ],
   "Article": "Stracciata",
-  "Revision": 1380987328
+  "Revision": 1380987328,
+  "Spots": [
+   {
+    "Lat": 41.7,
+    "Lon": 14.6167,
+    "Of": "Molise",
+    "Source": "Wikidata Q1443"
+   }
+  ]
  },
  {
   "ID": "stracciatella",
@@ -39714,6 +40904,14 @@
   ],
   "Article": "Stracciatella (cheese)",
   "Revision": 1378729294,
+  "Spots": [
+   {
+    "Lat": 41.0086,
+    "Lon": 16.5128,
+    "Of": "Apulia",
+    "Source": "Wikidata Q1447"
+   }
+  ],
   "Picture": {
    "File": "Stracciatella formaggio fresco 2.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Stracciatella_formaggio_fresco_2.jpg",
@@ -39986,7 +41184,15 @@
    []
   ],
   "Article": "Sura Kees",
-  "Revision": 1366995677
+  "Revision": 1366995677,
+  "Spots": [
+   {
+    "Lat": 47.08,
+    "Lon": 9.9,
+    "Of": "Montafon",
+    "Source": "Wikidata Q698628"
+   }
+  ]
  },
  {
   "ID": "surti-paneer",
@@ -40029,6 +41235,14 @@
   ],
   "Article": "Surti paneer",
   "Revision": 1388075755,
+  "Spots": [
+   {
+    "Lat": 21.205,
+    "Lon": 72.84,
+    "Of": "Surat",
+    "Source": "Wikidata Q4629"
+   }
+  ],
   "Picture": {
    "File": "Surati Paneer.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Surati_Paneer.jpg",
@@ -40172,6 +41386,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/svecia"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 56.6667,
+    "Lon": 16.3667,
+    "Of": "Kalmar Municipality",
+    "Source": "Wikidata Q508153"
    }
   ],
   "Picture": {
@@ -40512,6 +41734,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/taleggio"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 45.9,
+    "Lon": 9.5667,
+    "Of": "Taleggio",
+    "Source": "Wikidata Q101641"
    }
   ],
   "Picture": {
@@ -41609,6 +42839,14 @@
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/tolminc"
    }
+  ],
+  "Spots": [
+   {
+    "Lat": 46.183,
+    "Lon": 13.733,
+    "Of": "Tolmin",
+    "Source": "Wikidata Q8011223"
+   }
   ]
  },
  {
@@ -42512,6 +43750,14 @@
   ],
   "Article": "Tomme Vaudoise",
   "Revision": 1348919607,
+  "Spots": [
+   {
+    "Lat": 46.6,
+    "Lon": 6.55,
+    "Of": "Canton of Vaud",
+    "Source": "Wikidata Q12771"
+   }
+  ],
   "Picture": {
    "File": "Tomme Fleurette1.JPG",
    "Address": "https://commons.wikimedia.org/wiki/File:Tomme_Fleurette1.JPG",
@@ -43022,6 +44268,14 @@
   ],
   "Article": "Turrialba cheese",
   "Revision": 1243674709,
+  "Spots": [
+   {
+    "Lat": 9.9,
+    "Lon": -83.6833,
+    "Of": "Turrialba Canton",
+    "Source": "Wikidata Q2610150"
+   }
+  ],
   "Picture": {
    "File": "Queso Turrialba.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Queso_Turrialba.jpg",
@@ -43208,6 +44462,14 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/tiroler-graukase"
    }
   ],
+  "Spots": [
+   {
+    "Lat": 47.2667,
+    "Lon": 11.4,
+    "Of": "Tyrol",
+    "Source": "Wikidata Q42880"
+   }
+  ],
   "Picture": {
    "File": "Tyrolean grey cheese Loaf Cut.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Tyrolean_grey_cheese_Loaf_Cut.jpg",
@@ -43264,6 +44526,14 @@
   ],
   "Article": "Tzfatit",
   "Revision": 1392218126,
+  "Spots": [
+   {
+    "Lat": 32.9658,
+    "Lon": 35.4983,
+    "Of": "Safed",
+    "Source": "Wikidata Q188336"
+   }
+  ],
   "Picture": {
    "File": "Safed cheese.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Safed_cheese.jpg",
@@ -43377,6 +44647,14 @@
     "Date": "2020-12-31",
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/vacherin-fribourgeois"
+   }
+  ],
+  "Spots": [
+   {
+    "Lat": 46.7167,
+    "Lon": 7.0833,
+    "Of": "Canton of Fribourg",
+    "Source": "Wikidata Q12640"
    }
   ],
   "Picture": {
@@ -43690,6 +44968,19 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/queso-de-valdeon"
    }
   ],
+  "Also": [
+   "Queso de Valdeón",
+   "Quesu de Valdión",
+   "queso Valdeón"
+  ],
+  "Spots": [
+   {
+    "Lat": 43.1517,
+    "Lon": -4.9194,
+    "Of": "Posada de Valdeón",
+    "Source": "Wikidata Q1635220"
+   }
+  ],
   "Picture": {
    "File": "Queso de Valdeón (León).jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Queso_de_Valde%C3%B3n_(Le%C3%B3n).jpg",
@@ -43698,12 +44989,7 @@
    "LicenceAddress": "https://creativecommons.org/licenses/by/3.0/",
    "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Queso_de_Valde%C3%B3n_%28Le%C3%B3n%29.jpg/960px-Queso_de_Valde%C3%B3n_%28Le%C3%B3n%29.jpg",
    "Sum": "77c008c59ecfd2df56766e5b286c087bfed648b7073c348017e45c6aac089125"
-  },
-  "Also": [
-   "Queso de Valdeón",
-   "Quesu de Valdión",
-   "queso Valdeón"
-  ]
+  }
  },
  {
   "ID": "valencay",
@@ -43884,6 +45170,17 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/valle-daosta-fromadzo"
    }
   ],
+  "Also": [
+   "Vallée d'Aoste Fromadzo"
+  ],
+  "Spots": [
+   {
+    "Lat": 45.7167,
+    "Lon": 7.3667,
+    "Of": "Aosta Valley",
+    "Source": "Wikidata Q1222"
+   }
+  ],
   "Picture": {
    "File": "Fromadzo DOP - Foire de Saint-Ours 2026.png",
    "Address": "https://commons.wikimedia.org/wiki/File:Fromadzo_DOP_-_Foire_de_Saint-Ours_2026.png",
@@ -43892,10 +45189,7 @@
    "LicenceAddress": "https://creativecommons.org/licenses/by/4.0/",
    "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Fromadzo_DOP_-_Foire_de_Saint-Ours_2026.png/960px-Fromadzo_DOP_-_Foire_de_Saint-Ours_2026.png",
    "Sum": "0b4826acec823099e907d2b12a944f5579c56d95923386a2bc186e3886daf7f9"
-  },
-  "Also": [
-   "Vallée d'Aoste Fromadzo"
-  ]
+  }
  },
  {
   "ID": "valtellina-casera",
@@ -44020,6 +45314,14 @@
   ],
   "Article": "Van herbed cheese",
   "Revision": 1326715946,
+  "Spots": [
+   {
+    "Lat": 38.5011,
+    "Lon": 43.3731,
+    "Of": "Van Province",
+    "Source": "Wikidata Q80550"
+   }
+  ],
   "Picture": {
    "File": "Otlu peynir from Van.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Otlu_peynir_from_Van.jpg",
@@ -44125,7 +45427,15 @@
    []
   ],
   "Article": "Vezzena",
-  "Revision": 1301896677
+  "Revision": 1301896677,
+  "Spots": [
+   {
+    "Lat": 45.9333,
+    "Lon": 11.2667,
+    "Of": "Lavarone",
+    "Source": "Wikidata Q247734"
+   }
+  ]
  },
  {
   "ID": "vieux-boulogne",
@@ -44167,7 +45477,15 @@
    []
   ],
   "Article": "Vieux-Boulogne",
-  "Revision": 1311754112
+  "Revision": 1311754112,
+  "Spots": [
+   {
+    "Lat": 50.7256,
+    "Lon": 1.6139,
+    "Of": "Boulogne-sur-Mer",
+    "Source": "Wikidata Q81997"
+   }
+  ]
  },
  {
   "ID": "vlasic",
@@ -44215,7 +45533,15 @@
    ]
   ],
   "Article": "Vlašić cheese",
-  "Revision": 1369241879
+  "Revision": 1369241879,
+  "Spots": [
+   {
+    "Lat": 44.2925,
+    "Lon": 17.6362,
+    "Of": "Vlašić",
+    "Source": "Wikidata Q425929"
+   }
+  ]
  },
  {
   "ID": "vorarlberger-bergkase",
@@ -44479,6 +45805,14 @@
   ],
   "Article": "Waterloo cheese",
   "Revision": 1280693846,
+  "Spots": [
+   {
+    "Lat": 51.3632,
+    "Lon": -0.9621,
+    "Of": "Riseley",
+    "Source": "Wikidata Q7335994"
+   }
+  ],
   "Picture": {
    "File": "Waterloo Cheese.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Waterloo_Cheese.jpg",
@@ -44650,6 +45984,18 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/weisslacker-slash-allgauer-weisslacker"
    }
   ],
+  "Also": [
+   "bierkäse",
+   "beer cheese"
+  ],
+  "Spots": [
+   {
+    "Lat": 47.5395,
+    "Lon": 10.1926,
+    "Of": "Allgäu",
+    "Source": "Wikidata Q169276"
+   }
+  ],
   "Picture": {
    "File": "Weisslacker mit brot.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Weisslacker_mit_brot.jpg",
@@ -44658,11 +46004,7 @@
    "LicenceAddress": "https://creativecommons.org/licenses/by-sa/3.0/",
    "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Weisslacker_mit_brot.jpg/960px-Weisslacker_mit_brot.jpg",
    "Sum": "a99f7a73217998e342f14efc793d9452f97bf74063d1f1b53705bf8e53db888e"
-  },
-  "Also": [
-   "bierkäse",
-   "beer cheese"
-  ]
+  }
  },
  {
   "ID": "wensleydale",
@@ -45164,6 +46506,14 @@
     "Number": "",
     "Record": "https://www.gov.uk/protected-food-drink-names/ksugalo-siteias-slash-ksigalo-siteias-slash-xygalo-siteias-slash-xigalo-siteias"
    }
+  ],
+  "Spots": [
+   {
+    "Lat": 35.2077,
+    "Lon": 26.1069,
+    "Of": "Sitia",
+    "Source": "Wikidata Q985549"
+   }
   ]
  },
  {
@@ -45301,7 +46651,15 @@
    []
   ],
   "Article": "List of cheeses",
-  "Revision": 1393230440
+  "Revision": 1393230440,
+  "Spots": [
+   {
+    "Lat": 39.7667,
+    "Lon": 45.35,
+    "Of": "Yeghegnadzor",
+    "Source": "Wikidata Q39538"
+   }
+  ]
  },
  {
   "ID": "yemeni-cheese",
@@ -45488,6 +46846,17 @@
     "Record": "https://www.gov.uk/protected-food-drink-names/queso-zamorano"
    }
   ],
+  "Also": [
+   "Queso zamorano"
+  ],
+  "Spots": [
+   {
+    "Lat": 41.75,
+    "Lon": -6,
+    "Of": "Zamora Province",
+    "Source": "Wikidata Q71113"
+   }
+  ],
   "Picture": {
    "File": "Zamorano Jon Sullivan.jpg",
    "Address": "https://commons.wikimedia.org/wiki/File:Zamorano_Jon_Sullivan.jpg",
@@ -45496,10 +46865,7 @@
    "LicenceAddress": "",
    "Copy": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Zamorano_Jon_Sullivan.jpg/960px-Zamorano_Jon_Sullivan.jpg",
    "Sum": "210ddd27f1c8bb624d4a712044d043fa127237df376aff10632e3772351e8fd5"
-  },
-  "Also": [
-   "Queso zamorano"
-  ]
+  }
  },
  {
   "ID": "ziger",

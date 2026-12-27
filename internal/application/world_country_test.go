@@ -94,23 +94,34 @@ func TestNoPlaceKnown(t *testing.T) {
 	of := d.TheCountry(country)
 	same(t, "its marks", len(of.Marks), 0)
 	same(t, "its count", of.Count, "1 cheese")
-	same(t, "what is said", of.Key, "No numbers: no source names a place here.")
+	same(t, "what is said", of.Key, "No numbers: no one place here was found.")
 	same(t, "its credit", d.Head().Credit, "Cheeses: Wikipedia, CC BY-SA 4.0. Outlines: Natural Earth, public domain.")
+}
+
+// FR-043: Limburger, of three countries, is from a place in Belgium close to Germany. It has a
+// number in Belgium alone.
+func TestAPlaceOverTheBorder(t *testing.T) {
+	t.Parallel()
+	d := opened()
+	for code, has := range map[string]bool{"BE": true, "DE": false, "NL": false} {
+		d.SeeCountry(code)
+		same(t, code, named(d.TheCountry(country), "Limburger").Mark > 0, has)
+	}
 }
 
 // FR-044, FR-046: the key says what a number is, why cheeses share one and why some have none,
 // each only where it holds.
 func TestTheKeyToTheNumbers(t *testing.T) {
 	t.Parallel()
+	shared := func(of CountryPage) bool {
+		return slices.ContainsFunc(of.Marks, func(m MapMark) bool { return m.Cheeses > 1 })
+	}
 	d := opened()
 	d.SeeCountry("DE")
 	d.ZoomMap(-2, country)
 	of := d.TheCountry(country)
-	same(t, "one number for several", of.Marks[0].Cheeses > 1, true)
-	same(t, "the widest map", of.Key, "A number shows about where a cheese is from. Cheeses close together share one; Closer may part them. No number: no source names a place here.")
-	shared := func(of CountryPage) bool {
-		return slices.ContainsFunc(of.Marks, func(m MapMark) bool { return m.Cheeses > 1 })
-	}
+	same(t, "one number for several", shared(of), true)
+	same(t, "the widest map", of.Key, "A number shows about where a cheese is from. Cheeses close together share one; Closer may part them. No number: no one place here was found for it.")
 	single, stuck := false, false
 	for _, c := range d.TheCountries() {
 		d.OpenCountry(c.At)

@@ -361,8 +361,8 @@ the list of all its cheeses, each of which a tap opens.
 Acceptance: Greece's list holds Feta and Halloumi's does not stand there.
 
 **FR-043 No place known** (Must; the failure path of FR-042)
-If no source names a cheese's place, then InkFromage shall list it with no mark on the map; it shall
-give it no place of its own making. A place that lies outside the cheese's own country gets no mark
+If no source names one place for a cheese, as with a kind made in many places or one of a wide area,
+then InkFromage shall list it with no mark on the map; it shall give it no place of its own making. A place that lies outside the cheese's own country gets no mark
 either.
 Acceptance: a test finds a source for every mark.
 
@@ -380,7 +380,7 @@ Acceptance: a test opens every country from the list.
 InkFromage shall say under a country's map, beside a number drawn as on the map, that a number shows
 about where a cheese is from. Where cheeses share a number it shall say that those close together
 do; where the map can go closer, that Closer may part them; where a cheese listed has no number, that
-no source names a place there.
+no one place there was found for it.
 Acceptance: Germany on its widest map says all of these; at the closest no key names Closer.
 
 **FR-047 Back to the world** (Must)
@@ -593,7 +593,7 @@ The app's own code is GPL-3.0. Each source keeps its own terms, which NOTICE.md 
 | Source | Terms | Used |
 |---|---|---|
 | Wikipedia | CC BY-SA 4.0 | Figures, sentences and articles, each from a recorded revision |
-| Wikidata | CC0 1.0 | Places and kinds |
+| Wikidata | CC0 1.0 | Where the places lie; kinds |
 | European Union register and Official Journal | CC BY 4.0 | Protected names; figures of the official documents |
 | United Kingdom register | Open Government Licence v3.0 | Protected names |
 | Japan's register | Public Data License 1.0 | Protected names |

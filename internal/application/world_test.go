@@ -117,7 +117,7 @@ func TestACountIsNotAHarvest(t *testing.T) {
 		all = append(all, b.Text)
 	}
 	figures := strings.Join(all, " ")
-	for _, want := range []string{says, "4 of the 493 have no country", "179 of the 493", "not the address of a maker", "public domain"} {
+	for _, want := range []string{says, "4 of the 493 have no country", "349 of the 493", "not the address of a maker", "public domain"} {
 		same(t, want, strings.Contains(figures, want), true)
 	}
 }

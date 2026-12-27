@@ -10,6 +10,7 @@ import (
 	"remarkablepro-common/domain/geography"
 
 	"inkfromage/internal/domain/cheeses"
+	"inkfromage/internal/domain/places"
 )
 
 const (
@@ -19,8 +20,8 @@ const (
 	aboutWhere = "A number shows about where a cheese is from."
 	shareOne   = " Cheeses close together share one"
 	partThem   = "; Closer may part them"
-	unplaced   = " No number: no source names a place here."
-	noPlaces   = "No numbers: no source names a place here."
+	unplaced   = " No number: no one place here was found for it."
+	noPlaces   = "No numbers: no one place here was found."
 
 	// MapMarkWide is how wide a mark is: cheeses whose places are nearer than that share one.
 	MapMarkWide = 50
@@ -41,7 +42,7 @@ type MapMark struct {
 }
 
 // CheeseRow is a cheese in a country's list: At is its place in the atlas, Mark the number of its
-// mark; 0 for one with no place (FR-043).
+// mark; 0 for one with no one place there (FR-043).
 type CheeseRow struct {
 	At   int
 	Name string
@@ -126,13 +127,23 @@ func (d *Desk) markedCheeses() (some []placedCheese) {
 	land := d.Outlines.Land(d.page.World.Country)
 	for _, c := range d.cheesesFrom(d.page.World.Country) {
 		for _, s := range c.Spots {
-			if p := (geography.Place{Lon: s.Lon, Lat: s.Lat}); d.Outlines.Near(land, p, onCoast) {
+			if p := (geography.Place{Lon: s.Lon, Lat: s.Lat}); d.isIn(land, p, c.Lands) {
 				some = append(some, placedCheese{c.ID, p})
 				break
 			}
 		}
 	}
 	return some
+}
+
+// isIn reports whether a place of a cheese of those countries is in land: on it or just off its
+// outline, unless it lies in another of them.
+func (d *Desk) isIn(land *places.Land, p geography.Place, of []string) bool {
+	in := d.Outlines.At(p, onCoast, func(code string) bool { return code == land.Code })
+	if in == nil || in == land {
+		return in == land
+	}
+	return !slices.Contains(of, in.Code) && d.Outlines.Near(land, p, onCoast)
 }
 
 // mapMarks are the marks of the country showing as f draws it, numbered from the north, with
