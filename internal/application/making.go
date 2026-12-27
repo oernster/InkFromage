@@ -6,8 +6,8 @@ import (
 	"strings"
 
 	"remarkablepro-common/application/atlas"
+	"remarkablepro-common/domain/cited"
 
-	"inkfromage/internal/domain/cited"
 	"inkfromage/internal/domain/making"
 )
 

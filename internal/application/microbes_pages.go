@@ -3,6 +3,8 @@ package application
 import (
 	"strings"
 
+	"remarkablepro-common/application/credits"
+
 	"inkfromage/internal/domain/microbes"
 )
 
@@ -113,7 +115,7 @@ func (d *Desk) TheMicrobe() MicrobePage {
 		More: "More " + strings.ToLower(m.Group.String()), Read: m.Article != "",
 	}
 	if m.Picture != nil {
-		page.Credit = pictureTold("Picture", m.Picture)
+		page.Credit = credits.Picture("Picture", m.Picture)
 	} else if page.Shape != NoShape {
 		page.Credit = "No picture of it is held. This is a drawing of " + drawnOf[page.Shape] + ", not of this one."
 	}

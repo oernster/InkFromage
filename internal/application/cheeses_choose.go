@@ -5,24 +5,17 @@ import (
 	"fmt"
 	"slices"
 
+	"remarkablepro-common/application/atlas"
+
 	"inkfromage/internal/domain/cheeses"
 )
-
-// Option is something the list may be chosen by: Count is how many cheeses it alone lists and At
-// what choosing it needs.
-type Option struct {
-	Name  string
-	Count int
-	On    bool
-	At    int
-}
 
 // ChoosePage is what the list is chosen by (FR-022). Lands are the countries by their names and
 // Most those with the most cheeses first. Found is how many cheeses fit; Show says so on the
 // button to them.
 type ChoosePage struct {
-	Milks, Textures, Protected, Yours []Option
-	Most, Lands                       []Option
+	Milks, Textures, Protected, Yours []atlas.Option
+	Most, Lands                       []atlas.Option
 	All                               string
 	Found                             int
 	Show                              string
@@ -48,19 +41,19 @@ func (d *Desk) TheChoices() (page ChoosePage) {
 	}
 	for m := range cheeses.Milks {
 		if n := many(Choice{}.withMilk(m)); n > 0 || at.Milks.Has(m) {
-			page.Milks = append(page.Milks, Option{m.String(), n, at.Milks.Has(m), int(m)})
+			page.Milks = append(page.Milks, atlas.Option{Name: m.String(), Count: n, On: at.Milks.Has(m), At: int(m)})
 		}
 	}
 	for t := range cheeses.Textures {
-		page.Textures = append(page.Textures, Option{t.String(), many(Choice{}.withTexture(t)), at.Textures.Has(t), int(t)})
+		page.Textures = append(page.Textures, atlas.Option{Name: t.String(), Count: many(Choice{}.withTexture(t)), On: at.Textures.Has(t), At: int(t)})
 	}
-	page.Protected = []Option{
-		{"Protected", many(Choice{Protected: everyRegister}), at.Protected != 0, IsProtected},
-		{"Not found", many(Choice{Unfound: true}), at.Unfound, IsUnfound},
+	page.Protected = []atlas.Option{
+		{Name: "Protected", Count: many(Choice{Protected: everyRegister}), On: at.Protected != 0, At: IsProtected},
+		{Name: "Not found", Count: many(Choice{Unfound: true}), On: at.Unfound, At: IsUnfound},
 	}
-	page.Yours = []Option{
-		{"To try", many(Choice{ToTry: true}), at.ToTry, IsToTry},
-		{"Tasted", many(Choice{Tasted: true}), at.Tasted, IsTasted},
+	page.Yours = []atlas.Option{
+		{Name: "To try", Count: many(Choice{ToTry: true}), On: at.ToTry, At: IsToTry},
+		{Name: "Tasted", Count: many(Choice{Tasted: true}), On: at.Tasted, At: IsTasted},
 	}
 	count := map[string]int{}
 	for _, c := range d.Cheeses.All() {
@@ -71,11 +64,11 @@ func (d *Desk) TheChoices() (page ChoosePage) {
 	chosen := at.lands()
 	for i, l := range d.Places.Countries() {
 		if count[l.Code] > 0 {
-			page.Lands = append(page.Lands, Option{l.Name, count[l.Code], slices.Contains(chosen, l.Code), i})
+			page.Lands = append(page.Lands, atlas.Option{Name: l.Name, Count: count[l.Code], On: slices.Contains(chosen, l.Code), At: i})
 		}
 	}
 	page.Most = slices.Clone(page.Lands)
-	slices.SortStableFunc(page.Most, func(a, b Option) int { return cmp.Compare(b.Count, a.Count) })
+	slices.SortStableFunc(page.Most, func(a, b atlas.Option) int { return cmp.Compare(b.Count, a.Count) })
 	page.All = fmt.Sprintf("All %d", len(page.Lands))
 	page.Found = many(at)
 	page.Show = "No cheese fits"
@@ -90,7 +83,7 @@ func (c Choice) withTexture(t cheeses.Texture) Choice { c.Textures = c.Textures.
 
 // Few are the n countries with the most cheeses. One that is chosen has its place among them
 // however few it has: the last that is not chosen gives way.
-func (page ChoosePage) Few(n int) []Option {
+func (page ChoosePage) Few(n int) []atlas.Option {
 	n = min(n, len(page.Most))
 	few := slices.Clone(page.Most[:n])
 	for _, o := range page.Most[n:] {

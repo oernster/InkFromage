@@ -98,7 +98,7 @@ func TestAboutTheseFigures(t *testing.T) {
 		same(t, "it says something", len(of) >= least, true)
 		all -= len(of)
 		same(t, "its heading", of[0].Text, s.String())
-		same(t, "what it is not for", strings.HasPrefix(of[len(of)-1].Text, "This is an atlas to explore."), true)
+		same(t, "what it is not for", strings.HasPrefix(of[len(of)-1].Text, "This is a companion to explore with."), true)
 	}
 	same(t, "what the front page has over them", all, 0)
 }

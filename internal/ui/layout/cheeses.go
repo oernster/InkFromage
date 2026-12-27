@@ -25,15 +25,9 @@ type CheeseCard struct {
 
 // Choose is where what the list is chosen by sits. Countries is a page of all of them.
 type Choose struct {
-	Milk, Texture, Protected, Yours, Country Options
+	Milk, Texture, Protected, Yours, Country atlas.Options
 	Words                                    atlas.Column
-	Countries                                Options
-}
-
-// Options are the places of some choices under their heading.
-type Options struct {
-	Bar image.Rectangle
-	Of  []image.Rectangle
+	Countries                                atlas.Options
 }
 
 // OneCheese is where the parts of a cheese's page sit. Mark is the button to try it, under the
@@ -93,23 +87,6 @@ func (c *Cheeses) list(g *Geometry) {
 	c.Said = atlas.Column{X: x, Room: w, TitleY: g.End() - noted + sayDown}
 }
 
-// The sizes of the choices.
-const (
-	optionH, optionGap = 84, 14
-	optionSets         = 8 // from the foot of some choices to the next heading
-)
-
-// options are so many rows of them from the top of a box.
-func options(x, y, w, across, rows int) Options {
-	return Options{
-		Bar: rect(x, y, w, atlas.HeadBar),
-		Of:  atlas.Grid(rect(x, y+atlas.HeadBar+optionGap, w, rows*(optionH+optionGap)-optionGap), across, rows, optionGap),
-	}
-}
-
-// foot is where what stands under some choices starts.
-func (o Options) foot() int { return o.Of[len(o.Of)-1].Max.Y + optionGap + optionSets }
-
 func (c *Choose) place(g *Geometry) {
 	const (
 		three, two     = 3, 2
@@ -124,19 +101,19 @@ func (c *Choose) place(g *Geometry) {
 	if g.Wide() {
 		w = leftW
 	}
-	c.Milk = options(x, atlas.PageTop, w, three, two)
-	c.Texture = options(x, c.Milk.foot(), w, three, two)
-	y := c.Texture.foot()
+	c.Milk = atlas.OptionsFrom(x, atlas.PageTop, w, three, two)
+	c.Texture = atlas.OptionsFrom(x, c.Milk.Next(), w, three, two)
+	y := c.Texture.Next()
 	if g.Wide() {
-		c.Protected = options(x, y, w, two, 1)
-		c.Yours = options(x, c.Protected.foot(), w, two, 1)
-		c.Country = options(rightX, atlas.PageTop, rightW, two, wideRows)
-		c.Words = atlas.Column{X: x, Room: w, TitleY: c.Yours.foot() + wordsDown}
+		c.Protected = atlas.OptionsFrom(x, y, w, two, 1)
+		c.Yours = atlas.OptionsFrom(x, c.Protected.Next(), w, two, 1)
+		c.Country = atlas.OptionsFrom(rightX, atlas.PageTop, rightW, two, wideRows)
+		c.Words = atlas.Column{X: x, Room: w, TitleY: c.Yours.Next() + wordsDown}
 	} else {
-		c.Protected = options(x, y, halfW, two, 1)
-		c.Yours = options(secondX, y, halfW, two, 1)
-		c.Country = options(x, c.Yours.foot(), w, three, tallRows)
-		c.Words = atlas.Column{X: x, Room: w, TitleY: c.Country.foot() + wordsDown}
+		c.Protected = atlas.OptionsFrom(x, y, halfW, two, 1)
+		c.Yours = atlas.OptionsFrom(secondX, y, halfW, two, 1)
+		c.Country = atlas.OptionsFrom(x, c.Yours.Next(), w, three, tallRows)
+		c.Words = atlas.Column{X: x, Room: w, TitleY: c.Country.Next() + wordsDown}
 	}
 	x, w = g.Across()
 	across := three
@@ -144,7 +121,7 @@ func (c *Choose) place(g *Geometry) {
 		across++
 	}
 	room := g.End() - atlas.PageTop - atlas.HeadBar
-	c.Countries = options(x, atlas.PageTop, w, across, room/(optionH+optionGap))
+	c.Countries = atlas.OptionsFrom(x, atlas.PageTop, w, across, room/(atlas.OptionTall+atlas.OptionGap))
 }
 
 func (o *OneCheese) place(g *Geometry) {
@@ -156,13 +133,13 @@ func (o *OneCheese) place(g *Geometry) {
 	)
 	x, w := g.Across()
 	o.Step, o.AlsoY = step, g.End()-headUp
-	o.Also = atlas.Grid(rect(x, g.End()-linkUp, w, linkH), ways, 1, optionGap)
+	o.Also = atlas.Grid(rect(x, g.End()-linkUp, w, linkH), ways, 1, atlas.OptionGap)
 	o.Beside = atlas.Column{X: x + alsoRoom, Room: w - alsoRoom, TitleY: o.AlsoY}
 	o.Words = atlas.Passage{Column: atlas.Column{X: x, Room: w}, Foot: g.End() - foot, Px: atlas.LabelPx}
 	if g.Wide() {
 		o.Photo = rect(x, atlas.PageTop, 900, 610)
 		o.Title = atlas.Column{X: 980, Room: 800, TitleY: 206}
-		o.Mark = rect(1800, 154, 320, optionH)
+		o.Mark = rect(1800, 154, 320, atlas.OptionTall)
 		o.Facts = atlas.Passage{Column: atlas.Column{X: 980, Room: 1140, TitleY: 290}, Foot: 756, Px: atlas.LabelPx}
 		o.NoteY = 804
 		return

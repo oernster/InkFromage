@@ -4,8 +4,9 @@ import (
 	"slices"
 
 	"remarkablepro-common/application/atlas"
+	"remarkablepro-common/application/credits"
+	"remarkablepro-common/domain/cited"
 
-	"inkfromage/internal/domain/cited"
 	"inkfromage/internal/domain/past"
 )
 
@@ -54,7 +55,7 @@ func (t historyTopic) Credits() string {
 	if t.page.History.View == AllMoments {
 		return "Dates and words: Wikipedia and open papers. A legend is marked as one."
 	}
-	return "Words: " + creditOf([]cited.Words{t.moment().Words}) + "."
+	return "Words: " + credits.Line([]cited.Words{t.moment().Words}) + "."
 }
 
 func (t historyTopic) Reading() string {
@@ -130,7 +131,7 @@ func (t historyTopic) Behind() (heading string, words []string) {
 		"Each date stands as its source writes it. On the line a moment stands at the first year its date allows; one told as an age or a period stands about where that is. A moment with no date has no place on the line.",
 		"A legend is a story told of a cheese or something its own source calls untrue. It is marked with the word Legend.",
 		"The photographs show the cheeses as they are today. Each is credited under it.",
-	}, sourcesTold(of)...)
+	}, credits.Sources(of)...)
 }
 
 // moment is the one showing.

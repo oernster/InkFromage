@@ -6,11 +6,9 @@ import (
 	worded "remarkablepro-common/application/atlas"
 	"remarkablepro-common/ui/atlas"
 	"remarkablepro-common/ui/canvas"
-	"remarkablepro-common/ui/screens"
 
 	"inkfromage/internal/application"
 	"inkfromage/internal/ui/layout"
-	"inkfromage/internal/ui/theme"
 )
 
 // What a tap on a page of the cheeses asks for.
@@ -101,60 +99,23 @@ func (p *Painter) Choose(h worded.Head, of application.ChoosePage, page int) atl
 	show := atlas.Button{Label: of.Show, Act: ShowThem}
 	if each := len(at.Countries.Of); page > 0 {
 		turn := atlas.PlaceIn(len(of.Lands), each, page-1, 0)
-		s.options("Country", at.Countries, of.Lands[turn.From:turn.To], ChooseLand)
+		s.Options("Country", at.Countries, of.Lands[turn.From:turn.To], ChooseLand)
 		s.Turning(atlas.Place{Page: turn.Page + 1, Pages: turn.Pages + 1}, show)
 		return s.Finish(h)
 	}
-	s.options("Milk", at.Milk, of.Milks, ChooseMilk)
-	s.options("Texture", at.Texture, of.Textures, ChooseTexture)
-	s.options("Protected name", at.Protected, of.Protected, ChooseProtected)
-	s.options("Yours", at.Yours, of.Yours, ChooseYours)
+	s.Options("Milk", at.Milk, of.Milks, ChooseMilk)
+	s.Options("Texture", at.Texture, of.Textures, ChooseTexture)
+	s.Options("Protected name", at.Protected, of.Protected, ChooseProtected)
+	s.Options("Yours", at.Yours, of.Yours, ChooseYours)
 	last := len(at.Country.Of) - 1
-	s.options("Country", at.Country, of.Few(last), ChooseLand)
-	s.option(at.Country.Of[last], application.Option{Name: of.All, Count: noCount, At: 1}, atlas.Turn)
+	s.Options("Country", at.Country, of.Few(last), ChooseLand)
+	s.Option(at.Country.Of[last], worded.Option{Name: of.All, Count: worded.NoCount, At: 1}, atlas.Turn)
 	s.Note(words, image.Pt(at.Words.X, at.Words.TitleY), at.Words.Room, lines, atlas.AxisPx)
 	strip := s.g.Along(2)
 	s.Pressed(strip, atlas.Button{Label: clearLabel, Act: ClearAll})
 	s.Choice(strip[1], show.Label, true, show.Act, 0)
 	return s.Finish(h)
 }
-
-// options draws some choices under their heading.
-func (s *sheet) options(title string, at layout.Options, of []application.Option, act atlas.Act) {
-	s.Barred(at.Bar, title)
-	for i, o := range of {
-		s.option(at.Of[i], o, act)
-	}
-}
-
-// noCount is the count of what is no choice of its own but the way to more.
-const noCount = -1
-
-// option draws one choice with how many cheeses it lists; one that is chosen is white on black.
-func (s *sheet) option(r image.Rectangle, o application.Option, act atlas.Act) {
-	const inside, apart, edge = 16, 12, 3
-	paper, ink := theme.White, theme.Black
-	if o.On {
-		paper, ink = ink, paper
-	}
-	s.Panel(r, 0, edge, paper, theme.Black)
-	room, y := r.Dx()-inside-inside, r.Min.Y+r.Dy()/2
-	count := ""
-	if o.Count != noCount {
-		count = worded.Count(o.Count)
-		room -= s.WidthOf(count, countPx, canvas.Sans) + apart
-		s.Say(count, image.Pt(r.Max.X-inside, y+screens.LabelDrop(countPx)), countPx, canvas.Sans, ink, canvas.End)
-	}
-	px := s.Fitting(o.Name, room, canvas.SansBold, atlas.SmallPx, atlas.LeastPx)
-	if s.WidthOf(o.Name, px, canvas.SansBold) > room {
-		s.Cut = append(s.Cut, o.Name)
-	}
-	s.Say(o.Name, image.Pt(r.Min.X+inside, y+screens.LabelDrop(px)), px, canvas.SansBold, ink, canvas.Start)
-	s.Spot(r, act, o.At)
-}
-
-// countPx is the size of how many cheeses a choice lists.
-const countPx = 36
 
 // cheesesTile draws the subject's tile: three cheeses side by side.
 func (p *Painter) cheesesTile(s *sheet, r image.Rectangle, of application.CheesesTile) {

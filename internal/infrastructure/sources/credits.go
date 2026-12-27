@@ -7,9 +7,10 @@ import (
 	"slices"
 	"strings"
 
+	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/infrastructure/freepicture"
+	"remarkablepro-common/infrastructure/sources"
 
-	"inkfromage/internal/domain/cited"
 	"inkfromage/internal/infrastructure/packed"
 )
 
@@ -34,12 +35,20 @@ func Shots(all packed.All) (out []Shot) {
 		}
 		s := Shot{ID: m.ID, Name: m.Name, Picture: *m.Picture}
 		for _, w := range m.Words {
-			if title, ok := strings.CutPrefix(w.From.Name, ofWikipedia); ok {
+			if title, ok := strings.CutPrefix(w.From.Name, cited.FromWiki); ok {
 				s.Article, s.Revision = title, w.From.Revision
 				break
 			}
 		}
 		out = append(out, s)
+	}
+	return out
+}
+
+// Pictures are the photographs of some as they are made.
+func Pictures(of []Shot) (out []sources.Shot) {
+	for _, s := range of {
+		out = append(out, sources.Shot{Key: s.ID, Picture: s.Picture})
 	}
 	return out
 }

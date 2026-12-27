@@ -4,6 +4,7 @@ import (
 	"slices"
 	"strings"
 
+	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/domain/letters"
 
 	"inkfromage/internal/domain/cheeses"
@@ -26,18 +27,10 @@ type ComparedCheese struct {
 	At       int
 }
 
-// ComparedRow is one thing told of each. Differs says that what is known of them is not
-// the same.
-type ComparedRow struct {
-	Name    string
-	Cells   []string
-	Differs bool
-}
-
 // ComparePage is one to three cheeses side by side (FR-032).
 type ComparePage struct {
 	Of   []ComparedCheese
-	Rows []ComparedRow
+	Rows []atlas.Compared
 	// Key says what the marks of the page mean. Asks is the question a tap on one of them
 	// answers; empty where it opens the cheese.
 	Key, Asks string
@@ -46,12 +39,10 @@ type ComparePage struct {
 }
 
 const (
-	comparedKey  = Unlike + " marks what differs. " + byWikipedia + " is a figure from Wikipedia. Each photograph is credited on its cheese's page."
+	comparedKey  = atlas.Unlike + " marks what differs. " + byWikipedia + " is a figure from Wikipedia. Each photograph is credited on its cheese's page."
 	comparedFrom = "Figures: " + official + "; " + byWikipedia + " and words: " + wiki + "."
-	// Unlike marks a row whose cheeses differ.
-	Unlike      = "≠"
-	byWikipedia = "(W)"
-	notFound    = "not in the registers read"
+	byWikipedia  = "(W)"
+	notFound     = "not in the registers read"
 )
 
 // TheCompare is that page.
@@ -69,7 +60,7 @@ func (d *Desk) TheCompare() ComparePage {
 		page.Of = append(page.Of, ComparedCheese{ID: c.ID, Name: c.Name, Held: c.Picture != nil, At: d.Cheeses.Place(c.ID)})
 	}
 	for _, r := range comparedRows {
-		row, seen := ComparedRow{Name: r.name}, ""
+		row, seen := atlas.Compared{Name: r.name}, ""
 		for _, c := range of {
 			text, by := r.told(d, c)
 			if text == "" {

@@ -1,6 +1,8 @@
 package application
 
 import (
+	"remarkablepro-common/application/credits"
+
 	"inkfromage/internal/domain/cheeses"
 )
 
@@ -19,12 +21,12 @@ const (
 
 const (
 	// notFor ends every subject's part of About these figures (FR-054, 3.9).
-	notFor = "This is an atlas to explore. It does not hold every cheese; one bought today may not match the figures here. It does not teach how to make cheese and cannot say whether one is safe to eat."
+	notFor = "This is a companion to explore with. It does not hold every cheese; one bought today may not match the figures here. It does not teach how to make cheese and cannot say whether one is safe to eat."
 )
 
 // Credits of the sources several subjects use, as a page's foot has them.
 const (
-	wiki     = "Wikipedia, CC BY-SA 4.0"
+	wiki     = credits.Wikipedia
 	official = "European Union, CC BY 4.0"
 )
 

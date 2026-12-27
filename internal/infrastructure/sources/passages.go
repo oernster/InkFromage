@@ -1,23 +1,16 @@
-// Package sources holds what is built into the atlas to the sources it names. Only
+// Package sources is what the atlas has built in, by the sources it names. Only
 // cmd/packfromage uses it, never the app.
 package sources
 
 import (
-	"errors"
 	"fmt"
 	"strings"
 
+	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/domain/passage"
 
-	"inkfromage/internal/domain/cited"
 	"inkfromage/internal/infrastructure/packed"
 )
-
-// ErrSource is something built in that its source does not have.
-var ErrSource = errors.New("not as its source has it")
-
-// ofWikipedia begins the name of a source that is one of its articles.
-const ofWikipedia = "Wikipedia: "
 
 // Passages are the sentences built in, by what each is of: those of Wikipedia's articles,
 // then those of papers.
@@ -26,7 +19,7 @@ func Passages(all packed.All) (articles map[string]passage.Passage, papers map[s
 	add := func(who string, some ...cited.Words) {
 		for i, w := range some {
 			key := fmt.Sprintf("%s, words %d", who, i+1)
-			if title, ok := strings.CutPrefix(w.From.Name, ofWikipedia); ok {
+			if title, ok := strings.CutPrefix(w.From.Name, cited.FromWiki); ok {
 				articles[key] = passage.Passage{Article: title, Revision: w.From.Revision, Sentences: w.Sentences}
 			} else {
 				papers[key] = w
@@ -50,12 +43,4 @@ func Passages(all packed.All) (articles map[string]passage.Passage, papers map[s
 		add(m.ID, m.Words)
 	}
 	return articles, papers
-}
-
-// Sentences is how many some passages hold.
-func Sentences(of map[string]passage.Passage) (n int) {
-	for _, p := range of {
-		n += len(p.Sentences)
-	}
-	return n
 }

@@ -14,16 +14,14 @@ import (
 	"fmt"
 	"net/http"
 	"os"
-	"strings"
 	"time"
 
-	"remarkablepro-common/infrastructure/answers"
 	"remarkablepro-common/infrastructure/pace"
 	"remarkablepro-common/infrastructure/picture"
+	shared "remarkablepro-common/infrastructure/sources"
 	"remarkablepro-common/infrastructure/wikipedia"
 
 	"inkfromage/internal/infrastructure/packed"
-	"inkfromage/internal/infrastructure/sources"
 )
 
 const (
@@ -44,8 +42,8 @@ var originals = picture.Limits{Bytes: 48 << 20, Side: 8192}
 // packer is what the parts work with.
 type packer struct {
 	all  packed.All
-	wiki sources.Pages
-	from sources.Bytes
+	wiki shared.Pages
+	from shared.Bytes
 	// folder is where the photographs and the map go, credits the file that names their makers.
 	folder, credits string
 	// lands is the folder that holds the source of the map; it is downloaded when there is none.
@@ -53,46 +51,20 @@ type packer struct {
 }
 
 // parts are what can be done alone, in the order it is done.
-var parts = []struct {
-	name string
-	do   func(packer, context.Context) (told string, err error)
-}{
-	{"articles", packer.articles},
-	{"papers", packer.papers},
-	{"documents", packer.documents},
-	{"outlines", packer.outlines},
-	{"photographs", packer.photographs},
-	{"credits", packer.writeCredits},
+func (p packer) parts() []shared.Part {
+	return []shared.Part{
+		{Name: "articles", Do: p.articles},
+		{Name: "papers", Do: p.papers},
+		{Name: "documents", Do: p.documents},
+		{Name: "outlines", Do: p.outlines},
+		{Name: "photographs", Do: p.photographs},
+		{Name: "credits", Do: p.writeCredits},
+	}
 }
 
 // run does the part called only, every one where that is empty.
 func (p packer) run(ctx context.Context, only string) error {
-	done := 0
-	var names []string
-	for _, one := range parts {
-		names = append(names, one.name)
-		if only != "" && only != one.name {
-			continue
-		}
-		told, err := one.do(p, ctx)
-		if err != nil {
-			return fmt.Errorf("%s:\n%w", one.name, err)
-		}
-		fmt.Println(told)
-		done++
-	}
-	if done == 0 {
-		return fmt.Errorf("there is no part called %q, only %s", only, strings.Join(names, ", "))
-	}
-	return nil
-}
-
-// silence sends nothing.
-type silence struct{}
-
-// RoundTrip refuses every request.
-func (silence) RoundTrip(req *http.Request) (*http.Response, error) {
-	return nil, fmt.Errorf("%s is not in %s", req.URL, kept)
+	return shared.Run(ctx, p.parts(), only, func(told string) { fmt.Println(told) })
 }
 
 func main() {
@@ -105,19 +77,12 @@ func main() {
 	}
 	ctx, stop := context.WithTimeout(context.Background(), patience)
 	defer stop()
-	paced := pace.New(http.DefaultTransport, rules, pace.SystemClock{}, agent)
-	client := func(kind string) *http.Client {
-		next := paced.Client(kind).Transport
-		if *still {
-			next = silence{}
-		}
-		return &http.Client{Transport: answers.Kept{Folder: kept, Next: next}}
-	}
+	ask := shared.Clients{Folder: kept, Still: *still, Paced: pace.New(http.DefaultTransport, rules, pace.SystemClock{}, agent)}
 	all, err := packed.Load()
 	if err == nil {
 		err = packer{
-			all: all, wiki: sources.Wiki{Client: client(wikipedia.Kind), API: wikipedia.API},
-			from: sources.Asked{Client: client(""), Most: originals.Bytes}, folder: target, credits: "SOURCES.md", lands: *lands,
+			all: all, wiki: shared.Wiki{Client: ask.For(wikipedia.Kind), API: wikipedia.API},
+			from: shared.Asked{Client: ask.For(""), Most: originals.Bytes}, folder: target, credits: "SOURCES.md", lands: *lands,
 		}.run(ctx, *only)
 	}
 	if err != nil {

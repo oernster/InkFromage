@@ -5,8 +5,9 @@ import (
 	"strings"
 
 	"remarkablepro-common/application/atlas"
+	"remarkablepro-common/application/credits"
+	"remarkablepro-common/domain/cited"
 
-	"inkfromage/internal/domain/cited"
 	"inkfromage/internal/domain/microbes"
 )
 
@@ -48,7 +49,7 @@ func (t microbesTopic) Credits() string {
 	if t.page.Microbes.View == AllMicrobes {
 		return "Names: NCBI Taxonomy, public domain. Each picture is credited on its microbe's page."
 	}
-	return "Words: " + creditOf(t.microbe().Words) + ". Name: NCBI."
+	return "Words: " + credits.Line(t.microbe().Words) + ". Name: NCBI."
 }
 
 func (t microbesTopic) Reading() string {
@@ -105,13 +106,13 @@ func (t microbesTopic) Behind() (heading string, words []string) {
 	for _, m := range t.Microbes.Each() {
 		of = append(of, m.Words...)
 		if m.Picture != nil {
-			pictures = append(pictures, strings.TrimSuffix(pictureTold(m.Name, m.Picture), "."))
+			pictures = append(pictures, strings.TrimSuffix(credits.Picture(m.Name, m.Picture), "."))
 		}
 	}
 	words = append([]string{
 		"Names with their older ones: NCBI Taxonomy, public domain. A cheese or a step stands on a microbe's page only where its sources name it.",
 		"Where no picture of a microbe is held its page says so. A drawing may stand there of the shapes its sort has; it is no picture of that microbe and is not to scale.",
-	}, sourcesTold(of)...)
+	}, credits.Sources(of)...)
 	return Microbes.String(), append(words, "Pictures from Wikimedia Commons and open papers. "+strings.Join(pictures, "; ")+".")
 }
 

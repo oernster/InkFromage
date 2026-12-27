@@ -40,7 +40,7 @@ func TestEveryMicrobeFits(t *testing.T) {
 		for i, m := range r.Microbes.Each() {
 			r.SeeMicrobe(m.ID)
 			page := r.TheMicrobe()
-			r.Letters(m.ID, paint.Legible(strings.Join(page.Words, " "), atlas.Has(r.Fonts))+page.Older+page.Credit+page.Role+r.Head().Credit+r.Head().Title)
+			r.Letters(m.ID, atlas.Legible(strings.Join(page.Words, " "), atlas.Has(r.Fonts))+page.Older+page.Credit+page.Role+r.Head().Credit+r.Head().Title)
 			cheeses, steps := map[int]bool{}, map[int]bool{}
 			r.EachPage(m.ID, func(at int) atlas.Drawn {
 				of := r.p.Microbe(r.Head(), page, at, atlaskit.Coming[i%len(atlaskit.Coming)])

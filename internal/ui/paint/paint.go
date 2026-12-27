@@ -14,8 +14,14 @@ import (
 	"inkfromage/internal/ui/layout"
 )
 
-// Credits are what About says the atlas ships from others (FR-003): nothing yet.
-var Credits []screens.Credit
+// Credits are what About says the atlas ships from others (FR-003).
+var Credits = []screens.Credit{
+	{Project: "Cheeses, steps, microbes and history: Wikipedia", Terms: "CC BY-SA 4.0"},
+	{Project: "Protected names: European Union, eAmbrosia", Terms: "CC BY 4.0"},
+	{Project: "Protected names: UK public sector information", Terms: "Open Government Licence v3.0"},
+	{Project: "Photographs: Wikimedia Commons and open papers", Terms: "Credited under each"},
+	{Project: "Places: Wikidata and Natural Earth", Terms: "Public domain"},
+}
 
 // Painter draws frames in one layout's geometry.
 type Painter struct {

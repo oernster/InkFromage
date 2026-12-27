@@ -2,7 +2,10 @@
 // been measured of them.
 package making
 
-import "inkfromage/internal/domain/cited"
+import (
+	"remarkablepro-common/domain/cited"
+	"remarkablepro-common/domain/keyed"
+)
 
 // Stage is a part of the way, in the order they are passed.
 type Stage int
@@ -55,27 +58,15 @@ type Point struct {
 }
 
 // Path is the steps in their order.
-type Path struct {
-	steps []Step
-	at    map[string]int
-}
+type Path struct{ of *keyed.List[Step] }
 
 // New is a path of steps.
 func New(steps []Step) *Path {
-	p := &Path{steps: steps, at: map[string]int{}}
-	for i, s := range steps {
-		p.at[s.ID] = i
-	}
-	return p
+	return &Path{keyed.New(steps, func(of *Step) string { return of.ID })}
 }
 
 // Steps are all of them in their order. They are the path's own.
-func (p *Path) Steps() []Step { return p.steps }
+func (p *Path) Steps() []Step { return p.of.All() }
 
 // Step is that of an ID; nil for none.
-func (p *Path) Step(id string) *Step {
-	if i, ok := p.at[id]; ok {
-		return &p.steps[i]
-	}
-	return nil
-}
+func (p *Path) Step(id string) *Step { return p.of.One(id) }

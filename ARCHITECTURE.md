@@ -25,7 +25,6 @@ are the `LAYOUT` and `PORTRAIT` mock-ups at the root, one for each layout.
 internal/domain/
   cheeses                   a cheese, its protected names and its figures with whose each is;
                             what it may be ranked by
-  cited                     words and pictures of others, each with its source
   places                    the countries, their outlines and where a cheese is marked
   making                    the steps from milk to a ripe wheel and what was measured of each
   microbes, past            the microbes of cheese; the moments of its history
@@ -34,7 +33,8 @@ internal/application        what the app does: Desk (the page of each subject an
                             it shows) over the shared atlas's desk; files for each subject
 internal/infrastructure/
   packed                    the data and photographs built in and the reading of them
-  sources                   the published pages, papers and documents, read to check the data
+  sources                   the official documents and papers the data is checked against, what is
+                            quoted of them and the credits
   recorded                  where the tastings, their writing and the cheeses to try are kept
 internal/ui/
   theme                     what each pure hue is used for, beside the shared hues

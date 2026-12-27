@@ -5,7 +5,8 @@ import (
 	"strings"
 	"unicode"
 
-	"inkfromage/internal/domain/cited"
+	"remarkablepro-common/domain/cited"
+
 	"inkfromage/internal/domain/making"
 	"inkfromage/internal/domain/microbes"
 )

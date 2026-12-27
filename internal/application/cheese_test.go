@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"inkfromage/internal/domain/cited"
 	"remarkablepro-common/application/atlas"
+	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/domain/figures"
 	"remarkablepro-common/domain/ink"
 	"remarkablepro-common/domain/surface"

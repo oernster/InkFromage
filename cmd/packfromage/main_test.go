@@ -6,13 +6,13 @@ import (
 	"errors"
 	"image"
 	"image/jpeg"
-	"net/http"
 	"os"
 	"path/filepath"
 	"strings"
 	"testing"
 
 	"remarkablepro-common/infrastructure/pinned"
+	shared "remarkablepro-common/infrastructure/sources"
 	"remarkablepro-common/ui/atlas"
 	"remarkablepro-common/ui/canvas"
 
@@ -30,15 +30,15 @@ const (
 // site holds an article at revision 7 with what is at each address.
 type site map[string]string
 
-// Page answers sources.Pages.
-func (site) Page(_ context.Context, revision int64) (sources.Page, error) {
+// Page answers shared.Pages.
+func (site) Page(_ context.Context, revision int64) (shared.Page, error) {
 	if revision != 7 {
-		return sources.Page{}, errors.New("no such revision")
+		return shared.Page{}, errors.New("no such revision")
 	}
-	return sources.Page{Title: "Brie", Plain: "Brieissoft."}, nil
+	return shared.Page{Title: "Brie", Plain: "Brieissoft."}, nil
 }
 
-// Bytes answers sources.Bytes.
+// Bytes answers shared.Bytes.
 func (s site) Bytes(_ context.Context, link string) ([]byte, error) {
 	if body, ok := s[link]; ok {
 		return []byte(body), nil
@@ -86,7 +86,7 @@ func TestAGoodListPasses(t *testing.T) {
 	t.Parallel()
 	p := bench(t)
 	stale := filepath.Join(p.folder, packed.Photographs, "gone.jpg")
-	if err := errors.Join(os.MkdirAll(filepath.Dir(stale), folders), os.WriteFile(stale, nil, readable)); err != nil {
+	if err := errors.Join(os.MkdirAll(filepath.Dir(stale), 0o755), os.WriteFile(stale, nil, readable)); err != nil {
 		t.Fatal(err)
 	}
 	for _, part := range []string{"articles", "papers", "documents", "photographs", "credits"} {
@@ -133,9 +133,6 @@ func TestEachPartFindsItsFault(t *testing.T) {
 	}
 	if err := bench(t).run(context.Background(), "none"); err == nil || !strings.Contains(err.Error(), "photographs") {
 		t.Errorf("a part that is none is answered with %v", err)
-	}
-	if _, err := (&http.Client{Transport: silence{}}).Get(aPaper); err == nil {
-		t.Error("a request goes out where none may")
 	}
 }
 

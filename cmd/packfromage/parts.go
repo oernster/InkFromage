@@ -10,6 +10,7 @@ import (
 	"slices"
 
 	"remarkablepro-common/infrastructure/pinned"
+	shared "remarkablepro-common/infrastructure/sources"
 	"remarkablepro-common/ui/canvas"
 
 	"inkfromage/internal/infrastructure/packed"
@@ -18,7 +19,6 @@ import (
 
 const (
 	readable = 0o644
-	folders  = 0o755
 	// megabyte is a million bytes.
 	megabyte = 1e6
 )
@@ -26,10 +26,10 @@ const (
 // articles holds every sentence of Wikipedia to its article's revision (FR-011).
 func (p packer) articles(ctx context.Context) (string, error) {
 	of, _ := sources.Passages(p.all)
-	if err := sources.Check(ctx, p.wiki, of); err != nil {
+	if err := shared.Check(ctx, p.wiki, of); err != nil {
 		return "", err
 	}
-	return fmt.Sprintf("%d sentences stand in their articles as they were read", sources.Sentences(of)), nil
+	return fmt.Sprintf("%d sentences stand in their articles as they were read", shared.Sentences(of)), nil
 }
 
 // papers holds every sentence of a paper to it (FR-011).
@@ -44,8 +44,8 @@ func (p packer) papers(ctx context.Context) (string, error) {
 			continue
 		}
 		for _, s := range of[key].Sentences {
-			if n++; !sources.Stands(plain, s) {
-				faults = errors.Join(faults, fmt.Errorf("%s: %w: %q", key, sources.ErrSource, s))
+			if n++; !shared.Stands(plain, s) {
+				faults = errors.Join(faults, fmt.Errorf("%s: %w: %q", key, shared.ErrSource, s))
 			}
 		}
 	}
@@ -61,7 +61,7 @@ func (p packer) paper(ctx context.Context, address string) (string, error) {
 	if err != nil {
 		return "", err
 	}
-	return sources.Plain(body)
+	return shared.Plain(body)
 }
 
 // documents holds every phrase of an official document to the version named (FR-026).
@@ -79,15 +79,15 @@ func (p packer) documents(ctx context.Context) (string, error) {
 			faults = errors.Join(faults, err)
 			continue
 		}
-		plain, err := sources.Plain(body)
-		if errors.Is(err, sources.ErrNoWords) {
+		plain, err := shared.Plain(body)
+		if errors.Is(err, shared.ErrNoWords) {
 			closed++
 			unread += len(d.Phrases)
 			continue
 		}
 		for _, phrase := range d.Phrases {
-			if n++; !sources.Stands(plain, phrase) {
-				faults = errors.Join(faults, fmt.Errorf("%s: %w: %q", d.Address, sources.ErrSource, phrase))
+			if n++; !shared.Stands(plain, phrase) {
+				faults = errors.Join(faults, fmt.Errorf("%s: %w: %q", d.Address, shared.ErrSource, phrase))
 			}
 		}
 	}
@@ -102,38 +102,12 @@ func (p packer) outlines(ctx context.Context) (string, error) {
 // photographs makes the two pictures of each cheese and microbe that has one and takes away
 // those of nothing (FR-020, FR-021, FR-060).
 func (p packer) photographs(ctx context.Context) (string, error) {
-	folder := filepath.Join(p.folder, packed.Photographs)
-	if err := os.MkdirAll(folder, folders); err != nil {
-		return "", err
-	}
 	shots := sources.Shots(p.all)
-	made, size := map[string]bool{}, 0
-	var faults error
-	for _, s := range shots {
-		whole, small, err := sources.Photograph(ctx, p.from, originals, canvas.Whole, s.Picture)
-		if err != nil {
-			faults = errors.Join(faults, fmt.Errorf("%s: %w", s.ID, err))
-			continue
-		}
-		for ends, body := range map[string][]byte{packed.WholeEnds: whole, packed.SmallEnds: small} {
-			made[s.ID+ends] = true
-			size += len(body)
-			faults = errors.Join(faults, os.WriteFile(filepath.Join(folder, s.ID+ends), body, readable))
-		}
-	}
-	if faults != nil {
-		return "", faults
-	}
-	there, err := os.ReadDir(folder)
+	size, err := shared.Shoot(ctx, p.from, originals, canvas.Whole, filepath.Join(p.folder, packed.Photographs), sources.Pictures(shots))
 	if err != nil {
 		return "", err
 	}
-	for _, f := range there {
-		if !made[f.Name()] {
-			faults = errors.Join(faults, os.Remove(filepath.Join(folder, f.Name())))
-		}
-	}
-	return fmt.Sprintf("%d photographs made, %.1f MB", len(shots), float64(size)/megabyte), faults
+	return fmt.Sprintf("%d photographs made, %.1f MB", len(shots), float64(size)/megabyte), nil
 }
 
 // writeCredits writes who made what (FR-004).

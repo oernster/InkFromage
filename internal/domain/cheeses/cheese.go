@@ -8,9 +8,9 @@ import (
 	"slices"
 	"strings"
 
+	"remarkablepro-common/domain/cited"
+	"remarkablepro-common/domain/keyed"
 	"remarkablepro-common/domain/letters"
-
-	"inkfromage/internal/domain/cited"
 )
 
 // Kind is what a cheese is named for.
@@ -209,38 +209,22 @@ func (c *Cheese) Registers() (in Set[Register]) {
 type Document struct{ Title, Address, Sum string }
 
 // Atlas is the cheeses in the order of their names.
-type Atlas struct {
-	all []Cheese
-	at  map[string]int
-}
+type Atlas struct{ of *keyed.List[Cheese] }
 
 // New is an atlas of all.
 func New(all []Cheese) *Atlas {
-	a := &Atlas{all: slices.Clone(all), at: map[string]int{}}
-	slices.SortFunc(a.all, func(p, q Cheese) int {
+	all = slices.Clone(all)
+	slices.SortFunc(all, func(p, q Cheese) int {
 		return cmp.Or(cmp.Compare(letters.Fold(p.Name), letters.Fold(q.Name)), cmp.Compare(p.ID, q.ID))
 	})
-	for i, c := range a.all {
-		a.at[c.ID] = i
-	}
-	return a
+	return &Atlas{keyed.New(all, func(c *Cheese) string { return c.ID })}
 }
 
 // All are the cheeses in the order of their names. They are the atlas's own.
-func (a *Atlas) All() []Cheese { return a.all }
+func (a *Atlas) All() []Cheese { return a.of.All() }
 
 // Cheese is that of an ID; nil for none.
-func (a *Atlas) Cheese(id string) *Cheese {
-	if i, ok := a.at[id]; ok {
-		return &a.all[i]
-	}
-	return nil
-}
+func (a *Atlas) Cheese(id string) *Cheese { return a.of.One(id) }
 
 // Place is where a cheese stands in the order of the names; -1 for none.
-func (a *Atlas) Place(id string) int {
-	if i, ok := a.at[id]; ok {
-		return i
-	}
-	return -1
-}
+func (a *Atlas) Place(id string) int { return a.of.Place(id) }

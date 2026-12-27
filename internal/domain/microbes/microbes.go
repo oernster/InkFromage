@@ -1,7 +1,10 @@
 // Package microbes is the bacteria, yeasts, moulds and mites of cheese.
 package microbes
 
-import "inkfromage/internal/domain/cited"
+import (
+	"remarkablepro-common/domain/cited"
+	"remarkablepro-common/domain/keyed"
+)
 
 // Group is what microbes do in cheese; Role is what one of them is within it.
 type Group int
@@ -36,27 +39,15 @@ type Microbe struct {
 }
 
 // All is the microbes in their order: by group, then as they are shown.
-type All struct {
-	all []Microbe
-	at  map[string]int
-}
+type All struct{ of *keyed.List[Microbe] }
 
 // New is all of them.
 func New(all []Microbe) *All {
-	a := &All{all: all, at: map[string]int{}}
-	for i, m := range all {
-		a.at[m.ID] = i
-	}
-	return a
+	return &All{keyed.New(all, func(of *Microbe) string { return of.ID })}
 }
 
 // Each are the microbes in their order. They are the set's own.
-func (a *All) Each() []Microbe { return a.all }
+func (a *All) Each() []Microbe { return a.of.All() }
 
 // Microbe is that of an ID; nil for none.
-func (a *All) Microbe(id string) *Microbe {
-	if i, ok := a.at[id]; ok {
-		return &a.all[i]
-	}
-	return nil
-}
+func (a *All) Microbe(id string) *Microbe { return a.of.One(id) }

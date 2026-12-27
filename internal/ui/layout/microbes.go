@@ -20,20 +20,13 @@ type Microbes struct {
 type Microbe struct {
 	Photo   image.Rectangle
 	What    atlas.Column // what it is, over its words
-	Words   Flow
+	Words   atlas.Flow
 	Band    image.Rectangle
 	Across  int // how many tiles the band has
 	Named   int // how many of those its cheeses have at the least
 	Links   image.Rectangle
 	LinksY  int
 	Stepped int // how many steps the strip has room for
-}
-
-// Flow is where a passage runs beside a picture, then under it where it is longer: Beside has
-// lines down to Turn, Under from there to Foot.
-type Flow struct {
-	Beside, Under atlas.Column
-	Turn, Foot    int
 }
 
 func (g *Geometry) microbes() {
@@ -55,7 +48,7 @@ func (g *Geometry) microbes() {
 	right := x + photoW + apart
 	m.One.Photo = rect(x, atlas.PageTop, photoW, photoH)
 	m.One.What = atlas.Column{X: right, Room: x + w - right, TitleY: atlas.PageTop + whatDown}
-	m.One.Words = Flow{
+	m.One.Words = atlas.Flow{
 		Beside: atlas.Column{X: right, Room: x + w - right, TitleY: atlas.PageTop + wordsY}, Under: atlas.Column{X: x, Room: w},
 		Turn: atlas.PageTop + photoH, Foot: bandTop,
 	}

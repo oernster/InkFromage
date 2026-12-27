@@ -5,6 +5,8 @@ import (
 	"fmt"
 	"slices"
 
+	"remarkablepro-common/application/credits"
+
 	"inkfromage/internal/domain/past"
 )
 
@@ -120,7 +122,7 @@ type MomentPage struct {
 func (d *Desk) TheMoment() MomentPage {
 	m := d.moment()
 	page := MomentPage{
-		Date: dateOf(m), Place: cmp.Or(m.Place, noPlace), Legend: m.Legend, Words: m.Words.Sentences, Source: sourceTold(m.Words.From),
+		Date: dateOf(m), Place: cmp.Or(m.Place, noPlace), Legend: m.Legend, Words: m.Words.Sentences, Source: credits.Source(m.Words.From, "paper"),
 		Line: d.timeLine(), Dated: m.Dated, Year: m.Year, Read: m.Article != "",
 	}
 	page.Stands = fmt.Sprintf("Where it stands among the %d dated moments held here", len(page.Line.Marks))
@@ -130,7 +132,7 @@ func (d *Desk) TheMoment() MomentPage {
 	if c := d.Cheeses.Cheese(m.Cheese); c != nil {
 		page.Cheese, page.Key = c.Name, c.ID
 		if page.Pictured = c.Picture != nil; page.Pictured {
-			page.Credit = pictureTold("Photograph of "+c.Name, c.Picture)
+			page.Credit = credits.Picture("Photograph of "+c.Name, c.Picture)
 		}
 	}
 	d.itsOthers(&page, m)

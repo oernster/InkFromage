@@ -6,10 +6,10 @@ import (
 	"testing"
 
 	"remarkablepro-common/application/atlas"
+	"remarkablepro-common/domain/cited"
 	commonkit "remarkablepro-common/testkit"
 
 	. "inkfromage/internal/application"
-	"inkfromage/internal/domain/cited"
 	"inkfromage/internal/domain/making"
 	"inkfromage/testkit"
 )

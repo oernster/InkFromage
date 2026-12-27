@@ -11,11 +11,11 @@ import (
 	"testing"
 	"unicode"
 
+	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/domain/figures"
 	"remarkablepro-common/domain/geography"
 
 	"inkfromage/internal/domain/cheeses"
-	"inkfromage/internal/domain/cited"
 	"inkfromage/internal/domain/making"
 )
 

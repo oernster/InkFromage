@@ -12,7 +12,7 @@ import (
 )
 
 // MapWords stand under the map (FR-041).
-const MapWords = "The numbers count the cheeses in this atlas: not all that a country has nor how much it makes."
+const MapWords = "The numbers count the cheeses held here: not all that a country has nor how much it makes."
 
 // The map of the world and the view of Europe on it, where most of the cheeses are from.
 var (

@@ -9,7 +9,6 @@ import (
 	"remarkablepro-common/ui/screens"
 
 	"inkfromage/internal/application"
-	"inkfromage/internal/ui/theme"
 )
 
 // What a tap on the cheeses side by side, the ranking or the cheese of the day asks for.
@@ -49,7 +48,7 @@ func (p *Painter) Compare(h worded.Head, of application.ComparePage) atlas.Drawn
 		s.Choice(image.Rect(r.Min.X+across, mid-tall/2, r.Max.X-across, mid+tall/2), "Add a cheese", false, AddCompared, 0)
 	}
 	s.besideHeads(of)
-	s.compared(of.Rows)
+	s.Compared(of.Rows, atlas.Table{Names: s.g.Compare.Side, Columns: s.g.Compare.Heads, Rows: s.g.Compare.Rows})
 	rank := atlas.Button{Label: "Rank", Act: StartRanked}
 	change, out := atlas.Button{Label: "Change a cheese", Act: ChangeOne}, atlas.Button{Label: "Take one out", Act: TakeOneOut}
 	switch {
@@ -81,91 +80,8 @@ func (s *sheet) besideHeads(of application.ComparePage) {
 	}
 }
 
-// tabled is a size of the words of the table: from line to line and from the last line of a row
-// to the first of the next.
-type tabled struct{ px, step, air int }
-
-// tables are the sizes there are; the first is the drawing's.
-var tables = []tabled{{38, 48, 26}, {36, 45, 22}, {34, 42, 20}, {32, 39, 16}, {30, 36, 12}}
-
-// compared draws the table as large as the page holds it.
-func (s *sheet) compared(rows []application.ComparedRow) {
-	r := s.g.Compare.Rows
-	var lines []tableRow
-	var as tabled
-	tall := 0
-	for _, as = range tables {
-		lines, tall = s.tableRows(rows, as)
-		if tall <= r.Dy() {
-			break
-		}
-	}
-	if tall > r.Dy() {
-		s.Cut = append(s.Cut, "the table of the cheeses side by side")
-	}
-	y := r.Min.Y
-	for i, row := range lines {
-		s.Ruled(r.Min.X, r.Max.X, y)
-		s.tableRow(rows[i], row, as, y)
-		y += row.deep*as.step + as.air
-	}
-}
-
-// tableRow is a row broken into lines: its name's and those of each cell; deep is the most
-// that one of them takes.
-type tableRow struct {
-	name  []string
-	cells [][]string
-	deep  int
-}
-
-// From a column's edge to its words and from them to the next column; Unlike stands in the
-// width of its sign at the end of a row's name.
-const cellIn, cellOut, signWide = 12, 12, 44
-
-func (s *sheet) tableRows(rows []application.ComparedRow, as tabled) (out []tableRow, tall int) {
-	at := s.g.Compare
-	for _, row := range rows {
-		t := tableRow{name: s.Broken(row.Name, at.Side.Dx()-signWide, as.px, canvas.SansBold)}
-		t.deep = len(t.name)
-		for i, cell := range row.Cells {
-			t.cells = append(t.cells, s.Parted(cell, at.Heads[i].Dx()-cellIn-cellOut, as.px, canvas.Sans))
-			t.deep = max(t.deep, len(t.cells[i]))
-		}
-		out, tall = append(out, t), tall+t.deep*as.step+as.air
-	}
-	return out, tall
-}
-
-func (s *sheet) tableRow(row application.ComparedRow, t tableRow, as tabled, y int) {
-	at := s.g.Compare
-	y += as.step // the first baseline
-	column := func(lines []string, x, room, least int, st canvas.Style) {
-		for i, l := range lines {
-			s.Shrunk(l, image.Pt(x, y+i*as.step), room, st, canvas.Start, as.px, least)
-		}
-	}
-	column(t.name, at.Side.Min.X, at.Side.Dx()-signWide, atlas.LeastPx, canvas.SansBold)
-	if row.Differs {
-		s.Say(application.Unlike, image.Pt(at.Side.Max.X, y), as.px, canvas.SansBold, theme.Black, canvas.End)
-	}
-	for i, cell := range t.cells {
-		r := at.Heads[i]
-		column(cell, r.Min.X+cellIn, r.Dx()-cellIn-cellOut, as.px, canvas.Sans)
-	}
-}
-
-// withoutPhotograph is what stands in the place of one that none is held of (FR-021); a place
-// with no room for the words says none.
-func (s *sheet) withoutPhotograph(r image.Rectangle) {
-	const edge, wordy = 3, 230
-	s.Panel(r, 0, edge, theme.White, theme.Grey)
-	if r.Dx() >= wordy {
-		s.Word(application.NoPhotograph, r)
-		return
-	}
-	s.Label("none", image.Pt(r.Min.X+r.Dx()/2, r.Min.Y+r.Dy()/2+screens.LabelDrop(atlas.LeastPx)), r.Dx(), atlas.LeastPx, canvas.Sans, canvas.Middle)
-}
+// withoutPhotograph is what stands in the place of one that none is held of (FR-021).
+func (s *sheet) withoutPhotograph(r image.Rectangle) { s.Without(application.NoPhotograph, "none", r) }
 
 // Pick draws the names of all cheeses, one of which is asked for.
 func (p *Painter) Pick(h worded.Head, of application.PickPage) atlas.Drawn {

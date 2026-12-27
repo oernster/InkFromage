@@ -4,10 +4,7 @@ import (
 	"cmp"
 	"slices"
 	"strings"
-	"time"
 	"unicode/utf8"
-
-	"remarkablepro-common/domain/dates"
 
 	"inkfromage/internal/domain/cheeses"
 )
@@ -54,7 +51,7 @@ func (d *Desk) cheeseOfTheDay() DayTile {
 	}
 	// By their IDs: a name mended in the data does not change the order of the days.
 	slices.SortFunc(of, func(p, q *cheeses.Cheese) int { return cmp.Compare(p.ID, q.ID) })
-	c := of[turnOf(d.own.Today(), len(of))]
+	c := of[d.own.Today().Turn(len(of))]
 	under := allOf(d.landsOf(c))
 	if c.Milks != 0 {
 		var of []string
@@ -65,27 +62,4 @@ func (d *Desk) cheeseOfTheDay() DayTile {
 	}
 	look, more := toldOfTheDay(c)
 	return DayTile{ID: c.ID, Name: c.Name, Under: under, Look: look, More: more, At: d.Cheeses.Place(c.ID)}
-}
-
-// turnOf is which of n has its turn on a day: every one has had one before any has a second.
-// Neighbours in the order of the letters do not follow one another.
-func turnOf(day dates.Date, n int) int {
-	const (
-		aDay          = 24 * 60 * 60
-		golden, parts = 618, 1000 // the share of n that lands farthest from the days before
-	)
-	step := max(1, n*golden/parts)
-	for common(step, n) != 1 { // else some would never come
-		step++
-	}
-	days := int(time.Date(day.Year, day.Month, day.Day, 0, 0, 0, 0, time.UTC).Unix() / aDay)
-	return ((days%n + n) % n) * step % n // a clock may stand before 1970
-}
-
-// common is the greatest number that divides both.
-func common(a, b int) int {
-	for b != 0 {
-		a, b = b, a%b
-	}
-	return a
 }

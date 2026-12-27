@@ -4,7 +4,8 @@ import (
 	"slices"
 	"strings"
 
-	"inkfromage/internal/domain/cited"
+	"remarkablepro-common/domain/cited"
+
 	"inkfromage/internal/domain/making"
 )
 

@@ -8,7 +8,6 @@ import (
 	"remarkablepro-common/ui/atlas"
 
 	"inkfromage/internal/application"
-	"inkfromage/internal/ui/layout"
 	"inkfromage/internal/ui/paint"
 )
 
@@ -55,11 +54,11 @@ func TestEveryMomentFits(t *testing.T) {
 		for i, m := range r.Past.Moments() {
 			r.SeeMoment(m.ID)
 			page := r.TheMoment()
-			r.Letters(m.ID, paint.Legible(strings.Join(page.Words, " "), atlas.Has(r.Fonts))+page.Source+page.Credit+page.Date+page.Place+page.Stands+page.Beside+r.Head().Credit+r.Head().Title)
+			r.Letters(m.ID, atlas.Legible(strings.Join(page.Words, " "), atlas.Has(r.Fonts))+page.Source+page.Credit+page.Date+page.Place+page.Stands+page.Beside+r.Head().Credit+r.Head().Title)
 			of := r.p.Moment(r.Head(), page, atlaskit.Coming[i%len(atlaskit.Coming)])
 			r.Fits(m.ID, of)
 			for _, s := range of.Spots {
-				if on := s.Act == paint.MomentsAbout || s.Act == paint.OpenMoment; on && s.Box.Dx() < layout.Finger {
+				if on := s.Act == paint.MomentsAbout || s.Act == paint.OpenMoment; on && s.Box.Dx() < atlas.Finger {
 					r.Errorf("%s: a mark's place is only %v", m.ID, s.Box)
 				}
 			}

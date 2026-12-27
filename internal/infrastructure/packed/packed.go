@@ -4,15 +4,15 @@
 package packed
 
 import (
-	"bytes"
 	"embed"
 	"encoding/json"
 	"errors"
 	"fmt"
 	"image"
-	"image/jpeg"
 	"io/fs"
 	"path"
+
+	"remarkablepro-common/infrastructure/photographs"
 
 	"inkfromage/internal/domain/cheeses"
 	"inkfromage/internal/domain/making"
@@ -21,8 +21,7 @@ import (
 	"inkfromage/internal/domain/places"
 )
 
-// The files, with the folder of the photographs: two to each thing by its ID, the one for its
-// page and the one for a list.
+// The files, with the folder of the photographs, which are kept by the IDs of what they are of.
 const (
 	CheesesFile  = "cheeses.json"
 	PlacesFile   = "places.json"
@@ -30,8 +29,6 @@ const (
 	MicrobesFile = "microbes.json"
 	PastFile     = "past.json"
 	Photographs  = "photographs"
-	WholeEnds    = ".jpg"
-	SmallEnds    = "-small.jpg"
 
 	under = "data"
 )
@@ -39,8 +36,8 @@ const (
 //go:embed data
 var files embed.FS
 
-// ErrData is data that is not that of this atlas.
-var ErrData = errors.New("not the data of this atlas")
+// ErrData is data that is not InkFromage's.
+var ErrData = errors.New("not the data of InkFromage")
 
 // All is everything built in but the photographs.
 type All struct {
@@ -127,13 +124,9 @@ func (a All) check() error {
 
 // Picture is the photograph of a cheese or a microbe, whole for its page or small for a list.
 func Picture(id string, small bool) (image.Image, error) {
-	ends := WholeEnds
-	if small {
-		ends = SmallEnds
-	}
-	raw, err := files.ReadFile(path.Join(under, Photographs, id+ends))
+	in, err := fs.Sub(files, path.Join(under, Photographs))
 	if err != nil {
 		return nil, err
 	}
-	return jpeg.Decode(bytes.NewReader(raw))
+	return photographs.Read(in, id, small)
 }

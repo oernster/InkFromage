@@ -1,18 +1,9 @@
 package sources
 
 import (
-	"bytes"
-	"encoding/xml"
-	"errors"
 	"fmt"
-	"io"
 	"net/url"
 	"regexp"
-	"slices"
-	"strings"
-	"unicode"
-
-	"golang.org/x/text/unicode/norm"
 
 	"inkfromage/internal/domain/cheeses"
 	"inkfromage/internal/infrastructure/packed"
@@ -79,75 +70,4 @@ func Documents(all packed.All) map[string]*Document {
 		add(c.Forms)
 	}
 	return out
-}
-
-// ErrNoWords is a document whose words cannot be read here, as those of a PDF.
-var ErrNoWords = errors.New("its words cannot be read")
-
-// pdf begins a file of that kind.
-const pdf = "%PDF"
-
-// pointed is a paper's mark of one reference by its number; raised is what a paper raises
-// that holds such marks alone.
-var (
-	pointed = regexp.MustCompile(`<xref[^>]*ref-type="bibr"[^>]*>\s*(?:<[a-z][^>]*>\s*)*\d{1,3}\s*(?:</[a-z]+>\s*)*</xref>`)
-	raised  = regexp.MustCompile(`<sup>[\s,\x{2013}-]*(?:` + gone + `[\s,\x{2013}-]*)+</sup>`)
-)
-
-// gone stands for a mark until what raises it is taken out as well.
-const gone = "<gone/>"
-
-// Plain is the words of an XML or HTML document with no space between them, since where a
-// line or a cell ends says nothing of its words. The numbers of references are left out.
-func Plain(body []byte) (string, error) {
-	if bytes.HasPrefix(body, []byte(pdf)) {
-		return "", ErrNoWords
-	}
-	body = raised.ReplaceAll(pointed.ReplaceAll(body, []byte(gone)), nil)
-	d := xml.NewDecoder(bytes.NewReader(body))
-	d.Strict, d.AutoClose, d.Entity = false, xml.HTMLAutoClose, xml.HTMLEntity
-	var out strings.Builder
-	for {
-		t, err := d.Token()
-		if errors.Is(err, io.EOF) {
-			return tight(out.String()), nil
-		}
-		if err != nil {
-			return "", fmt.Errorf("%w: %v", ErrNoWords, err)
-		}
-		if words, ok := t.(xml.CharData); ok {
-			out.Write(words)
-		}
-	}
-}
-
-// reference is the mark of some in a paper: their numbers in brackets or what is left of one
-// without its numbers.
-var reference = regexp.MustCompile(`\[[\d,\x{2013}-]*\]|\([,\x{2013}-]*\)`)
-
-// tight is words with no space nor a sign that is never seen; a raised or lowered digit is a
-// plain one, as a file writes it that says so by its markup.
-func tight(words string) string {
-	return reference.ReplaceAllString(strings.Map(func(r rune) rune {
-		if unicode.IsSpace(r) || unicode.Is(unicode.Cf, r) {
-			return -1
-		}
-		return r
-	}, norm.NFKC.String(words)), "")
-}
-
-// column is the head of a cell's column, which stands last in a phrase made of a table's row.
-var column = regexp.MustCompile(` \[(.+)\]$`)
-
-// between parts the head of such a row from its cell.
-const between = ": "
-
-// Stands says that phrase stands in a document of these plain words, whole or as a row of a
-// table whose parts all do.
-func Stands(plain, phrase string) bool {
-	if strings.Contains(plain, tight(phrase)) {
-		return true
-	}
-	parts := strings.Split(column.ReplaceAllString(phrase, between+"$1"), between)
-	return len(parts) > 1 && !slices.ContainsFunc(parts, func(p string) bool { return !strings.Contains(plain, tight(p)) })
 }

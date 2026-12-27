@@ -3,10 +3,9 @@ package recorded
 
 import (
 	"path/filepath"
-	"time"
 
 	"remarkablepro-common/application/logging"
-	"remarkablepro-common/domain/dates"
+	"remarkablepro-common/infrastructure/clock"
 	"remarkablepro-common/infrastructure/notebooks"
 	"remarkablepro-common/infrastructure/statefile"
 
@@ -28,6 +27,6 @@ func In(folder string, log logging.Logger) application.Own {
 		Tastings: statefile.New[[]tastings.Tasting](filepath.Join(folder, tastingsFile), tastingsFormat),
 		Books:    notebooks.ByNumber(filepath.Join(folder, tastingsDir), log),
 		ToTry:    statefile.New[[]string](filepath.Join(folder, toTryFile), toTryFormat),
-		Today:    func() dates.Date { return dates.Of(time.Now()) },
+		Today:    clock.Today,
 	}
 }

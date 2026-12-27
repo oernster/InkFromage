@@ -6,7 +6,7 @@ Written on 2026-12-26 from the user's plan of the same day. The drawings are app
 
 ### 1.1 Purpose
 
-An atlas of cheese for the reMarkable Paper Pro. It lets the reader go from a cheese to the
+A cheese lover's companion for the reMarkable Paper Pro. It lets the reader go from a cheese to the
 country it comes from, to the way it is made, to the microbes that ripen it and to its past;
 it keeps the reader's own tastings, written by hand. Each figure says who gives it. Everything
 but the full articles is built in, so it needs no network.
@@ -338,13 +338,13 @@ Acceptance: Grana Padano is not ranked by the 20 months of its Riserva.
 ### 3.3 Phase 1: Atlas
 
 **FR-040 The world** (Must)
-InkFromage shall draw a map of the world with each country filled by how many of the atlas's cheeses
+InkFromage shall draw a map of the world with each country filled by how many of the cheeses held
 come from it, with the number on the largest groups; a drag moves it and two
 buttons enlarge it in steps.
 Acceptance: a tap on Italy opens Italy.
 
 **FR-041 A count is not a harvest** (Must)
-InkFromage shall say on the map that the numbers count the cheeses in the atlas; they are neither
+InkFromage shall say on the map that the numbers count the cheeses held; they are neither
 all the cheeses of a country nor how much it makes.
 Acceptance: inspection of the golden images.
 
@@ -438,7 +438,7 @@ today's date and that cheese; the reader writes on it by hand with the shared pe
 1 to 5.
 Acceptance: two tastings of one cheese stay two; a tasting with no number shows "no rating".
 
-**FR-081 A cheese not in the atlas** (Must)
+**FR-081 A cheese that is not held** (Must)
 When the reader taps "Another cheese", InkFromage shall open a tasting with a name the reader enters on
 the keys or writes by hand.
 Acceptance: the tasting stands in the list under that name or as "a cheese of yours".
@@ -588,7 +588,7 @@ with `cmd` or `tests`; the golden images are those of `cmd/screenshot`:
 |---|---|
 | FR-001 | `cmd/screenshot`: `TestTheScreensMatchTheirGoldens`; `application`: `TestTheSubjects`, `TestTheTileOfTheWorld`; `ui/app`: `TestTheCheesesOpen`, `TestTheHistoryOpen`, `TestThePathOpensItsSteps`, `TestTheMicrobesOpen`, `TestTheTastingsOpen`, `TestTheWorldOpen`; `ui/layout`: `TestTheFrontPageIsThatOfTheDrawing`; `tests/fit`: `TestTheFrontPageFits` |
 | FR-002 | `cmd/screenshot`: `TestTheScreensMatchTheirGoldens`; `application`: `TestEachSubjectsPage`, `TestAMomentOfAnotherSort`, `TestTheTastingsAreYours` |
-| FR-003 | `cmd/screenshot`: `TestTheScreensMatchTheirGoldens`; `application`: `TestEachSubjectsPage`, `TestAChartCreditedInItsNote`, `TestWhatStandsBehindTheSteps`; `domain/cited`: `TestSources` |
+| FR-003 | `cmd/screenshot`: `TestTheScreensMatchTheirGoldens`; `application`: `TestEachSubjectsPage`, `TestAChartCreditedInItsNote`, `TestWhatStandsBehindTheSteps`; `domain/cited` of the shared module: `TestSources` |
 | FR-004 | `cmd/packfromage`: `TestAGoodListPasses`, `TestTheFontsHaveEveryLetter`; `application`: `TestEveryCheese`, `TestAboutTheseFigures`, `TestWhatStandsBehindTheSteps`, `TestAroundTheMicrobes`, `TestTheTastingsAreYours`; `infrastructure/packed`: `TestTheListsAreClean`; `infrastructure/sources`: `TestTheCreditsNameEverySource` |
 | FR-005 | `application`: `TestEveryCheese`, `TestHowNamesAreProtected`, `TestAroundTheHistory`, `TestAStepOfAnotherShape`, `TestAroundTheMicrobes`; `domain/cheeses`: `TestHowAFigureIsTold`; `tests/fit`: `TestEveryCheeseFits` |
 | FR-006 | `application`: `TestNamesAndNotes`, `TestKeepingThem`, `TestBookmarks`, `TestAroundTheHistory`, `TestAroundTheMicrobes`, `TestAKeptMapIsMended`; `ui/app`: `TestBookmarks` |
@@ -596,7 +596,7 @@ with `cmd` or `tests`; the golden images are those of `cmd/screenshot`:
 | FR-008 | `application`: `TestWhereTheReaderIs`; `ui/app`: `TestTheCheesesOpen`, `TestTheCheesesAreChosen`, `TestOnACheese`, `TestSideBySide`, `TestTheHistoryOpen`, `TestThePathOpensItsSteps`, `TestTheMicrobesOpen`, `TestTheTastingsOpen`, `TestTheWorldOpen`; `tests/fit`: `TestTastingsFit` |
 | FR-009 | `application`: `TestTheChoicesStay`, `TestOpensOnTheFrontPage`, `TestAMomentThatIsGone`, `TestAMicrobeThatIsGone`; `ui/app`: `TestBookmarks` |
 | FR-010 | `ui/app`: `TestTheMenu`; `tests/fit`: `TestAboutEndsAboveBack` |
-| FR-011 | `cmd/packfromage`: `TestAGoodListPasses`, `TestTheFontsHaveEveryLetter`; `infrastructure/packed`: `TestTheListsAreClean`, `TestTheStepsStandAlone`; `infrastructure/sources`: `TestEverythingBuiltInIsChecked`, `TestASentenceIsHeldToItsRevision` |
+| FR-011 | `cmd/packfromage`: `TestAGoodListPasses`, `TestTheFontsHaveEveryLetter`; `infrastructure/packed`: `TestTheListsAreClean`, `TestTheStepsStandAlone`; `infrastructure/sources`: `TestEverythingBuiltInIsChecked`; the same of the shared module: `TestASentenceIsHeldToItsRevision` |
 | FR-012 | `application`: `TestPagesWithNoArticle`; `ui/app`: `TestOnACheese` |
 | FR-013 | `ui/app`: `TestOnACheese` |
 | FR-014 | `application`: `TestFindingACheese`, `TestFindingAStep`, `TestFindingACountry`; `ui/app`: `TestFinding` |
@@ -605,13 +605,13 @@ with `cmd` or `tests`; the golden images are those of `cmd/screenshot`:
 | FR-017 | the golden images |
 | FR-018 | the golden images |
 | FR-019 | `application`: `TestTheCheeseOfTheDay`, `TestEachHasItsDay`, `TestWhatIsToldOfTheDay`; `ui/app`: `TestTheDayOpensItsCheese`; `ui/layout`: `TestTheFrontPageIsThatOfTheDrawing`; `tests/fit`: `TestEveryCheeseOfTheDayFits` |
-| FR-020 | `application`: `TestTheList`; `domain/cheeses`: `TestTheOrder`; `infrastructure/packed`: `TestWhatIsBuiltIn`; `infrastructure/sources`: `TestAPhotographIsMadeOfItsCopy`; `ui/app`: `TestTheCheesesOpen`; `tests/fit`: `TestTheListsFit` |
-| FR-021 | `cmd/packfromage`: `TestAGoodListPasses`; `application`: `TestEveryCheese`, `TestTheList`; `infrastructure/packed`: `TestTheListsAreClean`, `TestWhatIsBuiltIn`; `infrastructure/sources`: `TestAPhotographIsMadeOfItsCopy`; `tests/fit`: `TestTheListsFit` |
+| FR-020 | `application`: `TestTheList`; `domain/cheeses`: `TestTheOrder`; `infrastructure/packed`: `TestWhatIsBuiltIn`; `infrastructure/sources` of the shared module: `TestAPhotographIsMadeOfItsCopy`; `ui/app`: `TestTheCheesesOpen`; `tests/fit`: `TestTheListsFit` |
+| FR-021 | `cmd/packfromage`: `TestAGoodListPasses`; `application`: `TestEveryCheese`, `TestTheList`; `infrastructure/packed`: `TestTheListsAreClean`, `TestWhatIsBuiltIn`; `infrastructure/sources` of the shared module: `TestAPhotographIsMadeOfItsCopy`; `tests/fit`: `TestTheListsFit` |
 | FR-022 | `application`: `TestChoosing`, `TestChoosingByNameAndMark`, `TestTheCountriesOffered`; `domain/cheeses`: `TestSets`; `ui/app`: `TestTheCheesesAreChosen` |
 | FR-023 | `application`: `TestNothingFits`; `ui/app`: `TestTheCheesesAreChosen`; `tests/fit`: `TestTheListsFit` |
 | FR-024 | `application`: `TestNotKnownIsNotANo`; `tests/fit`: `TestTheListsFit` |
 | FR-025 | `application`: `TestRoquefort`, `TestSeeAlso`, `TestTheArrows`; `tests/fit`: `TestEveryCheeseFits` |
-| FR-026 | `cmd/packfromage`: `TestAGoodListPasses`; `application`: `TestGorgonzola`; `domain/cheeses`: `TestAnOfficialFigure`, `TestMoreThanAndLessThan`; `infrastructure/sources`: `TestEverythingBuiltInIsChecked`, `TestAPhraseIsHeldToItsDocument`; `ui/app`: `TestOnACheese`; `tests/fit`: `TestEveryCheeseFits` |
+| FR-026 | `cmd/packfromage`: `TestAGoodListPasses`; `application`: `TestGorgonzola`; `domain/cheeses`: `TestAnOfficialFigure`, `TestMoreThanAndLessThan`; `infrastructure/sources`: `TestEverythingBuiltInIsChecked`; the same of the shared module: `TestAPhraseIsHeldToItsDocument`; `ui/app`: `TestOnACheese`; `tests/fit`: `TestEveryCheeseFits` |
 | FR-027 | `application`: `TestRoquefort`, `TestSideBySide`; `domain/cheeses`: `TestAnOfficialFigure`, `TestWhoseFigureItIs`, `TestMoreThanAndLessThan`; `tests/fit`: `TestEveryCheeseFits` |
 | FR-028 | `application`: `TestComte`; `domain/cheeses`: `TestHowAFigureIsTold`; `tests/fit`: `TestEveryCheeseFits` |
 | FR-029 | `application`: `TestRoquefort`, `TestEveryCheese`, `TestTheFatIsThatInDryMatter`, `TestWhatSharesAGraph`, `TestEachRankingFromEitherEnd`; `tests/fit`: `TestEveryCheeseFits` |
@@ -638,7 +638,7 @@ with `cmd` or `tests`; the golden images are those of `cmd/screenshot`:
 | FR-062 | `application`: `TestAMicrobesPicture`; `infrastructure/packed`: `TestWhatIsBuiltIn`; `tests/fit`: `TestEveryMicrobeFits` |
 | FR-070 | `application`: `TestTheHistoryByPart`, `TestTheListAboutAMoment`; `infrastructure/packed`: `TestWhatIsBuiltIn`; `ui/app`: `TestTheHistoryOpen`; `tests/fit`: `TestTheHistoryFits` |
 | FR-071 | `application`: `TestALegend` |
-| FR-072 | `application`: `TestOneMoment`, `TestAMomentOfAnotherSort`; `ui/app`: `TestWhereAMomentLeads`; `ui/layout`: `TestReachesOnTheLine`; `tests/fit`: `TestEveryMomentFits` |
+| FR-072 | `application`: `TestOneMoment`, `TestAMomentOfAnotherSort`; `ui/app`: `TestWhereAMomentLeads`; `ui/atlas` of the shared module: `TestReachesOnTheLine`; `tests/fit`: `TestEveryMomentFits` |
 | FR-080 | `application`: `TestTasting`, `TestChangingATasting`, `TestTheWayToATasting`; `ui/app`: `TestTastingFromACheese`, `TestRecordingATasting`; `tests/fit`: `TestTheWayToATastingFits`, `TestEveryTastingFits` |
 | FR-081 | `application`: `TestTheListOfTastings`, `TestTheWayToATasting`; `ui/app`: `TestTastingFromACheese`, `TestRecordingAnotherCheese`; `tests/fit`: `TestTheWayToATastingFits` |
 | FR-082 | `application`: `TestTheListOfTastings`, `TestCountingTastings`, `TestToTry`; `ui/app`: `TestRecordingATasting`, `TestACheeseToTryOpens`; `tests/fit`: `TestTastingsFit` |

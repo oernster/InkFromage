@@ -68,7 +68,7 @@ func (s *sheet) strung(rows []image.Rectangle) {
 func (s *sheet) moment(of application.MomentRow, r image.Rectangle) {
 	const (
 		dateDown, labelDown, placeDown = 48, 96, 136
-		datePx, labelPx, placePx       = asidePx, atlas.LongPx, atlas.AxisPx
+		datePx, labelPx, placePx       = atlas.AsidePx, atlas.LongPx, atlas.AxisPx
 		inside, radius, edge, apart    = 54, 15, 5, 20
 	)
 	fill := theme.Dated
@@ -120,7 +120,7 @@ func (p *Painter) Moment(h worded.Head, of application.MomentPage, says string) 
 		s.Credited(p.photographs, atlas.Shown{Key: of.Key, Held: true}, of.Credit, photo)
 	}
 	s.dated(of, words.Beside)
-	end := s.flowed(said, words, largestSaid(of, s.g.Wide()), atlas.AxisPx)
+	end := s.Flowed(said, words, largestSaid(of, s.g.Wide()), atlas.AxisPx)
 	y := end + lineUnder
 	if of.Pictured {
 		y = max(at.Line, end+overLine)
@@ -148,8 +148,8 @@ const (
 )
 
 // saidOf is what a moment's source says with the source after it.
-func saidOf(of application.MomentPage, has func(rune) bool) []passage {
-	return []passage{{words: Legible(strings.Join(of.Words, " "), has)}, {of.Source, true}}
+func saidOf(of application.MomentPage, has func(rune) bool) []atlas.Said {
+	return []atlas.Said{{Words: atlas.Legible(strings.Join(of.Words, " "), has)}, {Words: of.Source, Aside: true}}
 }
 
 // largestSaid is the largest size of the words, less where a photograph stands over them.
@@ -162,10 +162,10 @@ func largestSaid(of application.MomentPage, wide bool) int {
 
 // set answers where a moment's photograph and its words go. In portrait the photograph has what
 // the words under it leave.
-func (s *sheet) set(of application.MomentPage, said []passage, at layout.Moment) (photo image.Rectangle, words layout.Flow) {
+func (s *sheet) set(of application.MomentPage, said []atlas.Said, at layout.Moment) (photo image.Rectangle, words atlas.Flow) {
 	x, w := s.g.Across()
 	photo = at.Photo
-	words = layout.Flow{Beside: at.Date, Turn: photo.Max.Y, Foot: at.Line - overLine}
+	words = atlas.Flow{Beside: at.Date, Turn: photo.Max.Y, Foot: at.Line - overLine}
 	switch {
 	case !of.Pictured:
 		const dateDown, foot = 76, 500 // the foot leaves room for the line and some moments
@@ -178,7 +178,7 @@ func (s *sheet) set(of application.MomentPage, said []passage, at layout.Moment)
 	default:
 		dateDown := at.Date.TitleY
 		words.Beside.TitleY = 0
-		_, tall := s.flowing(said, words, largestSaid(of, false))
+		tall := s.FlowEnd(said, words, largestSaid(of, false))
 		photo.Max.Y = min(photo.Max.Y, words.Foot-tall-saidDown-dateDown)
 		words.Beside.TitleY = photo.Max.Y + dateDown
 	}
@@ -230,9 +230,9 @@ func (s *sheet) standing(of application.MomentPage, y int) {
 }
 
 // timeLine draws every dated moment on a line from at, room long.
-func (s *sheet) timeLine(of application.TimeLine, at image.Point, room int) layout.Axis {
+func (s *sheet) timeLine(of application.TimeLine, at image.Point, room int) atlas.Axis {
 	const thick, up, tick, wordDown, wordPx, apart = 5, 34, 16, 54, atlas.AppNamePx, 14
-	axis := layout.Axis{X: at.X, Room: room, Y: at.Y, From: of.From, To: of.To}
+	axis := atlas.Axis{X: at.X, Room: room, Y: at.Y, From: of.From, To: of.To}
 	upright := func(x, from, to int, bar bool) {
 		col := theme.Black
 		if bar {

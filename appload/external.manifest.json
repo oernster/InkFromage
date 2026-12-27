@@ -1,7 +1,7 @@
 {
   "id": "inkfromage",
   "name": "InkFromage",
-  "description": "An atlas of cheese: what each one is, where it is from, how it is made and what lives in it, with your own tastings by hand.",
+  "description": "A cheese lover's companion: what each one is, where it is from, how it is made and what lives in it, with your own tastings by hand.",
   "application": "inkfromage",
   "qtfb": true,
   "supportsRotation": true

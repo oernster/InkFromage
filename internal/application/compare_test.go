@@ -47,7 +47,7 @@ func TestSideBySide(t *testing.T) {
 	for _, r := range of.Rows {
 		sign := ""
 		if r.Differs {
-			sign = Unlike
+			sign = atlas.Unlike
 		}
 		got = append(got, r.Name+sign+": "+strings.Join(r.Cells, " | "))
 	}
@@ -73,7 +73,7 @@ func TestTheFatIsThatInDryMatter(t *testing.T) {
 	for _, c := range d.Cheeses.All() {
 		d.StartCompare(c.ID)
 		of := d.TheCompare()
-		row := of.Rows[slices.IndexFunc(of.Rows, func(r ComparedRow) bool { return r.Name == "Fat in dry matter" })]
+		row := of.Rows[slices.IndexFunc(of.Rows, func(r atlas.Compared) bool { return r.Name == "Fat in dry matter" })]
 		same(t, c.ID, row.Cells[len(row.Cells)-1], c.Official(cheeses.FatInDryMatter).String())
 	}
 }

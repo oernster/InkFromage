@@ -105,20 +105,20 @@ func (p *Painter) Microbe(h worded.Head, of application.MicrobePage, page int, s
 	}
 	s.Credited(p.photographs, look, of.Credit, at.Photo)
 	s.Shrunk(of.Role, image.Pt(at.What.X, at.What.TitleY), at.What.Room, canvas.SansBold, canvas.Start, rolePx, atlas.AxisPx)
-	s.Shrunk(of.Group, image.Pt(at.What.X, at.What.TitleY+groupDown), at.What.Room, canvas.Sans, canvas.Start, asidePx, atlas.LeastPx)
-	said := []passage{{words: Legible(strings.Join(of.Words, " "), p.has)}}
+	s.Shrunk(of.Group, image.Pt(at.What.X, at.What.TitleY+groupDown), at.What.Room, canvas.Sans, canvas.Start, atlas.AsidePx, atlas.LeastPx)
+	said := []atlas.Said{{Words: atlas.Legible(strings.Join(of.Words, " "), p.has)}}
 	if of.Older != "" {
-		said = append(said, passage{of.Older, true})
+		said = append(said, atlas.Said{Words: of.Older, Aside: true})
 	}
 	words := at.Words
 	if s.g.Wide() { // shorter words leave the band under them larger pictures
 		const lift = 90
 		words.Foot -= lift
-		if _, end := s.flowing(said, words, atlas.SmallPx); end > words.Foot {
+		if end := s.FlowEnd(said, words, atlas.SmallPx); end > words.Foot {
 			words = at.Words
 		}
 	}
-	end := s.flowed(said, words, atlas.ReadPx, atlas.AxisPx)
+	end := s.Flowed(said, words, atlas.ReadPx, atlas.AxisPx)
 	p.band(s, of, max(0, page), at, end)
 
 	var buttons []atlas.Button
@@ -136,9 +136,9 @@ func (p *Painter) Microbe(h worded.Head, of application.MicrobePage, page int, s
 // worksIn draws every step a microbe works in, which are more than the strip has room for.
 func (s *sheet) worksIn(steps []application.WorksIn, at layout.Microbe) {
 	const gap = 16
-	s.Label("Where it works", image.Pt(at.Links.Min.X, at.LinksY), at.Links.Dx(), asidePx, canvas.SansBold, canvas.Start)
+	s.Label("Where it works", image.Pt(at.Links.Min.X, at.LinksY), at.Links.Dx(), atlas.AsidePx, canvas.SansBold, canvas.Start)
 	for i, r := range atlas.Grid(at.Links, len(steps), 1, gap) {
-		s.linked(r, steps[i].Title, MicrobeStep, i)
+		s.Linked(r, steps[i].Title, MicrobeStep, i)
 	}
 }
 

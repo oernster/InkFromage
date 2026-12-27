@@ -15,7 +15,7 @@ import (
 // What the way to a new tasting says.
 const (
 	ChooseTitle = "Which cheese did you taste?"
-	NameTitle   = "A cheese that is not in the atlas"
+	NameTitle   = "A cheese that is not listed here"
 	// NameAsked is said over the button that opens the tasting.
 	NameAsked = "Enter its name or leave it out and write it with the pen."
 

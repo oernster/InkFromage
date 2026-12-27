@@ -14,7 +14,7 @@ import (
 // land is the place of a country among the atlas's.
 func (d desk) land(t *testing.T, name string) int {
 	t.Helper()
-	i := slices.IndexFunc(d.TheChoices().Lands, func(o Option) bool { return o.Name == name })
+	i := slices.IndexFunc(d.TheChoices().Lands, func(o atlas.Option) bool { return o.Name == name })
 	if i < 0 {
 		t.Fatalf("no cheese is from %s", name)
 	}
