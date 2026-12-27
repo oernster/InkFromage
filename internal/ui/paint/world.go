@@ -45,40 +45,31 @@ func zooms(closer, wider bool) []atlas.Button {
 func (p *Painter) World(h worded.Head, of application.WorldPage) atlas.Drawn {
 	const step, most = 50, 3
 	s, at := p.head(h), p.g.World
-	border := float32(nearBorder)
+	border := float32(atlas.NearBorder)
 	if of.Part != nil && of.Above == nil { // the whole world shows here
-		border = farBorder
+		border = atlas.FarBorder
 	}
 	lands := s.counted(at.Map, of.Map, border)
 	if of.Above == nil {
 		var taken []image.Rectangle
 		if of.Part != nil {
-			taken = s.part(at.Map, of.Map, *of.Part)
+			taken = s.Part(at.Map, of.Map, *of.Part)
 		}
-		s.numbered(at.Map, of.Map, lands, taken...)
+		s.MapNumbers(at.Map, of.Map, lands, atlas.LeastNumbered, taken...)
 	} else {
-		s.numbered(at.Map, of.Map, lands)
-		whole := s.counted(at.Above, *of.Above, farBorder)
-		s.numbered(at.Above, *of.Above, whole, s.part(at.Above, *of.Above, *of.Part)...)
+		s.MapNumbers(at.Map, of.Map, lands, atlas.LeastNumbered)
+		whole := s.counted(at.Above, *of.Above, atlas.FarBorder)
+		s.MapNumbers(at.Above, *of.Above, whole, atlas.LeastNumbered, s.Part(at.Above, *of.Above, *of.Part)...)
 		s.Spot(at.Above, OnMap, TheWhole)
 	}
 	s.Spot(at.Map, OnMap, TheMap)
-	s.tintKey(at.KeyX, at.KeyY)
+	s.TintKey(theme.Tints, at.KeyX, at.KeyY, s.g.Width-at.KeyX-atlas.Margin)
 	s.Para(of.Words, image.Pt(at.Words.X, at.Words.TitleY), at.Words.Room, most, atlas.KeyPx, step)
 	for i, r := range at.Most[:min(len(at.Most), len(of.Most))] {
 		s.country(r, of.Most[i], atlas.AxisPx)
 	}
 	s.Pressed(s.g.Along(4), append(zooms(of.Closer, of.Wider), atlas.Button{Label: "Europe", Act: ToEurope}, atlas.Button{Label: "Countries", Act: SeeList})...)
 	return s.Finish(h)
-}
-
-// tintKey says what the colours of the countries stand for.
-func (s *sheet) tintKey(x, baseline int) {
-	const w, h, up, edge, toWords, apart, px = 54, 42, 34, 3, 70, 40, 36
-	for _, t := range theme.Tints {
-		s.Panel(screens.Rect(x, baseline-up, w, h), 0, edge, t.Col, theme.Black)
-		x = s.Label(t.Words, image.Pt(x+toWords, baseline), s.g.Width, px, canvas.Sans, canvas.Start) + apart
-	}
 }
 
 // country draws a line of a list of countries: its name and its number, which open it.
@@ -98,7 +89,7 @@ func (p *Painter) Countries(h worded.Head, of []application.CountryRow, page int
 	for i, c := range of[t.From:t.To] {
 		r := at.Countries[i]
 		mid := r.Min.Y + r.Dy()/2
-		s.Panel(image.Rect(r.Min.X, mid-half, r.Min.X+w, mid+half), 0, edge, theme.Counted(c.Count), theme.Black)
+		s.Panel(image.Rect(r.Min.X, mid-half, r.Min.X+w, mid+half), 0, edge, theme.Tints.Counted(c.Count), theme.Black)
 		s.Ruled(r.Min.X, r.Max.X, r.Max.Y-2)
 		name := r
 		name.Min.X += toName
@@ -118,7 +109,7 @@ func (p *Painter) Countries(h worded.Head, of []application.CountryRow, page int
 func (p *Painter) Country(h worded.Head, of application.CountryPage, page int) atlas.Drawn {
 	const countPx = 48
 	s, at := p.head(h), p.g.World
-	s.mapped(at.Near, of.Map, nearBorder, func(code string) color.RGBA {
+	s.Mapped(at.Near, of.Map, atlas.NearBorder, func(code string) color.RGBA {
 		if code == of.Map.Here {
 			return theme.Here
 		}
@@ -175,7 +166,7 @@ func (s *sheet) mark(at image.Point, number, reach, px int) {
 // has one.
 func (s *sheet) fromCountry(r image.Rectangle, of application.CheeseRow) {
 	const reach, toName = 22, 60
-	mid := image.Pt(r.Min.X+reach+mapEdge, r.Min.Y+r.Dy()/2)
+	mid := image.Pt(r.Min.X+reach+atlas.MapEdge, r.Min.Y+r.Dy()/2)
 	if of.Mark > 0 {
 		s.mark(mid, of.Mark, reach, atlas.LeastPx)
 	}

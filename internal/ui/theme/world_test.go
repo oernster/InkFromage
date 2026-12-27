@@ -12,7 +12,7 @@ import (
 func TestTheTintsOfTheCountries(t *testing.T) {
 	t.Parallel()
 	for n, want := range map[int]color.RGBA{0: White, 1: Few, 2: Few, 3: Some, 9: Some, 10: Many, 78: Many} {
-		if got := Counted(n); got != want {
+		if got := Tints.Counted(n); got != want {
 			t.Errorf("%d cheeses are %v, not %v", n, got, want)
 		}
 	}

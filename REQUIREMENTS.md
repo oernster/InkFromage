@@ -109,7 +109,7 @@ The sources, measured on a computer on 2026-12-26:
 | The same | Microbes | 34 |
 | The same | History | 87 moments: 76 of history, 11 of legend |
 | Wikimedia Commons | Photographs | 330 of the 493 cheeses and 20 of the 34 microbes have one that may be used. Each was looked at; a picture of a dish, of a packet or of another cheese is refused |
-| Natural Earth 5.1.2 | Country outlines | Public domain, pinned by SHA-256 |
+| Natural Earth 5.1.2 | Country outlines, with Crimea drawn as part of Ukraine | Public domain, pinned by SHA-256 in reMarkablePro-common |
 | Eleven tables of foods, from ten countries (1.1.0) | What 100 g holds | 114 of the 493 cheeses have an entry of their own, 365 entries in all; 44 of them have entries in two tables or more. France's has the most entries, 76 |
 
 Sources in the plan that were turned down are in Appendix A.
@@ -685,7 +685,7 @@ with `cmd` or `tests`; the golden images are those of `cmd/screenshot`:
 | FR-034 | `application`: `TestWantingToTry`, `TestCheesesToTry`, `TestToTry`; `ui/app`: `TestOnACheese` |
 | FR-035 | `application`: `TestRoquefort`, `TestTheFatOfMilk` |
 | FR-036 | `application`: `TestGorgonzola`, `TestTheRankingOpens`; `domain/cheeses`: `TestAnOfficialFigure`, `TestWhatRanks`, `TestWhoseFigureItIs` |
-| FR-040 | `application`: `TestTheWorld`, `TestMovingTheMap`, `TestAPartUnderTheWorld`; `domain/places`: `TestWhatLiesAtAPlace`; `infrastructure/packed`: `TestTheListsAreClean`, `TestTheCountriesHaveTheirCommonNames`, `TestTheOutlinesReadBack`; `ui/app`: `TestATapOnACountryOpensIt`, `TestTheMapMoves`; `ui/paint`: `TestANumberStandsInTheMiddle`; `ui/theme`: `TestTheTintsOfTheCountries`; `tests/fit`: `TestTheWorldFits` |
+| FR-040 | `application`: `TestTheWorld`, `TestMovingTheMap`, `TestAPartUnderTheWorld`; `infrastructure/packed`: `TestTheListsAreClean`, `TestTheCountriesHaveTheirCommonNames`; `ui/app`: `TestATapOnACountryOpensIt`, `TestTheMapMoves`; `ui/theme`: `TestTheTintsOfTheCountries`; `TestWhatLiesAtAPlace`, `TestTheOutlinesReadBack`, `TestCrimeaIsPartOfUkraine` and `TestANumberStandsInTheMiddle` in reMarkablePro-common; `tests/fit`: `TestTheWorldFits` |
 | FR-041 | `application`: `TestACountIsNotAHarvest`; `tests/fit`: `TestTheWorldFits` |
 | FR-042 | `application`: `TestACountry`, `TestEveryMarkHasASource`, `TestTappingACountrysMap`, `TestMovingACountrysMap`; `domain/places`: `TestTheMainPartOfALand`; `ui/app`: `TestACountrysPage`, `TestAMarkOfSeveral`; `tests/fit`: `TestEveryCountryFits` |
 | FR-043 | `application`: `TestEveryMarkHasASource`, `TestNoPlaceKnown`; `tests/fit`: `TestEveryCountryFits` |

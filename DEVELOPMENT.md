@@ -113,8 +113,7 @@ go run ./cmd/screenshot -out build
 
 The lists in `internal/infrastructure/packed/data` are kept by hand. A command holds them to
 their published sources: every sentence to its article's revision or its paper, every figure to
-the document that gives it. The same command makes the photographs, the outlines and
-`SOURCES.md`:
+the document that gives it. The same command makes the photographs and `SOURCES.md`:
 
 ```powershell
 go run ./cmd/packfromage
@@ -123,7 +122,7 @@ go run ./cmd/packfromage
 It changes none of the lists; it stops at whatever its source does not hold and says which. Every
 answer is kept in `build\sources`, about 340 MB, so a second run asks for nothing twice. The
 first asks slowly, as the sites wish. `-kept` asks no site at all: what is not in that folder is
-then a failure. One part can be done alone: `articles`, `papers`, `documents`, `outlines`,
+then a failure. One part can be done alone: `articles`, `papers`, `documents`,
 `photographs` or `credits`:
 
 ```powershell

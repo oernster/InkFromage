@@ -44,10 +44,8 @@ type packer struct {
 	all  packed.All
 	wiki shared.Pages
 	from shared.Bytes
-	// folder is where the photographs and the map go, credits the file that names their makers.
+	// folder is where the photographs go, credits the file that names their makers.
 	folder, credits string
-	// lands is the folder that holds the source of the map; it is downloaded when there is none.
-	lands string
 }
 
 // parts are what can be done alone, in the order it is done.
@@ -56,7 +54,6 @@ func (p packer) parts() []shared.Part {
 		{Name: "articles", Do: p.articles},
 		{Name: "papers", Do: p.papers},
 		{Name: "documents", Do: p.documents},
-		{Name: "outlines", Do: p.outlines},
 		{Name: "photographs", Do: p.photographs},
 		{Name: "credits", Do: p.writeCredits},
 	}
@@ -70,11 +67,7 @@ func (p packer) run(ctx context.Context, only string) error {
 func main() {
 	only := flag.String("only", "", "do one part alone")
 	still := flag.Bool("kept", false, "ask no site: a source that is not in "+kept+" is a failure")
-	lands := flag.String("lands", "", "the folder that holds the source of the outlines, downloaded when none is named; "+kept+" with -kept")
 	flag.Parse()
-	if *still && *lands == "" {
-		*lands = kept
-	}
 	ctx, stop := context.WithTimeout(context.Background(), patience)
 	defer stop()
 	ask := shared.Clients{Folder: kept, Still: *still, Paced: pace.New(http.DefaultTransport, rules, pace.SystemClock{}, agent)}
@@ -82,7 +75,7 @@ func main() {
 	if err == nil {
 		err = packer{
 			all: all, wiki: shared.Wiki{Client: ask.For(wikipedia.Kind), API: wikipedia.API},
-			from: shared.Asked{Client: ask.For(""), Most: originals.Bytes}, folder: target, credits: "SOURCES.md", lands: *lands,
+			from: shared.Asked{Client: ask.For(""), Most: originals.Bytes}, folder: target, credits: "SOURCES.md",
 		}.run(ctx, *only)
 	}
 	if err != nil {

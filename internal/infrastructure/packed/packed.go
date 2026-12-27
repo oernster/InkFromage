@@ -12,6 +12,7 @@ import (
 	"io/fs"
 	"path"
 
+	"remarkablepro-common/domain/countries"
 	"remarkablepro-common/infrastructure/photographs"
 
 	"inkfromage/internal/domain/cheeses"
@@ -49,7 +50,7 @@ type All struct {
 	Microbes *microbes.All
 	Past     *past.Line
 	Foods    *foods.All
-	Outlines *places.Outlines
+	Outlines *countries.Outlines
 }
 
 // Load reads what is built in. A failure is a build defect, since the files are part of the

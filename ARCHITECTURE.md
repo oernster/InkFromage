@@ -27,7 +27,7 @@ internal/domain/
   cheeses                   a cheese, its protected names and its figures with whose each is;
                             what it may be sorted by
   foods                     what 100 g of a cheese holds, by a country's table, digit for digit
-  places                    the countries, their outlines and where a cheese is marked
+  places                    the countries and where a cheese is marked
   making                    the steps from milk to a ripe wheel and what was measured of each
   microbes, past            the microbes of cheese; the moments of its history
   tastings                  what the reader records of a cheese
@@ -63,7 +63,7 @@ tests/speed                 the pages timed, run on the tablet
 
 The lists of cheeses, steps, microbes, moments and foods are kept by hand in `packed/data`.
 `cmd/packfromage` holds every sentence and every official figure in them to its source, at the
-version recorded beside it; it makes the photographs, the outlines and SOURCES.md. It does not
+version recorded beside it; it makes the photographs and SOURCES.md. It does not
 read the tables of foods again: `foods.json` was made from them once and only the tests of `packed`
 hold it. The app reads what is built in once, at its start; `packed.Load` refuses data that points at something the atlas does not hold.
 
@@ -121,7 +121,7 @@ cannot be read are moved aside and kept.
 |---|---|
 | `application/journal`, `ui/writing` | what is recorded by date; the pad with the tasting's strip |
 | `infrastructure/webcopy` | the copy of the tastings |
-| `domain/geography`, `infrastructure/rings`, `ui/plot` | the maps: their projection, outlines and fast filling |
+| `domain/countries`, `infrastructure/countries`, `domain/geography`, `ui/plot` | the maps: the outlines of the countries, their projection and fast filling |
 | `application/atlas`, `ui/atlas`, `ui/atlas/loop`, `ui/atlas/shots` | all that every atlas has: bookmarks, notes, moves, the head and foot of a page, the lists, the search, every figure of a thing, the run loop |
 | `ui/reader`, `infrastructure/shelf` | fetching, keeping and showing a Wikipedia article |
 | `infrastructure/launch`, `statefile`, `notebooks`, `awake`, `genicon`, `pngfile` | the start, the files kept, staying awake while fetching, the launcher icon, the pictures of the screens |

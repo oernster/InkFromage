@@ -77,7 +77,8 @@ You may use each under its own licence alone, without the GPL.
 
 The places of cheeses are from [Wikidata](https://www.wikidata.org), dedicated to the public
 domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The outlines of
-countries are from [Natural Earth](https://www.naturalearthdata.com), in the public domain. The
+countries are from [Natural Earth](https://www.naturalearthdata.com), in the public domain, with
+Crimea drawn as part of Ukraine. The
 accepted names of microbes are from the NCBI Taxonomy, in the public domain.
 
 InkFromage is not connected with any of these bodies and uses no emblem of theirs, the seals of

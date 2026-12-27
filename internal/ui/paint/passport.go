@@ -16,20 +16,20 @@ import (
 // Passport draws what the reader has tasted (FR-090) with a page of its stamps.
 func (p *Painter) Passport(h worded.Head, of application.PassportPage, page int) atlas.Drawn {
 	s, at := p.head(h), p.g.Passport
-	border, taken := float32(nearBorder), []image.Rectangle(nil)
+	border, taken := float32(atlas.NearBorder), []image.Rectangle(nil)
 	if of.Part != nil {
-		border = farBorder
+		border = atlas.FarBorder
 	}
-	lands := s.mapped(at.Map, of.Map, border, func(code string) color.RGBA {
+	lands := s.Mapped(at.Map, of.Map, border, func(code string) color.RGBA {
 		if of.Map.Counts[code] > 0 {
 			return theme.Tasted
 		}
 		return theme.White
 	})
 	if of.Part != nil {
-		taken = s.part(at.Map, of.Map, *of.Part)
+		taken = s.Part(at.Map, of.Map, *of.Part)
 	}
-	s.numbered(at.Map, of.Map, lands, taken...)
+	s.MapNumbers(at.Map, of.Map, lands, atlas.LeastNumbered, taken...)
 	s.Spot(at.Map, OnPassport, 0)
 	for i, t := range of.Totals {
 		s.total(at.Totals[i], t)

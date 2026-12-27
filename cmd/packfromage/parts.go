@@ -94,11 +94,6 @@ func (p packer) documents(ctx context.Context) (string, error) {
 	return fmt.Sprintf("%d phrases stand in %d official documents; %d more are of %d whose sum is right but whose words cannot be read here", n, len(of)-closed, unread, closed), faults
 }
 
-// outlines makes the map of the countries (FR-040).
-func (p packer) outlines(ctx context.Context) (string, error) {
-	return "the outlines are made", Outlines(ctx, p.folder, p.lands)
-}
-
 // photographs makes the two pictures of each cheese and microbe that has one and takes away
 // those of nothing (FR-020, FR-021, FR-060).
 func (p packer) photographs(ctx context.Context) (string, error) {

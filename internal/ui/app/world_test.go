@@ -20,7 +20,7 @@ import (
 )
 
 // seen says what part of a map shows.
-func seen(of application.MapChart) string {
+func seen(of worded.MapChart) string {
 	return fmt.Sprintf("step %d at %.1f, %.1f", of.Zoom, of.Middle.Lon, of.Middle.Lat)
 }
 

@@ -8,6 +8,7 @@ import (
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/application/journal"
 	"remarkablepro-common/application/logging"
+	"remarkablepro-common/domain/countries"
 	"remarkablepro-common/domain/ink"
 
 	"inkfromage/internal/domain/cheeses"
@@ -27,7 +28,7 @@ type Sources struct {
 	Microbes *microbes.All
 	Past     *past.Line
 	Foods    *foods.All
-	Outlines *places.Outlines
+	Outlines *countries.Outlines
 }
 
 // Desk is what is showing. Only the run loop uses it.

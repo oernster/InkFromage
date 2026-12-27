@@ -77,7 +77,7 @@ func bench(t *testing.T, plant ...string) packer {
 		t.Fatal(err)
 	}
 	out := t.TempDir()
-	return packer{all: all, wiki: has, from: has, folder: out, credits: filepath.Join(out, "SOURCES.md"), lands: in}
+	return packer{all: all, wiki: has, from: has, folder: out, credits: filepath.Join(out, "SOURCES.md")}
 }
 
 // FR-004, FR-011, FR-021, FR-026: a good list passes each part, makes its photographs alone and
@@ -125,7 +125,6 @@ func TestEachPartFindsItsFault(t *testing.T) {
 		"a document":           {"documents", "nothing is at", []string{aDocument, aDocument + "2"}},
 		"a picture's sum":      {"photographs", "brie", []string{"SHOT", other}},
 		"a picture's licence":  {"photographs", "brie", []string{"Public domain", "CC BY-NC 4.0"}},
-		"the map's source":     {"outlines", countries.Name, nil},
 	} {
 		if err := bench(t, c.plant...).run(context.Background(), c.part); err == nil || !strings.Contains(err.Error(), c.of) || !strings.HasPrefix(err.Error(), c.part) {
 			t.Errorf("%s is answered with %v", name, err)

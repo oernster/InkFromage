@@ -7,10 +7,11 @@ import (
 	"math"
 	"slices"
 
+	"remarkablepro-common/application/atlas"
+	"remarkablepro-common/domain/countries"
 	"remarkablepro-common/domain/geography"
 
 	"inkfromage/internal/domain/cheeses"
-	"inkfromage/internal/domain/places"
 )
 
 const (
@@ -52,7 +53,7 @@ type CheeseRow struct {
 // CountryPage is a country with its cheeses (FR-042). Key says what the numbers are. Every is the button to all of them
 // where those of one mark alone are listed; empty where all are.
 type CountryPage struct {
-	Map           MapChart
+	Map           atlas.MapChart
 	Marks         []MapMark
 	Count, Key    string
 	Rows          []CheeseRow
@@ -65,7 +66,7 @@ func (d *Desk) TheCountry(room MapRoom) CountryPage {
 	at := d.page.World
 	e, f, _ := d.mapShowing(room)
 	page := CountryPage{
-		Map:    MapChart{Frame: f, Outlines: d.Outlines, Counts: d.countryCounts(), Here: at.Country},
+		Map:    atlas.MapChart{Frame: f, Outlines: d.Outlines, Counts: d.countryCounts(), Here: at.Country},
 		Closer: f.Zoom < e.MostZoom, Wider: f.Zoom > 0,
 	}
 	marks, of := d.mapMarks(f)
@@ -138,7 +139,7 @@ func (d *Desk) markedCheeses() (some []placedCheese) {
 
 // isIn reports whether a place of a cheese of those countries is in land: on it or just off its
 // outline, unless it lies in another of them.
-func (d *Desk) isIn(land *places.Land, p geography.Place, of []string) bool {
+func (d *Desk) isIn(land *countries.Land, p geography.Place, of []string) bool {
 	in := d.Outlines.At(p, onCoast, func(code string) bool { return code == land.Code })
 	if in == nil || in == land {
 		return in == land

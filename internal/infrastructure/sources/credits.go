@@ -97,7 +97,7 @@ cheeses are theirs, each with the phrase that states it.
 - The older names of the microbes are those of the Taxonomy of the National Center for
   Biotechnology Information, in the public domain.
 - The outlines of the countries are from [Natural Earth](https://www.naturalearthdata.com/)
-  5.1.2 at 1:50 million, in the public domain.
+  5.1.2 at 1:50 million, in the public domain, with Crimea drawn as part of Ukraine.
 `
 	papersHead = `
 ## Papers

@@ -16,8 +16,8 @@ import (
 // alone (FR-090). Part marks Europe on the map where the whole world shows and Zoom is what the
 // button that changes that says. None is said in place of the stamps where there are none.
 type PassportPage struct {
-	Map    MapChart
-	Part   *MapPart
+	Map    atlas.MapChart
+	Part   *atlas.MapPart
 	Zoom   string
 	Totals []PassportTotal
 	Milks  []PassportMilk
@@ -126,12 +126,12 @@ func (d *Desk) ThePassport(room image.Point) PassportPage {
 	return page
 }
 
-func (d *Desk) passportMap(room image.Point, tasted map[string]int) MapChart {
+func (d *Desk) passportMap(room image.Point, tasted map[string]int) atlas.MapChart {
 	view := worldExtent.Whole()
 	if d.page.Tastings.Closer {
 		view = europe
 	}
-	return MapChart{Frame: worldExtent.On(view, room.X, room.Y), Outlines: d.Outlines, Counts: tasted}
+	return atlas.MapChart{Frame: worldExtent.On(view, room.X, room.Y), Outlines: d.Outlines, Counts: tasted}
 }
 
 // OpenTasted opens the country drawn at a pixel of the passport's map in a room, tasted or not.
