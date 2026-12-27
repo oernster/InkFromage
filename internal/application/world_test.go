@@ -16,7 +16,7 @@ import (
 var (
 	alone   = MapRoom{Map: image.Pt(2080, 850)}
 	under   = MapRoom{Map: image.Pt(1500, 780), Above: image.Pt(1500, 620)}
-	country = MapRoom{Map: image.Pt(1080, 1112)}
+	country = MapRoom{Map: image.Pt(1080, 962)}
 )
 
 // pixel is where a place is drawn on a map.

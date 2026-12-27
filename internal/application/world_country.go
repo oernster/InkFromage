@@ -13,9 +13,14 @@ import (
 )
 
 const (
-	// aboutWhere says what a mark is (FR-044); noPlaces stands there for a country with none.
-	aboutWhere = "A mark shows about where"
-	noPlaces   = "No source names a place here"
+	// The key to the numbers (FR-046): aboutWhere says what one is (FR-044), shareOne why
+	// several cheeses have the same, partThem what may part those and unplaced why some have
+	// none. noPlaces stands there for a country with no number.
+	aboutWhere = "A number shows about where a cheese is from."
+	shareOne   = " Cheeses close together share one"
+	partThem   = "; Closer may part them"
+	unplaced   = " No number: no source names a place here."
+	noPlaces   = "No numbers: no source names a place here."
 
 	// MapMarkWide is how wide a mark is: cheeses whose places are nearer than that share one.
 	MapMarkWide = 50
@@ -43,12 +48,12 @@ type CheeseRow struct {
 	Mark int
 }
 
-// CountryPage is a country with its cheeses (FR-042). Every is the button to all of them
+// CountryPage is a country with its cheeses (FR-042). Key says what the numbers are. Every is the button to all of them
 // where those of one mark alone are listed; empty where all are.
 type CountryPage struct {
 	Map           MapChart
 	Marks         []MapMark
-	Count, Where  string
+	Count, Key    string
 	Rows          []CheeseRow
 	Every         string
 	Closer, Wider bool
@@ -59,13 +64,11 @@ func (d *Desk) TheCountry(room MapRoom) CountryPage {
 	at := d.page.World
 	e, f, _ := d.mapShowing(room)
 	page := CountryPage{
-		Map:   MapChart{Frame: f, Outlines: d.Outlines, Counts: d.countryCounts(), Here: at.Country},
-		Where: noPlaces, Closer: f.Zoom < e.MostZoom, Wider: f.Zoom > 0,
+		Map:    MapChart{Frame: f, Outlines: d.Outlines, Counts: d.countryCounts(), Here: at.Country},
+		Closer: f.Zoom < e.MostZoom, Wider: f.Zoom > 0,
 	}
 	marks, of := d.mapMarks(f)
-	if page.Marks = marks; len(marks) > 0 {
-		page.Where = aboutWhere
-	}
+	page.Marks = marks
 	only := of[at.Mark]
 	for _, c := range d.cheesesFrom(at.Country) {
 		if n := of[c.ID]; only == 0 || n == only {
@@ -76,7 +79,27 @@ func (d *Desk) TheCountry(room MapRoom) CountryPage {
 		page.Count += fmt.Sprintf(" at %d", only)
 		page.Every = "All " + cheesesSaid(page.Map.Counts[at.Country])
 	}
+	page.Key = page.key()
 	return page
+}
+
+// key says what the numbers of the page are (FR-046): only what holds of those showing.
+func (p CountryPage) key() string {
+	if len(p.Marks) == 0 {
+		return noPlaces
+	}
+	says := aboutWhere
+	if slices.ContainsFunc(p.Marks, func(m MapMark) bool { return m.Cheeses > 1 }) {
+		says += shareOne
+		if p.Closer {
+			says += partThem
+		}
+		says += "."
+	}
+	if slices.ContainsFunc(p.Rows, func(r CheeseRow) bool { return r.Mark == 0 }) {
+		says += unplaced
+	}
+	return says
 }
 
 // cheesesFrom are the cheeses of a country in the order of their names.

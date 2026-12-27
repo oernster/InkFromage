@@ -130,6 +130,20 @@ func TestACountrysPage(t *testing.T) {
 	r.Sees("cheese: ")
 }
 
+// FR-047: where a country's map goes no wider, the button leads to the map of the world.
+func TestWiderThanACountry(t *testing.T) {
+	t.Parallel()
+	r := wide(t)
+	r.Screen.Tap(at(theWorld, theWorld.Whole(), layout.Landscape.World.Map, 10, 51))
+	r.Sees("country Germany: 12 cheeses; step 2")
+	r.Does(paint.ZoomMap, -1)
+	r.Sees("country Germany", "step 1")
+	r.Does(paint.ZoomMap, -1)
+	r.Sees("country Germany", "step 0")
+	r.Does(paint.ToWorld, 0)
+	r.Sees("world: step 0")
+}
+
 // FR-042: a mark of several cheeses lists them alone and a button shows all again.
 func TestAMarkOfSeveral(t *testing.T) {
 	t.Parallel()

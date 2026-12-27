@@ -77,7 +77,8 @@ Out of scope (decided, not deferred):
   `-STEP`, `-MICROBES`, `-MICROBE`, `-HISTORY`, `-MOMENT`, `-TASTINGS`, `-TASTING`; for 1.1.0
   `-CHEESE-MORE`, `-IN-IT`, `-IN-IT-ONE`, `-IN-RANKED`, `-STEP-RANGES`, `-STEP-AGES`, `-PASSPORT`,
   `-PASSPORT-EMPTY`, `-COPY` and `-TASTINGS-MORE`; each ends `-MOCKUP.svg`. They say Rank and Ranked
-  where the app says Sort and Sorted: a rank reads as a judgement of quality (FR-033)
+  where the app says Sort and Sorted: a rank reads as a judgement of quality (FR-033). `-COUNTRY` lacks the key and the way back that
+  the app has (FR-046, FR-047)
 
 ## 2. Overall description
 
@@ -374,6 +375,18 @@ Acceptance: inspection of the golden images.
 When the reader taps Countries, InkFromage shall list every country with its number of cheeses, so
 that nothing can be reached by the map alone.
 Acceptance: a test opens every country from the list.
+
+**FR-046 The key to the numbers** (Must)
+InkFromage shall say under a country's map, beside a number drawn as on the map, that a number shows
+about where a cheese is from. Where cheeses share a number it shall say that those close together
+do; where the map can go closer, that Closer may part them; where a cheese listed has no number, that
+no source names a place there.
+Acceptance: Germany on its widest map says all of these; at the closest no key names Closer.
+
+**FR-047 Back to the world** (Must)
+Where a country's map can go no wider, InkFromage shall show World map in the place of Wider; a tap
+on it shall open the map of the world as it opens, with the line round Europe.
+Acceptance: a test goes from the world to Germany, to its widest map and back.
 
 ### 3.4 Phase 1: How it is made
 
@@ -678,6 +691,8 @@ with `cmd` or `tests`; the golden images are those of `cmd/screenshot`:
 | FR-043 | `application`: `TestEveryMarkHasASource`, `TestNoPlaceKnown`; `tests/fit`: `TestEveryCountryFits` |
 | FR-044 | `tests/fit`: `TestEveryCountryFits` |
 | FR-045 | `application`: `TestTheCountriesInAList`; `ui/app`: `TestACountrysPage`; `tests/fit`: `TestEveryCountryFits` |
+| FR-046 | `application`: `TestTheKeyToTheNumbers`; `tests/fit`: `TestEveryCountryFits` |
+| FR-047 | `application`: `TestBackToTheWorld`; `ui/app`: `TestWiderThanACountry`; `tests/fit`: `TestTheMapStopsAtItsEnds` |
 | FR-050 | `application`: `TestThePath`; `ui/app`: `TestThePathOpensItsSteps`; `tests/fit`: `TestMakingFit` |
 | FR-051 | `application`: `TestEveryStep`; `infrastructure/packed`: `TestWhatIsBuiltIn`; `ui/app`: `TestAStepLeadsOn`; `tests/fit`: `TestMakingFit` |
 | FR-052 | `application`: `TestAChartCreditedInItsNote`, `TestTheChartOfTheEyes`, `TestWhatSharesAGraph`, `TestAStepOfAnotherShape`; `domain/making`: `TestWhatIsPrinted`; `infrastructure/packed`: `TestTheStepsStandAlone`; `ui/app`: `TestAStepLeadsOn`; `tests/fit`: `TestMakingFit` |

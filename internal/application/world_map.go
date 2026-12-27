@@ -174,6 +174,9 @@ func (d *Desk) DragMap(by image.Point, room MapRoom) {
 // ToEurope shows Europe on the map of the world.
 func (d *Desk) ToEurope() { d.page.World.Map = europe }
 
+// ToWorld leaves a country for the map of the world as it opens (FR-047).
+func (d *Desk) ToWorld() { d.page.World.View, d.page.World.Map = WorldMap, geography.View{} }
+
 // tapReach is how far off a small country a tap may be to open it, in pixels.
 const tapReach = 24
 

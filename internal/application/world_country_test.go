@@ -4,6 +4,7 @@ import (
 	"image"
 	"math"
 	"slices"
+	"strings"
 	"testing"
 
 	"remarkablepro-common/domain/geography"
@@ -30,7 +31,6 @@ func TestACountry(t *testing.T) {
 	same(t, "Feta", named(of, "Feta") != nil, true)
 	same(t, "Halloumi", named(of, "Halloumi") == nil, true)
 	same(t, "the count", of.Count, "17 cheeses")
-	same(t, "what a mark is", of.Where, "A mark shows about where")
 	same(t, "a button to all of them", of.Every, "")
 	same(t, "the country filled", of.Map.Here, "GR")
 	same(t, "its credit", d.Head().Credit, "Places: Wikidata, CC0. Cheeses: Wikipedia, CC BY-SA 4.0. Outlines: Natural Earth, public domain.")
@@ -94,8 +94,48 @@ func TestNoPlaceKnown(t *testing.T) {
 	of := d.TheCountry(country)
 	same(t, "its marks", len(of.Marks), 0)
 	same(t, "its count", of.Count, "1 cheese")
-	same(t, "what is said", of.Where, "No source names a place here")
+	same(t, "what is said", of.Key, "No numbers: no source names a place here.")
 	same(t, "its credit", d.Head().Credit, "Cheeses: Wikipedia, CC BY-SA 4.0. Outlines: Natural Earth, public domain.")
+}
+
+// FR-044, FR-046: the key says what a number is, why cheeses share one and why some have none,
+// each only where it holds.
+func TestTheKeyToTheNumbers(t *testing.T) {
+	t.Parallel()
+	d := opened()
+	d.SeeCountry("DE")
+	d.ZoomMap(-2, country)
+	of := d.TheCountry(country)
+	same(t, "one number for several", of.Marks[0].Cheeses > 1, true)
+	same(t, "the widest map", of.Key, "A number shows about where a cheese is from. Cheeses close together share one; Closer may part them. No number: no source names a place here.")
+	shared := func(of CountryPage) bool {
+		return slices.ContainsFunc(of.Marks, func(m MapMark) bool { return m.Cheeses > 1 })
+	}
+	single, stuck := false, false
+	for _, c := range d.TheCountries() {
+		d.OpenCountry(c.At)
+		for range 9 {
+			d.ZoomMap(1, country)
+		}
+		of := d.TheCountry(country)
+		same(t, c.Name+": sharing is told", strings.Contains(of.Key, "share one."), shared(of))
+		same(t, c.Name+": Closer is not named at the closest", strings.Contains(of.Key, "Closer"), false)
+		stuck, single = stuck || shared(of), single || of.Key == "A number shows about where a cheese is from."
+	}
+	same(t, "a country with each cheese at a number of its own", single, true)
+	same(t, "cheeses no step parts", stuck, true)
+}
+
+// FR-047: the way back from a country is the map of the world as it opens, wherever that was left.
+func TestBackToTheWorld(t *testing.T) {
+	t.Parallel()
+	d := opened()
+	first := d.TheWorld(alone).Map.Frame
+	d.ZoomMap(2, alone)
+	d.SeeCountry("DE")
+	d.ToWorld()
+	same(t, "the page", d.Page().World.View, WorldMap)
+	same(t, "its map", d.TheWorld(alone).Map.Frame, first)
 }
 
 // FR-042: a tap on a mark opens its cheese or lists the several that share it, with a way back

@@ -62,6 +62,8 @@ func (a *pages) worldTap(p Painter, s atlas.Spot, at image.Point) {
 		a.desk.OpenAt(at, on)
 	case paint.ToEurope:
 		a.desk.ToEurope()
+	case paint.ToWorld:
+		a.desk.ToWorld()
 	case paint.SeeList:
 		a.desk.SeeCountries()
 	case paint.OpenCountry:

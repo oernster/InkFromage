@@ -78,7 +78,7 @@ reMarkablePro-common.
 both layouts, with a tasting of each cheese: nothing may be cut or lie on anything else, the font
 must hold every letter and every button must be large enough for a finger.
 
-`cmd/screenshot` compares 32 screens in both layouts with their golden images. Plain
+`cmd/screenshot` compares 33 screens in both layouts with their golden images. Plain
 shapes stand in for the photographs.
 
 `tests/structural` runs the shared guards over this tree. The guards' own tests

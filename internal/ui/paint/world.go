@@ -24,6 +24,7 @@ const (
 	NextCountry                    //
 	FromCountry                    // the place of a cheese in the atlas
 	EveryCheese                    // of the country, not those of one mark
+	ToWorld                        // from a country
 )
 
 // The maps of a page: the one that moves and the whole world over it.
@@ -130,18 +131,35 @@ func (p *Painter) Country(h worded.Head, of application.CountryPage, page int) a
 	}
 	s.Spot(at.Near, OnMap, TheMap)
 	c := at.Cheeses
-	end := s.Label(of.Count, image.Pt(c.X, c.TitleY), c.Room, countPx, canvas.SansBold, canvas.Start)
-	s.Label(of.Where, image.Pt(c.X+c.Room, c.TitleY), c.X+c.Room-end, atlas.AxisPx, canvas.Sans, canvas.End)
+	s.Label(of.Count, image.Pt(c.X, c.TitleY), c.Room, countPx, canvas.SansBold, canvas.Start)
+	s.markKey(at.Key, of)
 	t := atlas.PlaceIn(len(of.Rows), len(at.Rows), page, 0)
 	for i, r := range of.Rows[t.From:t.To] {
 		s.fromCountry(at.Rows[i], r)
 	}
-	own := append(zooms(of.Closer, of.Wider), atlas.Button{Label: "Next country", Act: NextCountry})
+	own := zooms(of.Closer, true)
+	if !of.Wider { // beyond the widest map of a country lies the world (FR-047)
+		own[len(own)-1] = atlas.Button{Label: "World map", Act: ToWorld}
+	}
+	own = append(own, atlas.Button{Label: "Next country", Act: NextCountry})
 	if of.Every != "" {
 		own = append(own, atlas.Button{Label: of.Every, Act: EveryCheese})
 	}
 	s.Turning(t, own...)
 	return s.Finish(h)
+}
+
+// markKey says under a country's map what its numbers are, beside one as they are drawn
+// (FR-046).
+func (s *sheet) markKey(at atlas.Column, of application.CountryPage) {
+	const most, step, toWords = 3, 44, 70
+	if len(of.Marks) == 0 {
+		s.Para(of.Key, image.Pt(at.X, at.TitleY), at.Room, most, atlas.AxisPx, step)
+		return
+	}
+	const reach = application.MapMarkWide / 2
+	s.mark(image.Pt(at.X+reach, at.TitleY-screens.LabelDrop(atlas.AxisPx)), of.Marks[0].Number, reach, atlas.AxisPx)
+	s.Para(of.Key, image.Pt(at.X+toWords, at.TitleY), at.Room-toWords, most, atlas.AxisPx, step)
 }
 
 // mark draws the round of a mark with its number.

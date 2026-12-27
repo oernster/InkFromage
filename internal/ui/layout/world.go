@@ -14,8 +14,10 @@ type World struct {
 	Words      atlas.Column
 	Most       []image.Rectangle // the countries with the most cheeses, along the rows
 
-	// Near is a country's own map, Cheeses what stands over its list and Rows the list.
+	// Near is a country's own map, Key what its numbers are, under it; Cheeses is what stands
+	// over its list and Rows the list.
 	Near    image.Rectangle
+	Key     atlas.Column
 	Cheeses atlas.Column
 	Rows    []image.Rectangle
 
@@ -28,11 +30,13 @@ func (g *Geometry) world() {
 		apart            = 24 // between the columns of a list
 		titleDown, under = 44, 74
 		noteDown         = 40
+		keyDown          = 50 // from the map to the first line of the key
 	)
 	end := g.End()
 	w := World{Note: atlas.Column{X: atlas.Margin, Room: g.Room(), TitleY: g.Pager.Earlier.Min.Y + noteDown}}
 	var list image.Rectangle
 	across, rows := 2, 18
+	keyTall := 150 // the room of the key
 	countriesAcross, countriesDown := 4, 19
 	if g.Wide() {
 		const mostX, mostTop, mostAcross, mostDown, mostStep, mostTall = 1080, 1018, 3, 4, 356, 54
@@ -45,7 +49,7 @@ func (g *Geometry) world() {
 		w.Near = rect(atlas.Margin, atlas.PageTop, 1080, end-atlas.PageTop)
 		list = rect(1150, atlas.PageTop, 970, end-atlas.PageTop)
 	} else {
-		across, rows = 3, 12
+		across, rows, keyTall = 3, 12, 110
 		countriesAcross, countriesDown = 3, 25
 		w.Above = rect(atlas.Side, atlas.PageTop, atlas.SideRoom, 620)
 		w.Map = rect(atlas.Side, 790, atlas.SideRoom, 780)
@@ -55,6 +59,8 @@ func (g *Geometry) world() {
 		list = rect(atlas.Side, 1070, atlas.SideRoom, end-1070)
 		w.Note.X, w.Note.Room = atlas.Side, atlas.SideRoom
 	}
+	w.Near.Max.Y -= keyTall
+	w.Key = atlas.Column{X: w.Near.Min.X, Room: w.Near.Dx(), TitleY: w.Near.Max.Y + keyDown}
 	w.Cheeses = atlas.Column{X: list.Min.X, Room: list.Dx(), TitleY: list.Min.Y + titleDown}
 	list.Min.Y += under
 	w.Rows = listed(list, across, rows, apart)

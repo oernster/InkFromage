@@ -76,7 +76,8 @@ func TestEveryCountryFits(t *testing.T) {
 	})
 }
 
-// A button that leads nowhere closer or wider does not answer.
+// FR-047: a button that leads nowhere closer does not answer; at the widest the one to the world
+// stands in the place of the one for wider and every word fits.
 func TestTheMapStopsAtItsEnds(t *testing.T) {
 	over(t, func(r rig) {
 		_, room := rooms(r)
@@ -87,6 +88,25 @@ func TestTheMapStopsAtItsEnds(t *testing.T) {
 		for _, s := range r.p.Country(r.Head(), r.TheCountry(room), 0).Spots {
 			if s.Act == paint.ZoomMap && s.At > 0 {
 				r.Error("the closest map goes closer")
+			}
+		}
+		for _, c := range r.TheCountries() {
+			r.OpenCountry(c.At)
+			for r.TheCountry(room).Wider {
+				r.ZoomMap(-1, room)
+			}
+			drawn, worlds := r.p.Country(r.Head(), r.TheCountry(room), 0), 0
+			r.Fits(c.Name+" at its widest", drawn)
+			for _, s := range drawn.Spots {
+				if s.Act == paint.ToWorld {
+					worlds++
+				}
+				if s.Act == paint.ZoomMap && s.At < 0 {
+					r.Errorf("%s: the widest map goes wider", c.Name)
+				}
+			}
+			if worlds != 1 {
+				r.Errorf("%s: %d buttons lead to the world", c.Name, worlds)
 			}
 		}
 	})
