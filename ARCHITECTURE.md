@@ -47,7 +47,7 @@ internal/ui/
   shot                      one of each screen in both layouts
 cmd/inkfromage              the composition root
 cmd/packfromage             holds the data to its published sources; makes the photographs
-cmd/genicon                 the launcher icon, from assets/app-icon.png
+cmd/genicon                 the launcher icon, from assets/app-image.png
 cmd/screenshot              writes the screens as pictures; holds the golden images
 files.go                    the files built in from the repository's root
 appload/                    the AppLoad manifest
