@@ -4,6 +4,7 @@ import (
 	"slices"
 	"strings"
 
+	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/domain/letters"
 )
 
@@ -35,7 +36,7 @@ func (d *Desk) ThePick() PickPage {
 	for _, c := range of {
 		names = append(names, c.Name)
 	}
-	page := PickPage{Asks: "Which cheese stands beside " + allOf(names) + "?"}
+	page := PickPage{Asks: "Which cheese stands beside " + atlas.InARow(names) + "?"}
 	if at.Place < len(of) {
 		page.Asks = "Which cheese takes the place of " + names[at.Place] + "?"
 	}

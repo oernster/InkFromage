@@ -6,6 +6,8 @@ import (
 	"strings"
 	"unicode/utf8"
 
+	"remarkablepro-common/application/atlas"
+
 	"inkfromage/internal/domain/cheeses"
 )
 
@@ -52,13 +54,13 @@ func (d *Desk) cheeseOfTheDay() DayTile {
 	// By their IDs: a name mended in the data does not change the order of the days.
 	slices.SortFunc(of, func(p, q *cheeses.Cheese) int { return cmp.Compare(p.ID, q.ID) })
 	c := of[d.own.Today().Turn(len(of))]
-	under := allOf(d.landsOf(c))
+	under := atlas.InARow(d.landsOf(c))
 	if c.Milks != 0 {
 		var of []string
 		for _, m := range milksOf(c) {
 			of = append(of, m+"'s")
 		}
-		under += ", " + allOf(of) + " milk"
+		under += ", " + atlas.InARow(of) + " milk"
 	}
 	look, more := toldOfTheDay(c)
 	return DayTile{ID: c.ID, Name: c.Name, Under: under, Look: look, More: more, At: d.Cheeses.Place(c.ID)}

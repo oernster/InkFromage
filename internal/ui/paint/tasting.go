@@ -4,7 +4,6 @@ import (
 	"image"
 	"strconv"
 
-	"remarkablepro-common/application/notebook"
 	"remarkablepro-common/ui/atlas"
 	"remarkablepro-common/ui/canvas"
 	"remarkablepro-common/ui/writing"
@@ -22,41 +21,13 @@ const (
 	KeepTasting                        // once asked
 )
 
-// tastingPad draws the shared pad with a strip of the tasting's own over its paper.
-type tastingPad struct {
-	*writing.Painter
-	p  *Painter
-	of func() application.TastingPage
-	// strip is what of the strip answers a tap, as it was last drawn.
-	strip []writing.Spot
-	cut   []string
-}
-
 // Tasting draws the pad of the tasting that of answers, asked each time its strip is drawn.
 func (p *Painter) Tasting(of func() application.TastingPage) writing.Drawer {
-	return &tastingPad{Painter: writing.New(p.g.Tastings.Pad, p.fonts), p: p, of: of}
-}
-
-// Page and Part draw what the shared pad does, with the strip where that is on it.
-func (t *tastingPad) Page(n *notebook.Notebook, l writing.Look) writing.Drawn {
-	return t.stripped(t.Painter.Page(n, l), image.Rect(0, 0, t.p.g.Width, t.p.g.Height))
-}
-
-func (t *tastingPad) Part(frame *image.RGBA, n *notebook.Notebook, l writing.Look, part image.Rectangle) writing.Drawn {
-	return t.stripped(t.Painter.Part(frame, n, l, part), part)
-}
-
-func (t *tastingPad) stripped(d writing.Drawn, part image.Rectangle) writing.Drawn {
-	if part = part.Intersect(t.Geometry().Strip); !part.Empty() {
-		s := t.p.over(t.p.Over(d.Frame.SubImage(part).(*image.RGBA)))
-		t.p.tasting(s, t.of())
-		t.strip, t.cut = nil, s.Cut
-		for _, at := range s.Spots {
-			t.strip = append(t.strip, writing.Spot{Box: at.Box, Act: writing.Act(at.Act), At: at.At})
-		}
-	}
-	d.Spots, d.Cut = append(d.Spots, t.strip...), append(d.Cut, t.cut...)
-	return d
+	return atlas.Stripped(writing.New(p.g.Tastings.Pad, p.fonts), func(part *image.RGBA) *atlas.Sheet {
+		s := p.over(p.Over(part))
+		p.tasting(s, of())
+		return s.Sheet
+	})
 }
 
 // tasting draws the photograph, the name, the date with its arrows and the rating, else the question

@@ -8,6 +8,7 @@ import (
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/application/notebook"
 	"remarkablepro-common/domain/ink"
+	"remarkablepro-common/domain/text"
 
 	"inkfromage/internal/domain/tastings"
 )
@@ -108,7 +109,7 @@ func (d *Desk) DropTasting() (note string, dropped bool) {
 // TasteOther records a tasting of a cheese that is not in the atlas and shows it (FR-081). Its
 // name may be left out.
 func (d *Desk) TasteOther(name string) (note string) {
-	return d.taste(tastings.Tasting{Name: capital(strings.TrimSpace(name))})
+	return d.taste(tastings.Tasting{Name: text.Capital(strings.TrimSpace(name))})
 }
 
 // FindCheese lists the atlas's cheeses with a name's word starting with what was typed; with

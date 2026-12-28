@@ -4,6 +4,7 @@ import (
 	"strings"
 
 	"remarkablepro-common/application/credits"
+	"remarkablepro-common/domain/text"
 
 	"inkfromage/internal/domain/microbes"
 )
@@ -111,7 +112,7 @@ type MicrobePage struct {
 func (d *Desk) TheMicrobe() MicrobePage {
 	m := d.microbe()
 	page := MicrobePage{
-		MicrobeLook: lookOf(m), Role: capital(m.Role), Group: "Group: " + m.Group.String(),
+		MicrobeLook: lookOf(m), Role: text.Capital(m.Role), Group: "Group: " + m.Group.String(),
 		More: "More " + strings.ToLower(m.Group.String()), Read: m.Article != "",
 	}
 	if m.Picture != nil {

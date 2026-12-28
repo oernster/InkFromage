@@ -6,12 +6,6 @@ import (
 	"remarkablepro-common/ui/atlas"
 )
 
-// Tile is a subject's on the front page, with a line under its name.
-type Tile struct {
-	atlas.Tile
-	UnderY int
-}
-
 // Day is the cheese of the day: its photograph, with what is told of it beside that or under
 // it. Told is where its sentences go.
 type Day struct {
@@ -23,29 +17,10 @@ type Day struct {
 	Told                 atlas.Passage
 }
 
-func (g *Geometry) front() {
-	const (
-		top, apart         = 152, 24
-		aside, over, words = 20, 18, 134 // what is round a drawing; words is under it
-		nameUp, underUp    = 68, 22
-		across, down       = 2, 3 // how many tiles stand along each side
-		wideX, wideTall    = 704, 1290
-		tallTop, tallTall  = 736, 1244
-	)
-	g.day(top, wideTall)
-	area := rect(wideX, top, g.Width-atlas.Margin-wideX, wideTall)
-	if !g.Wide() {
-		area = rect(atlas.Side, tallTop, atlas.SideRoom, tallTall)
-	}
-	for _, t := range atlas.Tiles(atlas.Grid(area, across, down, apart), aside, words, nameUp) {
-		t.Art.Min.Y = t.Box.Min.Y + over
-		g.Front = append(g.Front, Tile{Tile: t, UnderY: t.Box.Max.Y - underUp})
-	}
-}
-
 // day places the cheese of the day: over its words where the page is wide, beside them where
 // it is tall.
-func (g *Geometry) day(top, tall int) {
+func (g *Geometry) day() {
+	const top, tall = atlas.FrontDay, atlas.FrontTall
 	const edge, foot = 20, 16 // what is round the photograph; what is under the last line
 	column := func(x, room, y int) atlas.Column { return atlas.Column{X: x, Room: room, TitleY: top + y} }
 	if g.Wide() {

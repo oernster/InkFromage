@@ -33,7 +33,7 @@ func over(t *testing.T, test func(rig)) { parted(t, 1, func(r rig, _ int) { test
 func parted(t *testing.T, parts int, test func(r rig, part int)) {
 	atlaskit.Over(t, parts, func(f atlaskit.Fit, l surface.Layout, part int) {
 		d := application.Open(testkit.Sources(), testkit.NewOwn().Kept(), shots.Nowhere[application.Page]{}, &shots.Notebooks{}, &commonkit.Log{})
-		test(rig{f, d, paint.New(layout.For(l), f.Fonts, screens.About{Title: "InkFromage"}).Showing(atlas.Pictures{Read: testkit.Picture, Log: &commonkit.Log{}})}, part)
+		test(rig{f, d, paint.New(layout.For(l), f.Fonts, screens.About{Title: "InkFromage"}).Showing(atlas.Pictures{Read: commonkit.Picture, Log: &commonkit.Log{}})}, part)
 	})
 }
 

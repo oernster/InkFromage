@@ -8,6 +8,7 @@ import (
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/application/journal"
 	"remarkablepro-common/domain/ink"
+	"remarkablepro-common/domain/text"
 
 	"inkfromage/internal/domain/tastings"
 )
@@ -161,7 +162,7 @@ func (d *Desk) called(t tastings.Tasting) string {
 		return c.Name
 	}
 	if t.Cheese != "" {
-		return capital(strings.ReplaceAll(t.Cheese, "-", " "))
+		return text.Capital(strings.ReplaceAll(t.Cheese, "-", " "))
 	}
 	if t.Name != "" {
 		return t.Name

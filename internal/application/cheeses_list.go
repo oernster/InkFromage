@@ -5,6 +5,8 @@ import (
 	"slices"
 	"strings"
 
+	"remarkablepro-common/application/atlas"
+
 	"inkfromage/internal/domain/cheeses"
 )
 
@@ -125,7 +127,7 @@ func (d *Desk) inWords(c Choice) string {
 	var parts []string
 	for _, p := range [][]string{milks, textures, lands, names, own} {
 		if len(p) > 0 {
-			parts = append(parts, anyOf(p))
+			parts = append(parts, atlas.OneOf(p))
 		}
 	}
 	return strings.Join(parts, "; ")
@@ -144,14 +146,14 @@ type CheeseCard struct {
 
 func (d *Desk) card(at int) CheeseCard {
 	c := &d.Cheeses.All()[at]
-	lands, milks := d.landsOf(c), allOf(milksOf(c))
-	return CheeseCard{At: at, ID: c.ID, Held: c.Picture != nil, Name: c.Name, Under: [3]string{commas(allOf(lands), milks), commas(shortly(lands), milks), shortly(lands)}}
+	lands, milks := d.landsOf(c), atlas.InARow(milksOf(c))
+	return CheeseCard{At: at, ID: c.ID, Held: c.Picture != nil, Name: c.Name, Under: [3]string{commas(atlas.InARow(lands), milks), commas(shortly(lands), milks), shortly(lands)}}
 }
 
 // shortly is the first of some countries with how many more there are.
 func shortly(lands []string) string {
 	if len(lands) < 2 {
-		return allOf(lands)
+		return atlas.InARow(lands)
 	}
 	return fmt.Sprintf("%s and %d more", lands[0], len(lands)-1)
 }
@@ -206,5 +208,5 @@ func (u untold) said() string {
 	if len(parts) == 0 {
 		return ""
 	}
-	return " Left out: " + allOf(parts) + "."
+	return " Left out: " + atlas.InARow(parts) + "."
 }

@@ -8,6 +8,7 @@ import (
 
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/domain/letters"
+	"remarkablepro-common/domain/text"
 
 	"inkfromage/internal/domain/cheeses"
 )
@@ -42,7 +43,7 @@ var kindWords = [cheeses.Kinds]string{
 func (d *Desk) TheCheese() CheesePage {
 	c := d.cheese()
 	page := CheesePage{
-		ID: c.ID, Held: c.Picture != nil, Name: c.Name, Lands: cmp.Or(allOf(d.landsOf(c)), "Country "+NotKnown), Region: c.Region,
+		ID: c.ID, Held: c.Picture != nil, Name: c.Name, Lands: cmp.Or(atlas.InARow(d.landsOf(c)), "Country "+NotKnown), Region: c.Region,
 		Kind: kindWords[c.Kind], Wanted: d.Wanted(c.ID), Words: wordsOf(c),
 	}
 	if c.Picture != nil {
@@ -80,7 +81,7 @@ const allThere = "see all its figures"
 // said is a row of what Wikipedia's box says.
 func said(label, note, words string) atlas.Row {
 	const most = 44 // letters that have room under a name; more stand among all its figures
-	row := atlas.Row{Label: label, Note: note, Value: cmp.Or(capital(words), NotKnown)}
+	row := atlas.Row{Label: label, Note: note, Value: cmp.Or(text.Capital(words), NotKnown)}
 	if row.Short = row.Value; utf8.RuneCountInString(row.Value) > most {
 		row.Value, row.Short = allThere, allThere
 	}
@@ -91,7 +92,7 @@ func said(label, note, words string) atlas.Row {
 // whose names those are that are not the cheese's own.
 func figuresOf(c *cheeses.Cheese) (rows []atlas.Row, told string) {
 	rows = []atlas.Row{
-		atlas.Plain("Milk", cmp.Or(capital(allOf(milksOf(c))), NotKnown)),
+		atlas.Plain("Milk", cmp.Or(text.Capital(atlas.InARow(milksOf(c))), NotKnown)),
 		said("Pasteurised", "", c.Said[cheeses.SaidPasteurised]),
 		said("Texture", "", c.Said[cheeses.SaidTexture]),
 	}
@@ -118,7 +119,7 @@ func (k *kinds) add(name, field string) {
 func (k *kinds) said() string {
 	var out []string
 	for i, name := range k.names {
-		out = append(out, capital(allOf(strings.Split(k.fields[i], ", ")))+": as its kind "+name+" has it.")
+		out = append(out, text.Capital(atlas.InARow(strings.Split(k.fields[i], ", ")))+": as its kind "+name+" has it.")
 	}
 	return strings.Join(out, " ")
 }

@@ -8,6 +8,7 @@ import (
 	"time"
 
 	"remarkablepro-common/application/atlas"
+	"remarkablepro-common/domain/text"
 
 	"inkfromage/internal/domain/cheeses"
 )
@@ -32,7 +33,7 @@ func (d *Desk) TheCheeseFigures() CheeseSheet {
 	}
 	page.add("Wikipedia gives", d.boxRows(c))
 	if c.MilkFrom == cheeses.FromWikidata {
-		page.add("Wikidata gives", []atlas.Row{atlas.Plain("Milk", capital(allOf(milksOf(c))))})
+		page.add("Wikidata gives", []atlas.Row{atlas.Plain("Milk", text.Capital(atlas.InARow(milksOf(c))))})
 	}
 	page.add("Protected names", protectedRows(c))
 	return page
@@ -63,7 +64,7 @@ func officialRows(p cheeses.Protected) (rows []atlas.Row) {
 	for _, f := range p.Figures {
 		head := every
 		if f.Of != "" {
-			head = atlas.Row{Label: capital(f.Of), Head: true}
+			head = atlas.Row{Label: text.Capital(f.Of), Head: true}
 		} else if f.Part || times[f.Field] > 1 {
 			head = atlas.Row{Note: "“" + strings.TrimRight(f.Phrase, " ,;") + "”", Head: true}
 		}
@@ -101,13 +102,13 @@ func (d *Desk) boxRows(c *cheeses.Cheese) (rows []atlas.Row) {
 			rows = append(rows, atlas.Row{Label: label, Note: note, Value: value, Short: value})
 		}
 	}
-	add("Country", "", allOf(d.landsOf(c)))
+	add("Country", "", atlas.InARow(d.landsOf(c)))
 	for _, b := range boxed {
 		note := ""
 		if b.of == cheeses.SaidFat {
 			note = shareOf(c.Said[b.of])
 		}
-		add(b.label, note, capital(c.Said[b.of]))
+		add(b.label, note, text.Capital(c.Said[b.of]))
 	}
 	add("Its own name", "", c.Native)
 	add("Article", "", fmt.Sprintf("%s, revision %d", c.Article, c.Revision))

@@ -6,6 +6,8 @@ import (
 	"strings"
 	"unicode"
 
+	"remarkablepro-common/domain/text"
+
 	"inkfromage/internal/domain/making"
 	"inkfromage/internal/domain/microbes"
 )
@@ -79,7 +81,7 @@ func uncapital(s string) string {
 }
 
 // rowOf is what a value in a row stands beside.
-func rowOf(label string) string { return capital(inWords.Replace(label)) }
+func rowOf(label string) string { return text.Capital(inWords.Replace(label)) }
 
 // named is what a graph is of and what each of its lines is called there: what the names have
 // in common is said once, over them.

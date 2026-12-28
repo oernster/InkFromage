@@ -6,6 +6,8 @@ import (
 	"slices"
 	"strings"
 
+	"remarkablepro-common/application/atlas"
+
 	"inkfromage/internal/domain/cheeses"
 )
 
@@ -142,7 +144,7 @@ func notRanked(none, mostAlone int) string {
 	if len(of) == 0 {
 		return ""
 	}
-	return "Not shown: " + allOf(of) + "."
+	return "Not shown: " + atlas.InARow(of) + "."
 }
 
 // StartRanked shows the ranking by the figure it was last by with the most first.

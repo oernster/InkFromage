@@ -5,7 +5,6 @@ package packed
 
 import (
 	"embed"
-	"encoding/json"
 	"errors"
 	"fmt"
 	"image"
@@ -13,6 +12,7 @@ import (
 	"path"
 
 	"remarkablepro-common/domain/countries"
+	"remarkablepro-common/infrastructure/packing"
 	"remarkablepro-common/infrastructure/photographs"
 
 	"inkfromage/internal/domain/cheeses"
@@ -74,22 +74,11 @@ func Read(in fs.FS) (All, error) {
 		Tables  []foods.Table
 		Entries []foods.Entry
 	}
-	if err := errors.Join(read(in, CheesesFile, &cs), read(in, PlacesFile, &ls), read(in, MakingFile, &ss), read(in, MicrobesFile, &bs), read(in, PastFile, &ms), read(in, FoodsFile, &fs)); err != nil {
+	if err := errors.Join(packing.List(in, CheesesFile, &cs, ErrData), packing.List(in, PlacesFile, &ls, ErrData), packing.List(in, MakingFile, &ss, ErrData), packing.List(in, MicrobesFile, &bs, ErrData), packing.List(in, PastFile, &ms, ErrData), packing.List(in, FoodsFile, &fs, ErrData)); err != nil {
 		return All{}, err
 	}
 	all := All{Cheeses: cheeses.New(cs), Places: places.New(ls), Path: making.New(ss), Microbes: microbes.New(bs), Past: past.New(ms), Foods: foods.New(fs.Tables, fs.Entries)}
 	return all, all.check()
-}
-
-func read(in fs.FS, name string, into any) error {
-	raw, err := fs.ReadFile(in, name)
-	if err != nil {
-		return fmt.Errorf("%w: %v", ErrData, err)
-	}
-	if err := json.Unmarshal(raw, into); err != nil {
-		return fmt.Errorf("%w: %s: %v", ErrData, name, err)
-	}
-	return nil
 }
 
 // check finds what names a thing that is not there.

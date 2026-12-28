@@ -16,7 +16,7 @@ func rect(x, y, w, h int) image.Rectangle { return screens.Rect(x, y, w, h) }
 type Geometry struct {
 	atlas.Geometry
 
-	Front    []Tile
+	Front    []atlas.FrontTile
 	Day      Day
 	Cheeses  Cheeses
 	Compare  Compare
@@ -46,7 +46,8 @@ func For(l surface.Layout) Geometry {
 
 func of(l surface.Layout) Geometry {
 	g := Geometry{Geometry: atlas.For(l)}
-	g.front()
+	g.day()
+	g.Front = g.SixBeside()
 	g.cheeses()
 	g.compare()
 	g.ranked()

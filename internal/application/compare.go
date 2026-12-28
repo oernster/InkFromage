@@ -7,6 +7,7 @@ import (
 
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/domain/letters"
+	"remarkablepro-common/domain/text"
 
 	"inkfromage/internal/domain/cheeses"
 )
@@ -86,9 +87,9 @@ var comparedRows = []struct {
 	name string
 	told func(*Desk, *cheeses.Cheese) (text, by string)
 }{
-	{"Country", func(d *Desk, c *cheeses.Cheese) (string, string) { return twice(allOf(d.landsOf(c))) }},
+	{"Country", func(d *Desk, c *cheeses.Cheese) (string, string) { return twice(atlas.InARow(d.landsOf(c))) }},
 	{"Milk", func(_ *Desk, c *cheeses.Cheese) (string, string) {
-		return twice(capital(allOf(milksOf(c))))
+		return twice(text.Capital(atlas.InARow(milksOf(c))))
 	}},
 	{"Pasteurised", fromBox(cheeses.SaidPasteurised)},
 	{"Texture", fromBox(cheeses.SaidTexture)},
@@ -102,7 +103,7 @@ var comparedRows = []struct {
 
 // fromBox is what Wikipedia's box says.
 func fromBox(s cheeses.Said) func(*Desk, *cheeses.Cheese) (string, string) {
-	return func(_ *Desk, c *cheeses.Cheese) (string, string) { return twice(capital(c.Said[s])) }
+	return func(_ *Desk, c *cheeses.Cheese) (string, string) { return twice(text.Capital(c.Said[s])) }
 }
 
 // figure is the official figure, else Wikipedia's marked as such (FR-027).
@@ -269,7 +270,7 @@ func (d *Desk) aroundCompared() (Around, bool) {
 		for _, c := range d.compared(at) {
 			names = append(names, c.Name)
 		}
-		return Around{"Side by side", comparedFrom, "Side by side: " + allOf(names)}, true
+		return Around{"Side by side", comparedFrom, "Side by side: " + atlas.InARow(names)}, true
 	case PickCheese:
 		return Around{"Choose a cheese", "Names: " + wiki + ".", "Choose a cheese to compare"}, true
 	case RankedCheeses:

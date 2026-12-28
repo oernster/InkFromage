@@ -5,8 +5,6 @@ import (
 	"errors"
 	"fmt"
 	"maps"
-	"os"
-	"path/filepath"
 	"slices"
 
 	"remarkablepro-common/infrastructure/pinned"
@@ -17,51 +15,16 @@ import (
 	"inkfromage/internal/infrastructure/sources"
 )
 
-const (
-	readable = 0o644
-	// megabyte is a million bytes.
-	megabyte = 1e6
-)
-
 // articles holds every sentence of Wikipedia to its article's revision (FR-011).
 func (p packer) articles(ctx context.Context) (string, error) {
 	of, _ := sources.Passages(p.all)
-	if err := shared.Check(ctx, p.wiki, of); err != nil {
-		return "", err
-	}
-	return fmt.Sprintf("%d sentences stand in their articles as they were read", shared.Sentences(of)), nil
+	return p.Articles(ctx, of)
 }
 
 // papers holds every sentence of a paper to it (FR-011).
 func (p packer) papers(ctx context.Context) (string, error) {
 	_, of := sources.Passages(p.all)
-	n := 0
-	var faults error
-	for _, key := range slices.Sorted(maps.Keys(of)) {
-		plain, err := p.paper(ctx, of[key].From.Address)
-		if err != nil {
-			faults = errors.Join(faults, fmt.Errorf("%s: %w", key, err))
-			continue
-		}
-		for _, s := range of[key].Sentences {
-			if n++; !shared.Stands(plain, s) {
-				faults = errors.Join(faults, fmt.Errorf("%s: %w: %q", key, shared.ErrSource, s))
-			}
-		}
-	}
-	return fmt.Sprintf("%d sentences stand in their papers", n), faults
-}
-
-func (p packer) paper(ctx context.Context, address string) (string, error) {
-	link, err := sources.Paper(address)
-	if err != nil {
-		return "", err
-	}
-	body, err := p.from.Bytes(ctx, link)
-	if err != nil {
-		return "", err
-	}
-	return shared.Plain(body)
+	return p.Pages(ctx, of, shared.Reading{At: sources.Paper})
 }
 
 // documents holds every phrase of an official document to the version named (FR-026).
@@ -71,7 +34,7 @@ func (p packer) documents(ctx context.Context) (string, error) {
 	of := sources.Documents(p.all)
 	for _, sum := range slices.Sorted(maps.Keys(of)) {
 		d := of[sum]
-		body, err := p.from.Bytes(ctx, sources.Published(d.Address))
+		body, err := p.From.Bytes(ctx, sources.Published(d.Address))
 		if err == nil {
 			err = pinned.Check(d.Address, d.Sum, body)
 		}
@@ -97,16 +60,10 @@ func (p packer) documents(ctx context.Context) (string, error) {
 // photographs makes the two pictures of each cheese and microbe that has one and takes away
 // those of nothing (FR-020, FR-021, FR-060).
 func (p packer) photographs(ctx context.Context) (string, error) {
-	shots := sources.Shots(p.all)
-	size, err := shared.Shoot(ctx, p.from, originals, canvas.Whole, filepath.Join(p.folder, packed.Photographs), sources.Pictures(shots))
-	if err != nil {
-		return "", err
-	}
-	return fmt.Sprintf("%d photographs made, %.1f MB", len(shots), float64(size)/megabyte), nil
+	return p.Photographs(ctx, canvas.Whole, packed.Photographs, sources.Pictures(sources.Shots(p.all)))
 }
 
 // writeCredits writes who made what (FR-004).
 func (p packer) writeCredits(context.Context) (string, error) {
-	text := sources.Credits(p.all)
-	return fmt.Sprintf("%s written, %d bytes", p.credits, len(text)), os.WriteFile(p.credits, []byte(text), readable)
+	return p.WriteCredits(sources.Credits(p.all))
 }

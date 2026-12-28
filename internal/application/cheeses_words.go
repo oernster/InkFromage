@@ -8,28 +8,6 @@ import (
 	"inkfromage/internal/domain/cheeses"
 )
 
-// allOf are words in one: "a, b and c". anyOf has or for and.
-func allOf(words []string) string { return strungWith(words, " and ") }
-func anyOf(words []string) string { return strungWith(words, " or ") }
-
-func strungWith(words []string, last string) string {
-	n := len(words) - 1
-	if n < 1 {
-		return strings.Join(words, "")
-	}
-	return strings.Join(words[:n], ", ") + last + words[n]
-}
-
-// capital is words with a capital first; lower with a small letter,
-// of words that are not empty.
-func capital(words string) string {
-	r, n := utf8.DecodeRuneInString(words)
-	if n == 0 {
-		return ""
-	}
-	return string(unicode.ToTitle(r)) + words[n:]
-}
-
 func lower(words string) string {
 	r, n := utf8.DecodeRuneInString(words)
 	return string(unicode.ToLower(r)) + words[n:]

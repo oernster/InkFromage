@@ -50,7 +50,7 @@ func tasting(t *testing.T, own func() *testkit.Own, test func(rig)) {
 		log := &commonkit.Log{}
 		d := application.Open(testkit.Sources(), own().Kept(), shots.Nowhere[application.Page]{}, &shots.Notebooks{}, log)
 		d.Show(application.Tastings)
-		test(rig{f, d, paint.New(layout.For(l), f.Fonts, screens.About{Title: "InkFromage"}).Showing(atlas.Pictures{Read: testkit.Picture, Log: log})})
+		test(rig{f, d, paint.New(layout.For(l), f.Fonts, screens.About{Title: "InkFromage"}).Showing(atlas.Pictures{Read: commonkit.Picture, Log: log})})
 	})
 }
 
