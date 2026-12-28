@@ -1,24 +1,23 @@
 # InkFromage
 
-![The front page in landscape: the cheese of the day beside the ways into the app](cmd/screenshot/testdata/inkfromage-front-landscape.png)
+![The front page in landscape: the cheese of the day beside the ways into the app](docs/inkfromage-front-landscape.png)
 
 *The app's own screens, drawn by `cmd/screenshot`. Held the other way round, the
-tablet shows the [portrait page](cmd/screenshot/testdata/inkfromage-front-portrait.png).
-The others are [a page of the cheeses](cmd/screenshot/testdata/inkfromage-cheeses-landscape.png),
+tablet shows the [portrait page](docs/inkfromage-front-portrait.png).
+The others are [a page of the cheeses](docs/inkfromage-cheeses-landscape.png),
 [a cheese's official figures](cmd/screenshot/testdata/inkfromage-cheese-figures-landscape.png),
-[three side by side](cmd/screenshot/testdata/inkfromage-compare-landscape.png),
-[the longest aged first](cmd/screenshot/testdata/inkfromage-ranked-landscape.png),
+[three side by side](docs/inkfromage-compare-landscape.png),
+[the longest aged first](docs/inkfromage-ranked-landscape.png),
 [the atlas](cmd/screenshot/testdata/inkfromage-world-landscape.png),
 [one country](cmd/screenshot/testdata/inkfromage-country-landscape.png),
 [the steps](cmd/screenshot/testdata/inkfromage-steps-landscape.png),
 [one step with its measurements](cmd/screenshot/testdata/inkfromage-step-landscape.png),
 [the history](cmd/screenshot/testdata/inkfromage-history-landscape.png),
-[a legend, marked as one](cmd/screenshot/testdata/inkfromage-moment-legend-landscape.png),
-[a microbe](cmd/screenshot/testdata/inkfromage-microbe-landscape.png),
+[a legend, marked as one](docs/inkfromage-moment-legend-landscape.png),
+[a microbe](docs/inkfromage-microbe-landscape.png),
 [what is in a cheese](cmd/screenshot/testdata/inkfromage-inside-landscape.png),
 [the passport](cmd/screenshot/testdata/inkfromage-passport-landscape.png) and
-[a tasting by hand](cmd/screenshot/testdata/inkfromage-tasting-landscape.png). Grey boxes in them
-stand where the app shows photographs.*
+[a tasting by hand](docs/inkfromage-tasting-landscape.png).*
 
 Explore the world of cheese on the reMarkable Paper Pro.
 Its words, figures and photographs are built in, so it needs no network.
