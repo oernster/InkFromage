@@ -72,13 +72,7 @@ Out of scope (decided, not deferred):
 - InkGem: REQUIREMENTS.md, the nearest app in shape
 - WildFolio: REQUIREMENTS.md (notebook), InkEpoch: REQUIREMENTS.md (maps)
 - InkBoard: REQUIREMENTS.md, FR-030 and FR-043 (turning), NFR-COLOUR-002 (colours)
-- The mock-ups at the root, one per layout (`LAYOUT` and `PORTRAIT`): `-FRONT`, `-CHEESES`,
-  `-CHOOSE`, `-CHEESE`, `-CHEESE-FIGURES`, `-COMPARE`, `-RANKED`, `-WORLD`, `-COUNTRY`, `-STEPS`,
-  `-STEP`, `-MICROBES`, `-MICROBE`, `-HISTORY`, `-MOMENT`, `-TASTINGS`, `-TASTING`; for 1.1.0
-  `-CHEESE-MORE`, `-IN-IT`, `-IN-IT-ONE`, `-IN-RANKED`, `-STEP-RANGES`, `-STEP-AGES`, `-PASSPORT`,
-  `-PASSPORT-EMPTY`, `-COPY` and `-TASTINGS-MORE`; each ends `-MOCKUP.svg`. They say Rank and Ranked
-  where the app says Sort and Sorted: a rank reads as a judgement of quality (FR-033). `-COUNTRY` lacks the key and the way back that
-  the app has (FR-046, FR-047)
+- The approved screens, one per layout: the golden images in `cmd/screenshot/testdata`
 
 ## 2. Overall description
 
