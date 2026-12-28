@@ -29,7 +29,7 @@ Won't this time:
 
 - Newer data by download: newer data comes with a new version of the app.
 - Reading tastings back in from a file.
-- Links to WildFolio or InkEpoch: neither has to be there.
+- Links to InkEpoch or WildFolio: neither has to be there.
 
 Out of scope (decided, not deferred):
 
@@ -78,8 +78,8 @@ Out of scope (decided, not deferred):
 
 ### 2.1 Product perspective
 
-A ninth AppLoad application beside InkBoard, Inkquirer, CurioVault, InkEpoch, WildFolio,
-InkCosmos, InkMatter and InkGem, sharing their code through the `reMarkablePro-common` module.
+A ninth AppLoad application beside CurioVault, InkBoard, InkCosmos, InkEpoch, InkGem,
+InkMatter, Inkquirer and WildFolio, sharing their code through the `reMarkablePro-common` module.
 
 ### 2.2 User classes
 
