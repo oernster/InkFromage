@@ -9,7 +9,7 @@ import (
 	"inkfromage/internal/domain/tastings"
 )
 
-// FR-084: what is recorded is there after a restart; a folder with nothing in it has none.
+// FR-034, FR-082: what is recorded is there after a restart; a folder with nothing in it has none.
 func TestWhatIsRecordedIsKept(t *testing.T) {
 	t.Parallel()
 	in := t.TempDir()

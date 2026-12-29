@@ -195,7 +195,7 @@ func TestWhatSharesAGraph(t *testing.T) {
 	}
 }
 
-// FR-008: the chart showing is kept; one not held, a step not held and a view there is not are
+// FR-006: the chart showing is kept; one not held, a step not held and a view there is not are
 // mended.
 func TestWhereTheReaderIs(t *testing.T) {
 	t.Parallel()

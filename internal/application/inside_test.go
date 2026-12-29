@@ -171,7 +171,7 @@ func TestOneTableAlone(t *testing.T) {
 	same(t, "none by fat", len(d.TheRankedInside().Rows), 0)
 }
 
-// FR-008, FR-009: a page kept from before that has what is no longer held shows what is.
+// FR-006: a page kept from before that has what is no longer held shows what is.
 func TestKeptPagesOfFoods(t *testing.T) {
 	t.Parallel()
 	kept := func(at CheesesAt) CheesesAt {

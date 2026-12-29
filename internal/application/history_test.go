@@ -110,7 +110,7 @@ func TestALegend(t *testing.T) {
 	}
 }
 
-// FR-005, FR-006, FR-015: the arrows go round the part chosen, a moment is found by its name
+// FR-006, FR-014: the arrows go round the part chosen, a moment is found by its name
 // and is called by it.
 func TestAroundTheHistory(t *testing.T) {
 	t.Parallel()
@@ -134,7 +134,7 @@ func TestAroundTheHistory(t *testing.T) {
 	same(t, "back on the list", d.Head().Title, "History")
 }
 
-// FR-009: a page kept from another version that is not there opens the list of all.
+// FR-006: a page kept from another version that is not there opens the list of all.
 func TestAMomentThatIsGone(t *testing.T) {
 	t.Parallel()
 	for _, at := range []HistoryAt{{View: OneMoment, Moment: "gone"}, {View: 99, Moment: "parmesan", Part: "Atlantis"}, {View: -1}} {

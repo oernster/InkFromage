@@ -100,7 +100,7 @@ func TestAMicrobesPicture(t *testing.T) {
 	}
 }
 
-// FR-004 to FR-006, FR-015: the arrows go round, a microbe is found by an older name, is called
+// FR-004 to FR-006, FR-014: the arrows go round, a microbe is found by an older name, is called
 // by its own among the notes and bookmarks and its sources stand behind the figures.
 func TestAroundTheMicrobes(t *testing.T) {
 	t.Parallel()
@@ -129,7 +129,7 @@ func TestAroundTheMicrobes(t *testing.T) {
 	same(t, "back on the list", d.Head().Title, "Microbes")
 }
 
-// FR-009: a page kept from another version that is not there opens the list.
+// FR-006: a page kept from another version that is not there opens the list.
 func TestAMicrobeThatIsGone(t *testing.T) {
 	t.Parallel()
 	for _, at := range []MicrobesAt{{View: OneMicrobe, Microbe: "gone"}, {View: 99, Microbe: "hafnia-alvei"}, {View: -1}} {

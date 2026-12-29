@@ -648,17 +648,17 @@ with `cmd` or `tests`; the golden images are those of `cmd/screenshot`:
 | FR-002 | `cmd/screenshot`: `TestTheScreensMatchTheirGoldens`; `application`: `TestEachSubjectsPage`, `TestAMomentOfAnotherSort`, `TestTheTastingsAreYours` |
 | FR-003 | `cmd/screenshot`: `TestTheScreensMatchTheirGoldens`; `application`: `TestEachSubjectsPage`, `TestAChartCreditedInItsNote`, `TestWhatStandsBehindTheSteps`; `domain/cited` of the shared module: `TestSources` |
 | FR-004 | `cmd/packfromage`: `TestAGoodListPasses`, `TestTheFontsHaveEveryLetter`; `application`: `TestEveryCheese`, `TestAboutTheseFigures`, `TestWhatStandsBehindTheSteps`, `TestAroundTheMicrobes`, `TestTheTastingsAreYours`; `infrastructure/packed`: `TestTheListsAreClean`; `infrastructure/sources`: `TestTheCreditsNameEverySource` |
-| FR-005 | `application`: `TestEveryCheese`, `TestHowNamesAreProtected`, `TestAroundTheHistory`, `TestAStepOfAnotherShape`, `TestAroundTheMicrobes`; `domain/cheeses`: `TestHowAFigureIsTold`; `tests/fit`: `TestEveryCheeseFits` |
-| FR-006 | `application`: `TestNamesAndNotes`, `TestKeepingThem`, `TestBookmarks`, `TestAroundTheHistory`, `TestAroundTheMicrobes`, `TestAKeptMapIsMended`; `ui/app`: `TestBookmarks` |
+| FR-005 | `application`: `TestEveryCheese`, `TestHowNamesAreProtected`, `TestAStepOfAnotherShape`, `TestAroundTheMicrobes`; `domain/cheeses`: `TestHowAFigureIsTold`; `tests/fit`: `TestEveryCheeseFits` |
+| FR-006 | `application`: `TestAKeptMapIsMended`, `TestAMicrobeThatIsGone`, `TestAMomentThatIsGone`, `TestAroundTheHistory`, `TestAroundTheMicrobes`, `TestBookmarks`, `TestKeepingThem`, `TestNamesAndNotes`, `TestWhereTheReaderIs`; `ui/app`: `TestBookmarks` |
 | FR-007 | `application`: `TestABookmarkThatCannotBeSaved`; `ui/app`: `TestBookmarks` |
-| FR-008 | `application`: `TestWhereTheReaderIs`; `ui/app`: `TestTheCheesesOpen`, `TestTheCheesesAreChosen`, `TestOnACheese`, `TestSideBySide`, `TestTheHistoryOpen`, `TestThePathOpensItsSteps`, `TestTheMicrobesOpen`, `TestTheTastingsOpen`, `TestTheWorldOpen`; `tests/fit`: `TestTastingsFit` |
-| FR-009 | `application`: `TestTheChoicesStay`, `TestOpensOnTheFrontPage`, `TestAMomentThatIsGone`, `TestAMicrobeThatIsGone`; `ui/app`: `TestBookmarks` |
+| FR-008 | `ui/app`: `TestTheCheesesOpen`, `TestTheCheesesAreChosen`, `TestOnACheese`, `TestSideBySide`, `TestTheHistoryOpen`, `TestThePathOpensItsSteps`, `TestTheMicrobesOpen`, `TestTheTastingsOpen`, `TestTheWorldOpen`; `tests/fit`: `TestTastingsFit` |
+| FR-009 | `application`: `TestTheChoicesStay`, `TestOpensOnTheFrontPage`; `ui/app`: `TestBookmarks` |
 | FR-010 | `ui/app`: `TestTheMenu`; `tests/fit`: `TestAboutEndsAboveBack` |
 | FR-011 | `cmd/packfromage`: `TestAGoodListPasses`, `TestTheFontsHaveEveryLetter`; `infrastructure/packed`: `TestTheListsAreClean`, `TestTheStepsStandAlone`; `infrastructure/sources`: `TestEverythingBuiltInIsChecked`; the same of the shared module: `TestASentenceIsHeldToItsRevision` |
 | FR-012 | `application`: `TestPagesWithNoArticle`; `ui/app`: `TestOnACheese` |
 | FR-013 | `ui/app`: `TestOnACheese` |
-| FR-014 | `application`: `TestFindingACheese`, `TestFindingAStep`, `TestFindingACountry`; `ui/app`: `TestFinding` |
-| FR-015 | `application`: `TestNothingFound`, `TestAroundTheHistory`, `TestAroundTheMicrobes`; `ui/app`: `TestFinding` |
+| FR-014 | `application`: `TestAroundTheHistory`, `TestAroundTheMicrobes`, `TestFindingACheese`, `TestFindingACountry`, `TestFindingAStep`; `ui/app`: `TestFinding` |
+| FR-015 | `application`: `TestNothingFound`; `ui/app`: `TestFinding` |
 | FR-016 | `application`: `TestNamesAndNotes`, `TestFindingAStep` |
 | FR-017 | the golden images |
 | FR-018 | the golden images |
@@ -677,7 +677,7 @@ with `cmd` or `tests`; the golden images are those of `cmd/screenshot`:
 | FR-031 | `application`: `TestAProtectedNameThatDiffers`, `TestHowNamesAreProtected`; `domain/cheeses`: `TestWhoseFigureItIs`, `TestTheRegisters`; `tests/fit`: `TestEveryCheeseFits` |
 | FR-032 | `application`: `TestSideBySide`, `TestChangingThoseSideBySide`; `ui/app`: `TestOnACheese`, `TestSideBySide`; `tests/fit`: `TestSideBySideFits`, `TestTheLongestSideBySideFit`, `TestThePickingFits` |
 | FR-033 | `application`: `TestTheRankingOpens`, `TestEachRankingFromEitherEnd`, `TestWhatIsNotRanked`; `domain/cheeses`: `TestWhatRanks`, `TestWhoseFigureItIs`; `ui/app`: `TestOnACheese`, `TestTheRanking`; `tests/fit`: `TestTheRankingsFit` |
-| FR-034 | `application`: `TestWantingToTry`, `TestCheesesToTry`, `TestToTry`; `ui/app`: `TestOnACheese` |
+| FR-034 | `application`: `TestWantingToTry`, `TestCheesesToTry`, `TestToTry`; `ui/app`: `TestOnACheese`; `infrastructure/recorded`: `TestWhatIsRecordedIsKept` |
 | FR-035 | `application`: `TestRoquefort`, `TestTheFatOfMilk` |
 | FR-036 | `application`: `TestGorgonzola`, `TestTheRankingOpens`; `domain/cheeses`: `TestAnOfficialFigure`, `TestWhatRanks`, `TestWhoseFigureItIs` |
 | FR-040 | `application`: `TestTheWorld`, `TestMovingTheMap`, `TestAPartUnderTheWorld`; `infrastructure/packed`: `TestTheListsAreClean`, `TestTheCountriesHaveTheirCommonNames`; `ui/app`: `TestATapOnACountryOpensIt`, `TestTheMapMoves`; `ui/theme`: `TestTheTintsOfTheCountries`; `TestWhatLiesAtAPlace`, `TestTheOutlinesReadBack`, `TestCrimeaIsPartOfUkraine` and `TestANumberStandsInTheMiddle` in reMarkablePro-common; `tests/fit`: `TestTheWorldFits` |
@@ -701,9 +701,9 @@ with `cmd` or `tests`; the golden images are those of `cmd/screenshot`:
 | FR-072 | `application`: `TestOneMoment`, `TestAMomentOfAnotherSort`; `ui/app`: `TestWhereAMomentLeads`; `ui/atlas` of the shared module: `TestReachesOnTheLine`; `tests/fit`: `TestEveryMomentFits` |
 | FR-080 | `application`: `TestTasting`, `TestChangingATasting`, `TestTheWayToATasting`; `ui/app`: `TestTastingFromACheese`, `TestRecordingATasting`; `tests/fit`: `TestTheWayToATastingFits`, `TestEveryTastingFits` |
 | FR-081 | `application`: `TestTheListOfTastings`, `TestTheWayToATasting`; `ui/app`: `TestTastingFromACheese`, `TestRecordingAnotherCheese`; `tests/fit`: `TestTheWayToATastingFits` |
-| FR-082 | `application`: `TestTheListOfTastings`, `TestCountingTastings`, `TestToTry`; `ui/app`: `TestRecordingATasting`, `TestACheeseToTryOpens`; `tests/fit`: `TestTastingsFit` |
+| FR-082 | `application`: `TestTheListOfTastings`, `TestCountingTastings`, `TestToTry`; `ui/app`: `TestRecordingATasting`, `TestACheeseToTryOpens`; `infrastructure/recorded`: `TestWhatIsRecordedIsKept`; `tests/fit`: `TestTastingsFit` |
 | FR-083 | `application`: `TestChangingATasting`, `TestDeletingATasting`; `ui/app`: `TestRecordingATasting`, `TestDeletingATasting`; `tests/fit`: `TestEveryTastingFits` |
-| FR-084 | `application`: `TestTasting`, `TestATastingThatCannotBeKept`; `infrastructure/recorded`: `TestWhatIsRecordedIsKept`; `ui/app`: `TestATastingThatIsNotKept` |
+| FR-084 | `application`: `TestTasting`, `TestATastingThatCannotBeKept`; `ui/app`: `TestATastingThatIsNotKept` |
 | FR-085 | `application`: `TestNoTastings`; `tests/fit`: `TestTastingsFit` |
 | FR-090 | `application`: `TestThePassport`, `TestStampsOfOneDay`, `TestThePassportsMap`, `TestTastingFromThePassport`; `ui/app`: `TestThePassportOpens`, `TestTheStampsTurn`; `tests/fit`: `TestThePassportFits` |
 | FR-091 | `application`: `TestCopyingTheTastings`, `TestACopyIsNotKept`; `infrastructure/recorded`: `TestACopyOfTheTastings`; `ui/app`: `TestCopyingFromTheList`; `infrastructure/webcopy` of the shared module: `TestACopyStandsAlone`; `tests/fit`: `TestTheCopyFits` |
