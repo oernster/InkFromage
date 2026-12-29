@@ -190,8 +190,8 @@ Cheeses and the part of the map stay as they were left.
 Acceptance: choose goat's milk, go to the front page, open Cheeses: goat's milk is still chosen.
 
 **FR-010 Corner menu** (Must, phase 1)
-InkFromage shall offer in the shared corner menu: About these figures, About, Licence, Close
-InkFromage and Back.
+InkFromage shall offer in the shared corner menu, which opens over the page showing: Back, About these figures, About,
+Licence and Close InkFromage.
 Acceptance: Close returns to the tablet's interface.
 
 **FR-011 Words shown** (Must, phase 1)
