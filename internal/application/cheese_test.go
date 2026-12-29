@@ -295,3 +295,12 @@ func TestWhatTheDataMayHold(t *testing.T) {
 	same(t, "two documents", d.sheet("kinds") != "" && d.Head().Credit == "Figures: official documents, European Union, CC BY 4.0; Wikipedia, CC BY-SA 4.0.", true)
 	same(t, "none of the tile's", d.TheFront().Cheeses, CheesesTile{})
 }
+
+// FR-004: About these figures names the cheeses that are shown by one and the same photograph.
+func TestCheesesThatShareAPhotograph(t *testing.T) {
+	t.Parallel()
+	want := "One photograph is shown for each of these pairs: Buffalo mozzarella and Mozzarella; Korbáčik and String cheese; Quark and Tvorog."
+	if words := fmt.Sprint(opened().Figures().Body); !strings.Contains(words, want) {
+		t.Errorf("they are not named: %q", words)
+	}
+}

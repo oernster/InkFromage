@@ -21,7 +21,7 @@ sentences of Wikipedia's articles, under
 You may use these files under CC BY-SA 4.0 alone, without the GPL, except for the parts named
 below, which keep their own terms.
 
-Some sentences, measured values and pictures are from papers in
+Some sentences, measured values and pictures are from open papers, most of them in
 [PubMed Central](https://pmc.ncbi.nlm.nih.gov), each under the Creative Commons Attribution
 licence it was published with. The app names the paper with its licence beside what it gave;
 About these figures lists them all.
@@ -75,7 +75,7 @@ You may use each under its own licence alone, without the GPL.
 
 ## Places
 
-The places of cheeses are from [Wikidata](https://www.wikidata.org), dedicated to the public
+The places of cheeses and the milk of some are from [Wikidata](https://www.wikidata.org), dedicated to the public
 domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The outlines of
 countries are from [Natural Earth](https://www.naturalearthdata.com), in the public domain, with
 Crimea drawn as part of Ukraine. The

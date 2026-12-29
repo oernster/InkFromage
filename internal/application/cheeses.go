@@ -3,6 +3,7 @@ package application
 import (
 	"fmt"
 	"slices"
+	"strings"
 
 	"remarkablepro-common/application/atlas"
 
@@ -218,8 +219,25 @@ func (t cheesesTopic) Behind() (heading string, words []string) {
 		"Where no document of its own gives a figure, that of its one protected kind is shown with that kind's name, else what Wikipedia says, marked as Wikipedia's. Wikipedia often does not say what its fat is a share of; the page then says so. Fat in dry matter is a share of what is left without the water.",
 		"Milk is told by the official document where it names one, else by Wikipedia, else by Wikidata, which is under CC0. Not known is not a no: a list chosen by milk or by texture leaves out the cheeses that no source tells it of and says how many.",
 		"Protected names were read on " + registersRead + " in the register of the European Union, under CC BY 4.0, that of the United Kingdom, under the Open Government Licence 3.0 and that of Japan, under its Public Data License 1.0. " + noProof,
-		fmt.Sprintf("Photographs are held of %d of the cheeses, most from Wikimedia Commons. Each is credited on its cheese's page; the page of all its figures names its file. No picture of another cheese stands in for one that is missing.", pictured),
+		fmt.Sprintf("Photographs are held of %d of the cheeses, most from Wikimedia Commons. Each is credited on its cheese's page; the page of all its figures names its file. %s No picture of another cheese stands in for one that is missing.", pictured, t.sharedPictures()),
 	}, t.insideBehind()...)
+}
+
+// sharedPictures says which cheeses are shown by one and the same photograph (FR-004).
+func (t cheesesTopic) sharedPictures() string {
+	names, files := map[string][]string{}, []string{}
+	for _, c := range t.Cheeses.All() {
+		if c.Picture == nil {
+			continue
+		}
+		if names[c.Picture.File] = append(names[c.Picture.File], c.Name); len(names[c.Picture.File]) == 2 {
+			files = append(files, c.Picture.File)
+		}
+	}
+	for i, f := range files {
+		files[i] = strings.Join(names[f], " and ")
+	}
+	return "One photograph is shown for each of these pairs: " + strings.Join(files, "; ") + "."
 }
 
 // noProof is said wherever a name may be looked for in vain (FR-030).

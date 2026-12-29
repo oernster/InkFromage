@@ -9,7 +9,7 @@ Written on 2026-12-26 from the user's plan of the same day. The drawings are app
 A cheese lover's companion for the reMarkable Paper Pro. It lets the reader go from a cheese to the
 country it comes from, to the way it is made, to the microbes that ripen it and to its past;
 it keeps the reader's own tastings, written by hand. Each figure says who gives it. Everything
-but the full articles is built in, so it needs no network.
+but the full articles is built in and needs no network.
 
 ### 1.2 Intended audience
 
@@ -95,14 +95,14 @@ The sources, measured on a computer on 2026-12-26:
 
 | Source | What it gives | Measured |
 |---|---|---|
-| Wikipedia's articles on cheeses | Words, milk, texture, ageing, region | 497 cheeses read. The 493 with at least one sentence that stands alone are taken: 484 cheeses and 9 related foods, from 74 countries; 422 have two sentences or more |
+| Wikipedia's articles on cheeses | Words, milk, texture, ageing, region | 497 cheeses read. The 493 with at least one sentence that stands alone are taken: 484 cheeses and 9 related foods, from 74 countries; 430 have two sentences or more |
 | The registers of the European Union, the United Kingdom and Japan | Protected names with their kind, state and date | 166 of the 493 have names in one of them; 164 have one that is registered |
 | Official documents | Ageing, weight, size, fat in dry matter, moisture, salt | 764 figures for 126 of the 493 cheeses. Each was held to its document: 948 phrases stand there letter for letter; 22 are in PDF files the command cannot read and were found with a PDF reader |
-| Both together | Figures for the 493 | Ageing 198, fat 175, weight 152. The rest show "not known" |
+| Both together | Figures for the 493 | Ageing 212, fat 199, weight 168. The rest show "not known" |
 | Articles on the science of cheese, Wikipedia and open papers | How cheese is made | 20 steps with 54 charts of measured values, each step with at least one |
 | The same | Microbes | 34 |
 | The same | History | 87 moments: 76 of history, 11 of legend |
-| Wikimedia Commons | Photographs | 330 of the 493 cheeses and 20 of the 34 microbes have one that may be used. Each was looked at; a picture of a dish, of a packet or of another cheese is refused |
+| Wikimedia Commons; open papers for three microbes | Photographs | 330 of the 493 cheeses and 20 of the 34 microbes have one that may be used. Each was looked at; a picture of a dish, of a packet or of another cheese is refused |
 | Natural Earth 5.1.2 | Country outlines, with Crimea drawn as part of Ukraine | Public domain, pinned by SHA-256 in reMarkablePro-common |
 | Eleven tables of foods, from ten countries (1.1.0) | What 100 g holds | 114 of the 493 cheeses have an entry of their own, 365 entries in all; 44 of them have entries in two tables or more. France's has the most entries, 76 |
 
@@ -251,7 +251,8 @@ Acceptance: at least 480 cheeses from at least 70 countries.
 
 **FR-021 A cheese with no photograph** (Must; the failure path of FR-020)
 If no usable photograph of a cheese is held, then InkFromage shall show its name in the picture's
-place with the words "no photograph", in the smallest places "none". It never shows a picture of another cheese.
+place with the words "no photograph", in the smallest places "none". It never shows a picture of another cheese,
+save one that a cheese and its close kin share, which About these figures names.
 Acceptance: a test finds either a licensed photograph or those words for every cheese.
 
 **FR-022 Choosing** (Must)
@@ -590,8 +591,8 @@ The app's own code is GPL-3.0. Each source keeps its own terms, which NOTICE.md 
 | Wikidata | CC0 1.0 | Where the places lie; kinds |
 | European Union register and Official Journal | CC BY 4.0 | Protected names; figures of the official documents |
 | United Kingdom register | Open Government Licence v3.0 | Protected names |
-| Japan's register | Public Data License 1.0 | Protected names |
-| Papers in PubMed Central | CC BY, paper by paper | Measured values, sentences and pictures |
+| Japan's register | Public Data License 1.0 | Searched for protected names; it has none of these cheeses, so nothing of it is built in |
+| Open papers, most of them in PubMed Central | CC BY, paper by paper | Measured values, sentences and pictures |
 | Wikimedia Commons | Public domain, CC0, CC BY or CC BY-SA, picture by picture | Photographs, each with its maker, its licence and links to both |
 | Natural Earth | Public domain | Country outlines |
 | FoodData Central, United States: Foundation Foods and SR Legacy | CC0 1.0 | Composition |
@@ -681,7 +682,7 @@ with `cmd` or `tests`; the golden images are those of `cmd/screenshot`:
 | FR-036 | `application`: `TestGorgonzola`, `TestTheRankingOpens`; `domain/cheeses`: `TestAnOfficialFigure`, `TestWhatRanks`, `TestWhoseFigureItIs` |
 | FR-040 | `application`: `TestTheWorld`, `TestMovingTheMap`, `TestAPartUnderTheWorld`; `infrastructure/packed`: `TestTheListsAreClean`, `TestTheCountriesHaveTheirCommonNames`; `ui/app`: `TestATapOnACountryOpensIt`, `TestTheMapMoves`; `ui/theme`: `TestTheTintsOfTheCountries`; `TestWhatLiesAtAPlace`, `TestTheOutlinesReadBack`, `TestCrimeaIsPartOfUkraine` and `TestANumberStandsInTheMiddle` in reMarkablePro-common; `tests/fit`: `TestTheWorldFits` |
 | FR-041 | `application`: `TestACountIsNotAHarvest`; `tests/fit`: `TestTheWorldFits` |
-| FR-042 | `application`: `TestACountry`, `TestEveryMarkHasASource`, `TestTappingACountrysMap`, `TestMovingACountrysMap`; `domain/places`: `TestTheMainPartOfALand`; `ui/app`: `TestACountrysPage`, `TestAMarkOfSeveral`; `tests/fit`: `TestEveryCountryFits` |
+| FR-042 | `application`: `TestACountry`, `TestEveryMarkHasASource`, `TestTappingACountrysMap`, `TestMovingACountrysMap`; `domain/countries` in reMarkablePro-common: `TestTheMainPartOfALand`; `ui/app`: `TestACountrysPage`, `TestAMarkOfSeveral`; `tests/fit`: `TestEveryCountryFits` |
 | FR-043 | `application`: `TestEveryMarkHasASource`, `TestNoPlaceKnown`; `tests/fit`: `TestEveryCountryFits` |
 | FR-044 | `tests/fit`: `TestEveryCountryFits` |
 | FR-045 | `application`: `TestTheCountriesInAList`; `ui/app`: `TestACountrysPage`; `tests/fit`: `TestEveryCountryFits` |

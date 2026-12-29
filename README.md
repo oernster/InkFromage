@@ -20,7 +20,7 @@ The others are [a page of the cheeses](docs/inkfromage-cheeses-landscape.png),
 [a tasting by hand](docs/inkfromage-tasting-landscape.png).*
 
 Explore the world of cheese on the reMarkable Paper Pro.
-Its words, figures and photographs are built in, so it needs no network.
+Its words, figures and photographs are built in, so they need no network.
 
 > **Commercial licences available.** InkFromage is free and open source under
 > GPL-3.0. If those terms do not suit what you are building, such as a
@@ -44,7 +44,8 @@ likes cheese and wants to know where it comes from.
 ## What it does
 
 - **Cheeses:** 493 from 74 countries, each with its country, milk, words from Wikipedia, with a
-  photograph where one may be used. Choose them by milk, texture, country or protected name.
+  photograph where one may be used. Choose them by milk, texture, country, protected
+  name or your own marks.
 - **Official figures:** ageing, weight, size and fat from the published rules of protected
   names, each with its source.
 - **What is in it:** water, fat, protein, salt, calcium and energy in 100 g of 114 of the cheeses,
@@ -87,11 +88,12 @@ this page, as Wikipedia asks.
 | Language | Go 1.26, one binary with no C code |
 | Screen | AppLoad's qtfb, through [reMarkablePro-common](https://github.com/oernster/reMarkablePro-common) |
 | Cheeses, steps, microbes and history | sentences of [Wikipedia](https://en.wikipedia.org), each at a recorded revision |
-| Official figures | the registers of protected names of the [European Union](https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/), the [United Kingdom](https://www.gov.uk/protected-food-drink-names) and Japan |
+| Protected names | the registers of the [European Union](https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/) and the [United Kingdom](https://www.gov.uk/protected-food-drink-names); Japan's was searched too and has none of these cheeses |
+| Official figures | the documents the European Union publishes of its protected names |
 | Measured values | open papers on cheese, each named on its page |
 | What is in a cheese | the tables of foods of ten countries; [SOURCES.md](SOURCES.md) names each |
-| Milk and places | [Wikidata](https://www.wikidata.org) where the other sources are silent |
-| Photographs | [Wikimedia Commons](https://commons.wikimedia.org); [SOURCES.md](SOURCES.md) names each maker |
+| Milk and places | [Wikidata](https://www.wikidata.org): the milk where the other sources are silent, where each place lies |
+| Photographs | [Wikimedia Commons](https://commons.wikimedia.org), open papers for three microbes; [SOURCES.md](SOURCES.md) names each maker |
 | Outlines of countries | [Natural Earth](https://www.naturalearthdata.com) |
 | Articles | Wikipedia's MediaWiki API and Wikimedia Commons |
 | Fonts | DejaVu Sans and DejaVu Serif, embedded |
@@ -111,7 +113,7 @@ On Windows, [InkFoundry](https://ernster.dev/InkFoundry/) does it:
 
 Prepare the tablet once with the
 [setup guide](https://github.com/oernster/reMarkablePro-common/blob/main/SETUP.md).
-Then, with Go 1.26 installed:
+Then, with Go 1.26 installed and the computer online:
 
 ```powershell
 git clone https://github.com/oernster/InkFromage.git
@@ -144,6 +146,7 @@ After a reMarkable software update, AppLoad has to be
 
 - [REQUIREMENTS.md](REQUIREMENTS.md): what it does and the test behind each rule
 - [ARCHITECTURE.md](ARCHITECTURE.md): the layers and the decisions
+- [DECISIONS-TRADEOFFS.md](DECISIONS-TRADEOFFS.md): what was chosen, what it costs and why
 - [TESTING.md](TESTING.md): the gate and what each suite proves
 - [DEVELOPMENT.md](DEVELOPMENT.md): working on it from source
 
